@@ -1220,7 +1220,7 @@
       "interface": {
         "displayName": "gdelt-mcp-server",
         "shortDescription": "Search and analyze global news coverage and US TV transcripts via the GDELT Project APIs.",
-        "longDescription": "Access the GDELT Project's real-time global news and TV transcript APIs. Search the last 3 months of news coverage in 65+ languages, retrieve coverage timelines and tone distributions, analyze geographic/language breakdowns (most of these modes also answer explicit windows older than 3 months), find GKG theme identifiers for theme: queries, and search historical TV news transcripts with coverage dates varying by station.",
+        "longDescription": "Access the GDELT Project's real-time global news and TV transcript APIs. Search the last 3 months of news coverage in 65+ languages, retrieve coverage timelines and tone distributions, analyze geographic/language breakdowns (most of these modes also answer explicit windows older than 3 months), find GKG theme identifiers for theme: queries, read the matching sentences of the last 72 hours of English-language coverage, and search historical TV news transcripts with coverage dates varying by station.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1791,8 +1791,8 @@
       "name": "noaa-marine-mcp-server",
       "interface": {
         "displayName": "noaa-marine-mcp-server",
-        "shortDescription": "Find NOAA tide stations and NDBC buoys, fetch tide predictions, water levels, tidal currents, and live buoy conditions via MCP.",
-        "longDescription": "Fetch US marine conditions from NOAA CO-OPS and NDBC. Supports tide predictions, observed water levels and storm surge, tidal currents, and live buoy conditions including waves, wind, and sea-surface temperature. Deployable as stdio or streamable HTTP.",
+        "shortDescription": "Find NOAA tide stations and NDBC buoys, fetch tide predictions, water levels, tidal currents, and latest buoy observations via MCP.",
+        "longDescription": "Fetch US marine conditions from NOAA CO-OPS and NDBC. Supports tide predictions, observed water levels and storm surge, tidal currents, and latest buoy observations including waves, wind, and sea-surface temperature. Deployable as stdio or streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
