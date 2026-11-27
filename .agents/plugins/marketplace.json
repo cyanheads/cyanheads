@@ -911,8 +911,8 @@
       "name": "exchange-rates-mcp-server",
       "interface": {
         "displayName": "exchange-rates-mcp-server",
-        "shortDescription": "Convert currencies, get FX rates, and query historical Frankfurter v1 exchange rate data.",
-        "longDescription": "Daily FX rates and currency conversion from Frankfurter v1, with current currency discovery and date-aware historical coverage from 1999-01-04. Includes local EUR cross-rates, full-range time-series summaries, and DataCanvas SQL analytics.",
+        "shortDescription": "Query daily Frankfurter rates and convert currencies using fixed euro adoption rates.",
+        "longDescription": "Convert amounts with daily Frankfurter observations and statutory euro conversion rates. Discover historical coverage, summarize a series, or compare staged currency pairs with SQL.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"

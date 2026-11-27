@@ -544,7 +544,7 @@
         "source": "github",
         "repo": "cyanheads/exchange-rates-mcp-server"
       },
-      "description": "Convert currencies, get FX rates, and query historical Frankfurter v1 exchange rate data via MCP. STDIO or Streamable HTTP.",
+      "description": "Query daily Frankfurter rates and convert currencies using fixed euro adoption rates. STDIO or Streamable HTTP.",
       "category": "Finance",
       "author": {
         "name": "cyanheads"
