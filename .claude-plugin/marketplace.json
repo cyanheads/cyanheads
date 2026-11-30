@@ -71,6 +71,19 @@
       "homepage": "https://github.com/cyanheads/aviation-weather-mcp-server"
     },
     {
+      "name": "bank-of-japan-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/bank-of-japan-mcp-server"
+      },
+      "description": "Search Bank of Japan statistics and retrieve time series, Tankan surveys, and policy rates via MCP. STDIO or Streamable HTTP.",
+      "category": "Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/bank-of-japan-mcp-server"
+    },
+    {
       "name": "biorxiv-mcp-server",
       "source": {
         "source": "github",

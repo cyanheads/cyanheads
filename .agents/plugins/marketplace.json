@@ -115,6 +115,28 @@
       "category": "Science"
     },
     {
+      "name": "bank-of-japan-mcp-server",
+      "interface": {
+        "displayName": "bank-of-japan-mcp-server",
+        "shortDescription": "Search Bank of Japan statistics and retrieve time series, Tankan surveys, and policy rates via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search Bank of Japan statistical series by English or Japanese name or by series code. Retrieve observations by code or database branch, select Tankan survey series by industry and firm size, and look up realized overnight call rates and changes to the basic discount and loan rate. Larger observation windows can be staged as DuckDB tables for SQL. Results include BOJ source attribution. No API key is required.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/bank-of-japan-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/bank-of-japan-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data"
+    },
+    {
       "name": "biorxiv-mcp-server",
       "interface": {
         "displayName": "biorxiv-mcp-server",

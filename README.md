@@ -197,38 +197,41 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 <th colspan="3" align="left">Economy &amp; Statistics</th>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/bank-of-japan-mcp-server">bank-of-japan-mcp-server</a></td>
 <td><a href="https://github.com/cyanheads/bls-labor-mcp-server">bls-labor-mcp-server</a> • <a href="https://bls-labor.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/census-mcp-server">census-mcp-server</a> • <a href="https://census.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/coingecko-mcp-server">coingecko-mcp-server</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/coingecko-mcp-server">coingecko-mcp-server</a></td>
 <td><a href="https://github.com/cyanheads/college-scorecard-mcp-server">college-scorecard-mcp-server</a> • <a href="https://college-scorecard.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/eia-energy-mcp-server">eia-energy-mcp-server</a> • <a href="https://eia-energy.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/eurostat-mcp-server">eurostat-mcp-server</a> • <a href="https://eurostat.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/eurostat-mcp-server">eurostat-mcp-server</a> • <a href="https://eurostat.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/exchange-rates-mcp-server">exchange-rates-mcp-server</a> • <a href="https://exchange-rates.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/faostat-mcp-server">faostat-mcp-server</a> • <a href="https://faostat.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/fcc-broadband-mcp-server">fcc-broadband-mcp-server</a> • <a href="https://fcc-broadband.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/fcc-broadband-mcp-server">fcc-broadband-mcp-server</a> • <a href="https://fcc-broadband.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/fdic-banks-mcp-server">fdic-banks-mcp-server</a> • <a href="https://fdic-banks.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/federal-reserve-mcp-server">federal-reserve-mcp-server</a></td>
-<td><a href="https://github.com/cyanheads/finnhub-mcp-server">finnhub-mcp-server</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/finnhub-mcp-server">finnhub-mcp-server</a></td>
 <td><a href="https://github.com/cyanheads/ilostat-mcp-server">ilostat-mcp-server</a> • <a href="https://ilostat.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/imf-mcp-server">imf-mcp-server</a> • <a href="https://imf.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/oecd-mcp-server">oecd-mcp-server</a> • <a href="https://oecd.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/oecd-mcp-server">oecd-mcp-server</a> • <a href="https://oecd.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/secedgar-mcp-server">secedgar-mcp-server</a> • <a href="https://secedgar.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/treasury-fiscaldata-mcp-server">treasury-fiscaldata-mcp-server</a> • <a href="https://treasury-fiscaldata.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/un-comtrade-mcp-server">un-comtrade-mcp-server</a> • <a href="https://un-comtrade.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/un-comtrade-mcp-server">un-comtrade-mcp-server</a> • <a href="https://un-comtrade.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/unhcr-refugees-mcp-server">unhcr-refugees-mcp-server</a> • <a href="https://unhcr-refugees.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/usitc-tariffs-mcp-server">usitc-tariffs-mcp-server</a> • <a href="https://usitc-tariffs.caseyjhand.com/">/mcp</a></td>
+</tr>
+<tr>
 <td><a href="https://github.com/cyanheads/worldbank-mcp-server">worldbank-mcp-server</a> • <a href="https://worldbank.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
