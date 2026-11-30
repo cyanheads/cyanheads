@@ -123,6 +123,19 @@
       "homepage": "https://github.com/cyanheads/brapi-mcp-server"
     },
     {
+      "name": "brazil-legislation-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/brazil-legislation-mcp-server"
+      },
+      "description": "Search Brazilian federal legislation, read legal texts, and trace amendments via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/brazil-legislation-mcp-server"
+    },
+    {
       "name": "browser-compat-mcp-server",
       "source": {
         "source": "github",

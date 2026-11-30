@@ -203,6 +203,28 @@
       "category": "Research"
     },
     {
+      "name": "brazil-legislation-mcp-server",
+      "interface": {
+        "displayName": "brazil-legislation-mcp-server",
+        "shortDescription": "Search Brazilian federal legislation, read legal texts, and trace amendments via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search Portuguese summaries and nicknames in the Senado Federal catalog or resolve a known citation. Read original publications, available compilations and translations, and trace recorded amendments to individual provisions. Results include official sources and report when an edition or its date is unavailable.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/brazil-legislation-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/brazil-legislation-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Government Data"
+    },
+    {
       "name": "browser-compat-mcp-server",
       "interface": {
         "displayName": "browser-compat-mcp-server",
