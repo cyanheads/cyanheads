@@ -929,6 +929,19 @@
       "homepage": "https://github.com/cyanheads/ioda-outages-mcp-server"
     },
     {
+      "name": "japan-legislation-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/japan-legislation-mcp-server"
+      },
+      "description": "Search Japanese national laws, read provisions by date, and trace amendments via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/japan-legislation-mcp-server"
+    },
+    {
       "name": "japan-parliament-mcp-server",
       "source": {
         "source": "github",

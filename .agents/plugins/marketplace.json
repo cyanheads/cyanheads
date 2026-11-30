@@ -1568,6 +1568,28 @@
       "category": "Research"
     },
     {
+      "name": "japan-legislation-mcp-server",
+      "interface": {
+        "displayName": "japan-legislation-mcp-server",
+        "shortDescription": "Search Japanese national laws, read provisions by date, and trace amendments via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search Japan’s national legislation by title, citation, or words in the original Japanese. Browse consolidated texts and supplementary provisions as of a given date, pin revision IDs to trace amendments, and find possible implementing instruments with evidence from titles and enactment statements. The server reads Japan’s official e-Gov Law API and returns links to the source.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/japan-legislation-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/japan-legislation-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Government Data"
+    },
+    {
       "name": "japan-parliament-mcp-server",
       "interface": {
         "displayName": "japan-parliament-mcp-server",
