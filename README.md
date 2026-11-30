@@ -127,7 +127,7 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 </tr>
 <tr>
 <td><a href="https://github.com/cyanheads/elevation-mcp-server">elevation-mcp-server</a> • <a href="https://elevation.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/epa-drinking-water-mcp-server">epa-drinking-water-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/epa-drinking-water-mcp-server">epa-drinking-water-mcp-server</a> • <a href="https://epa-drinking-water.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/epa-mcp-server">epa-mcp-server</a> • <a href="https://epa.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
@@ -262,7 +262,7 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 </tr>
 <tr>
 <td><a href="https://github.com/cyanheads/art-institute-chicago-mcp-server">art-institute-chicago-mcp-server</a> • <a href="https://art-institute-chicago.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/datamuse-mcp-server">datamuse-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/datamuse-mcp-server">datamuse-mcp-server</a> • <a href="https://datamuse.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/gutenberg-mcp-server">gutenberg-mcp-server</a> • <a href="https://gutenberg.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
