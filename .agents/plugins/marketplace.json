@@ -1348,6 +1348,28 @@
       "category": "Research"
     },
     {
+      "name": "hhs-oig-exclusions-mcp-server",
+      "interface": {
+        "displayName": "hhs-oig-exclusions-mcp-server",
+        "shortDescription": "Screen providers and businesses against HHS OIG exclusions by name, NPI, or UPIN via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Screen a roster of people or businesses against a local copy of the HHS OIG List of Excluded Individuals/Entities. Review exact and fuzzy name candidates, recheck NPIs and UPINs, browse active exclusions by published attributes, and check which edition and reinstatement months the mirror holds. Verify candidate identities in the official OIG Online Searchable Database.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/hhs-oig-exclusions-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/hhs-oig-exclusions-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Government Data"
+    },
+    {
       "name": "hn-mcp-server",
       "interface": {
         "displayName": "hn-mcp-server",

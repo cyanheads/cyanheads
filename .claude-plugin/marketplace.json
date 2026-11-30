@@ -799,6 +799,19 @@
       "homepage": "https://github.com/cyanheads/gutenberg-mcp-server"
     },
     {
+      "name": "hhs-oig-exclusions-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/hhs-oig-exclusions-mcp-server"
+      },
+      "description": "Screen providers and businesses against HHS OIG exclusions by name, NPI, or UPIN via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/hhs-oig-exclusions-mcp-server"
+    },
+    {
       "name": "hn-mcp-server",
       "source": {
         "source": "github",
