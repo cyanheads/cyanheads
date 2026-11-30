@@ -104,7 +104,7 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 <td><a href="https://github.com/cyanheads/cpsc-recalls-mcp-server">cpsc-recalls-mcp-server</a> • <a href="https://cpsc-recalls.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/cyanheads/hhs-oig-exclusions-mcp-server">hhs-oig-exclusions-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/hhs-oig-exclusions-mcp-server">hhs-oig-exclusions-mcp-server</a> • <a href="https://hhs-oig-exclusions.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/medical-codes-mcp-server">medical-codes-mcp-server</a> • <a href="https://medical-codes.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/npi-providers-mcp-server">npi-providers-mcp-server</a> • <a href="https://npi-providers.caseyjhand.com/">/mcp</a></td>
 </tr>
@@ -149,7 +149,7 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 <th colspan="3" align="left">Government &amp; Law</th>
 </tr>
 <tr>
-<td><a href="https://github.com/cyanheads/brazil-legislation-mcp-server">brazil-legislation-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/brazil-legislation-mcp-server">brazil-legislation-mcp-server</a> • <a href="https://brazil-legislation.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/canada-parliament-mcp-server">canada-parliament-mcp-server</a> • <a href="https://canada-parliament.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/congressgov-mcp-server">congressgov-mcp-server</a> • <a href="https://congressgov.caseyjhand.com/">/mcp</a></td>
 </tr>
@@ -166,10 +166,10 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 <tr>
 <td><a href="https://github.com/cyanheads/fema-mcp-server">fema-mcp-server</a> • <a href="https://fema.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/grantsgov-mcp-server">grantsgov-mcp-server</a> • <a href="https://grantsgov.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/japan-legislation-mcp-server">japan-legislation-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/japan-legislation-mcp-server">japan-legislation-mcp-server</a> • <a href="https://japan-legislation.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/cyanheads/japan-parliament-mcp-server">japan-parliament-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/japan-parliament-mcp-server">japan-parliament-mcp-server</a> • <a href="https://japan-parliament.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/nonprofit-explorer-mcp-server">nonprofit-explorer-mcp-server</a> • <a href="https://nonprofit-explorer.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/openfec-mcp-server">openfec-mcp-server</a> • <a href="https://openfec.caseyjhand.com/">/mcp</a></td>
 </tr>
@@ -197,7 +197,7 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 <th colspan="3" align="left">Economy &amp; Statistics</th>
 </tr>
 <tr>
-<td><a href="https://github.com/cyanheads/bank-of-japan-mcp-server">bank-of-japan-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/bank-of-japan-mcp-server">bank-of-japan-mcp-server</a> • <a href="https://bank-of-japan.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/bls-labor-mcp-server">bls-labor-mcp-server</a> • <a href="https://bls-labor.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/census-mcp-server">census-mcp-server</a> • <a href="https://census.caseyjhand.com/">/mcp</a></td>
 </tr>
