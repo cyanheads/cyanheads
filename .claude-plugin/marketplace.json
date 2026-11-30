@@ -903,6 +903,19 @@
       "homepage": "https://github.com/cyanheads/ioda-outages-mcp-server"
     },
     {
+      "name": "japan-parliament-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/japan-parliament-mcp-server"
+      },
+      "description": "Search Japanese National Diet speeches and read meeting minutes since 1947 via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/japan-parliament-mcp-server"
+    },
+    {
       "name": "libofcongress-mcp-server",
       "source": {
         "source": "github",
