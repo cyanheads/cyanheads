@@ -141,7 +141,7 @@
         "source": "github",
         "repo": "cyanheads/brazil-legislation-mcp-server"
       },
-      "description": "Search Brazilian federal legislation, read legal texts, and trace amendments via MCP. STDIO or Streamable HTTP.",
+      "description": "Search Brazilian federal legislation, read published and consolidated texts, and trace amendments by provision via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -635,7 +635,7 @@
         "source": "github",
         "repo": "cyanheads/fbi-crime-mcp-server"
       },
-      "description": "Exposes the FBI Crime Data Explorer API — monthly UCR offense rates and counts, hate crime, arrest, and NIBRS breakdowns by national, state, or agency scope, agency ORI search, and LEOKA officer-safety statistics via MCP. STDIO or Streamable HTTP.",
+      "description": "Exposes the FBI Crime Data Explorer API — monthly UCR offense rates and counts, hate crime, arrest, and NIBRS breakdowns by national, state, or agency scope, agency ORI search, annual law enforcement staffing, and LEOKA officer-safety statistics via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -830,7 +830,7 @@
         "source": "github",
         "repo": "cyanheads/hhs-oig-exclusions-mcp-server"
       },
-      "description": "Screen providers and businesses against HHS OIG exclusions by name, NPI, or UPIN via MCP. STDIO or Streamable HTTP.",
+      "description": "Screen people and businesses against the HHS OIG exclusion list (LEIE) by name, NPI, or UPIN, and browse active exclusions via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -908,7 +908,7 @@
         "source": "github",
         "repo": "cyanheads/internet-archive-mcp-server"
       },
-      "description": "Search the Wayback Machine and IA library (40M+ items), fetch archived snapshots, retrieve item metadata and full text via MCP. STDIO or Streamable HTTP.",
+      "description": "Search the Wayback Machine and IA library (125M+ items), fetch archived snapshots, retrieve item metadata and full text via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -947,7 +947,7 @@
         "source": "github",
         "repo": "cyanheads/japan-legislation-mcp-server"
       },
-      "description": "Search Japanese national laws, read provisions by date, and trace amendments via MCP. STDIO or Streamable HTTP.",
+      "description": "Search Japanese national laws in e-Gov, read provisions as of a date, and trace amendments via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -960,7 +960,7 @@
         "source": "github",
         "repo": "cyanheads/japan-parliament-mcp-server"
       },
-      "description": "Search Japanese National Diet speeches and read meeting minutes since 1947 via MCP. STDIO or Streamable HTTP.",
+      "description": "Search Japan's National Diet (Kokkai) speeches and sitting agendas since 1947, and read the original Japanese minutes via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -1532,7 +1532,7 @@
         "source": "github",
         "repo": "cyanheads/reference-data-mcp-server"
       },
-      "description": "Look up countries, timezones, periodic table elements, physical constants, units, HTTP status codes, and MIME types via MCP. STDIO or Streamable HTTP.",
+      "description": "Look up countries, timezones, periodic table elements, physical constants, units, HTTP status codes, MIME types, and Unicode characters via MCP. STDIO or Streamable HTTP.",
       "category": "Developer Tools",
       "author": {
         "name": "cyanheads"
@@ -1753,7 +1753,7 @@
         "source": "github",
         "repo": "cyanheads/uk-parliament-mcp-server"
       },
-      "description": "Search UK Parliament bills, members, votes, Hansard, written questions, ministerial statements, and committees via MCP. STDIO or Streamable HTTP.",
+      "description": "Search UK Parliament bills, members, constituencies, votes, Hansard, written questions, ministerial statements, and committees via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"

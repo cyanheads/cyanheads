@@ -9,7 +9,7 @@
       "interface": {
         "displayName": "art-institute-chicago-mcp-server",
         "shortDescription": "Search the Art Institute of Chicago collection: artworks, artists, exhibitions, and audio guides.",
-        "longDescription": "Read-only, keyless access to the Art Institute of Chicago's public API: about 133,000 artworks, plus artists, exhibitions, and the museum's audio guide. Search artworks by text and by artist, department, type, style, subject, classification, material, technique, theme, place, gallery, or year range, with facet counts and filters for public-domain and on-view works. Read full records with curatorial descriptions, provenance, exhibition and publication history, and IIIF image URLs marked public_domain or in_copyright. Resolve artists and cultures to ids with artwork counts and sample works, find current, upcoming, or past exhibitions and the works shown, search audio-guide transcripts, and list the exact values each search filter accepts. Artwork, artist, exhibition, and audio-guide results carry the API's license text: metadata is CC0, artwork descriptions are CC BY 4.0, and audio-guide content is for noncommercial educational use.",
+        "longDescription": "Read-only, keyless access to the Art Institute of Chicago's public API: about 133,000 artworks, plus artists, exhibitions, and the museum's audio guide. Search artworks by text and by artist, department, type, style, subject, classification, material, technique, theme, place, gallery, or year range, with facet counts and filters for public-domain and on-view works. Read full records with curatorial descriptions, provenance, exhibition and publication history, links to the museum's online scholarly catalogue entries, and IIIF image URLs marked public_domain or in_copyright. Resolve artists and cultures to ids with artwork counts and sample works, find current, upcoming, or past exhibitions and the works shown, search audio-guide transcripts, and list the exact values each search filter accepts. Artwork, artist, exhibition, and audio-guide results carry the API's license text: metadata is CC0, artwork descriptions are CC BY 4.0, and audio-guide content and publication sections are for noncommercial educational use.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -53,7 +53,7 @@
       "interface": {
         "displayName": "astronomy-mcp-server",
         "shortDescription": "What's in the sky, computed offline — positions, rise/set, phases, eclipses, and seasons.",
-        "longDescription": "Observational astronomy computed in-process via astronomy-engine — apparent positions of the Sun, Moon, and planets; rise, set, and culmination times with twilight; moon phase and illumination; eclipses; equinoxes and solstices; oppositions, conjunctions, elongations, and apsides; and a one-call 'what's up tonight' list. Keyless, offline, and deterministic for any observer location and time. Optional gated extensions add JPL Horizons small-body ephemerides and CelesTrak satellite passes.",
+        "longDescription": "Observational astronomy computed in-process via astronomy-engine — apparent positions of the Sun, Moon, and planets; rise, set, and culmination times with twilight; moon phase and illumination; eclipses; equinoxes and solstices; oppositions, conjunctions, elongations, and apsides; meteor shower maxima; and a one-call 'what's up tonight' list. Keyless, offline, and deterministic for any observer location and time. Optional gated extensions add JPL Horizons small-body ephemerides and CelesTrak satellite passes.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -185,7 +185,7 @@
       "interface": {
         "displayName": "bluesky-mcp-server",
         "shortDescription": "Search Bluesky posts and feeds; read profiles, threads, and trends. STDIO or Streamable HTTP.",
-        "longDescription": "bluesky-mcp-server gives agents read-only access to Bluesky over the AT Protocol AppView. Without any credential it exposes actor profile lookup by handle or DID, feed catalog metadata search, trending topics and the feeds behind them, custom and list feeds by AT-URI or bsky.app link, list and starter-pack discovery with paged membership, author feeds, conversation threads by AT-URI, actor discovery, and follower and following graph edges, plus a bsky://profile/{actor} resource. Feed catalog search uses an unstable upstream endpoint and returns generator URIs for reading posts. Full-text post search, which Bluesky serves only to a signed-in account, is added when you set BLUESKY_IDENTIFIER and BLUESKY_APP_PASSWORD. Built on @cyanheads/mcp-ts-core, it runs over STDIO for local clients or Streamable HTTP for hosted deployments.",
+        "longDescription": "bluesky-mcp-server gives agents read-only access to Bluesky over the AT Protocol AppView. Without any credential it exposes actor profile lookup by handle or DID, feed catalog metadata search or an account's own feeds, trending topics and the feeds behind them, custom and list feeds by AT-URI or bsky.app link, list and starter-pack discovery with paged membership, author feeds, conversation threads by AT-URI, actor discovery, and follower and following graph edges, plus a bsky://profile/{actor} resource. Feed discovery returns generator URIs for reading posts; catalog search uses an unstable upstream endpoint. Full-text post search, which Bluesky serves only to a signed-in account, is added when you set BLUESKY_IDENTIFIER and BLUESKY_APP_PASSWORD. Built on @cyanheads/mcp-ts-core, it runs over STDIO for local clients or Streamable HTTP for hosted deployments.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -228,7 +228,7 @@
       "name": "brazil-legislation-mcp-server",
       "interface": {
         "displayName": "brazil-legislation-mcp-server",
-        "shortDescription": "Search Brazilian federal legislation, read legal texts, and trace amendments via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Search Brazilian federal legislation, read published and consolidated texts, and trace amendments by provision via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Search Portuguese summaries and nicknames in the Senado Federal catalog or resolve a known citation. Read original publications, available compilations and translations, and trace recorded amendments to individual provisions. Results include official sources and report when an edition or its date is unavailable.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -295,7 +295,7 @@
       "interface": {
         "displayName": "canada-parliament-mcp-server",
         "shortDescription": "Track Canadian federal bills, MPs, House votes, and Hansard speeches via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Follow Canadian federal legislation from official LEGISinfo bill searches through stages, recorded House divisions, publications, and enacted statute citations. Search current House MPs, past Parliaments' official rosters, and OpenParliament's historical name index, inspect dated memberships and bounded member activity, and retrieve indexed House Hansard speeches by speaker, bill, date, or literal English or French text. Responses retain source provenance, unavailable fields, and explicit continuations. Public upstreams require no API key; parliamentary data remains subject to its source reuse terms.",
+        "longDescription": "Follow Canadian federal legislation from official LEGISinfo bill searches through stages, earlier versions, recorded House divisions, publications and their text, and enacted statute citations. Search current House MPs by name, riding, or postal code, past Parliaments' official rosters, and OpenParliament's historical name index, inspect dated memberships and bounded member activity, and retrieve indexed House Hansard speeches by speaker, bill, date, or literal English or French text. Responses retain source provenance, unavailable fields, and explicit continuations. Public upstreams require no API key; parliamentary data remains subject to its source reuse terms.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -691,7 +691,7 @@
       "interface": {
         "displayName": "devops-status-mcp-server",
         "shortDescription": "Check vendor status pages, inspect SSL/TLS certificates, verify DNS propagation, and get incident-response playbooks.",
-        "longDescription": "Infrastructure health and incident intelligence. Check 71 built-in vendors (GitHub, Cloudflare, OpenAI, AWS, Google Cloud, Azure, Azure DevOps, GitLab, Slack, Jira, Datadog, and more) across Atlassian Statuspage, Status.io, Slack, AWS Health, Google Cloud Service Health, Azure status, Azure DevOps status, Firehydrant, and Datadog backends, inspect SSL/TLS certificates and DNS propagation for any domain, and get deterministic incident-response playbooks — all without API keys.",
+        "longDescription": "Infrastructure health and incident intelligence. Check 71 built-in vendors (GitHub, Cloudflare, OpenAI, AWS, Google Cloud, Azure, Azure DevOps, GitLab, Slack, Jira, Datadog, and more) across Atlassian Statuspage, incident.io, Status.io, Slack, AWS Health, Google Cloud Service Health, Azure status, Azure DevOps status, Firehydrant, and Datadog backends, inspect SSL/TLS certificates and DNS propagation for any domain, and get deterministic incident-response playbooks — all without API keys.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1065,8 +1065,8 @@
       "name": "fbi-crime-mcp-server",
       "interface": {
         "displayName": "fbi-crime-mcp-server",
-        "shortDescription": "Exposes the FBI Crime Data Explorer API — monthly UCR offense rates and counts, hate crime, arrest, and NIBRS breakdowns by national, state, or agency scope, agency ORI search, and LEOKA officer-safety statistics via MCP.",
-        "longDescription": "Six callable tools expose FBI Crime Data Explorer monthly offense rates, counts, population denominators, reporting coverage and optional comparison rates at national, state or agency scope; hate crime, arrest and NIBRS totals at the same scopes; agency ORI search from the CDE state directory; and LEOKA officer fatality trends with circumstance, demographic, timeline and weapon detail. Runs over STDIO or Streamable HTTP. Five retired UCR tools remain disabled on the operator landing page; no resources are registered.",
+        "shortDescription": "Exposes the FBI Crime Data Explorer API — monthly UCR offense rates and counts, hate crime, arrest, and NIBRS breakdowns by national, state, or agency scope, agency ORI search, annual law enforcement staffing, and LEOKA officer-safety statistics via MCP.",
+        "longDescription": "Seven callable tools expose FBI Crime Data Explorer monthly offense rates, counts, population denominators, reporting coverage and optional comparison rates at national, state or agency scope; hate crime, arrest and NIBRS totals at the same scopes; agency ORI search from the CDE state directory; annual law enforcement staffing (sworn officers and civilians by sex, employees per 1,000 people, participated population); and LEOKA officer fatality trends with circumstance, demographic, timeline and weapon detail. Runs over STDIO or Streamable HTTP. Five retired UCR tools remain disabled on the operator landing page; no resources are registered.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1395,8 +1395,8 @@
       "name": "hhs-oig-exclusions-mcp-server",
       "interface": {
         "displayName": "hhs-oig-exclusions-mcp-server",
-        "shortDescription": "Screen providers and businesses against HHS OIG exclusions by name, NPI, or UPIN via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Screen a roster of people or businesses against a local copy of the HHS OIG List of Excluded Individuals/Entities. Review exact and fuzzy name candidates, recheck NPIs and UPINs, browse active exclusions by published attributes, and check which edition and reinstatement months the mirror holds. Verify candidate identities in the official OIG Online Searchable Database.",
+        "shortDescription": "Screen people and businesses against the HHS OIG exclusion list (LEIE) by name, NPI, or UPIN, and browse active exclusions via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Screen a roster of people or businesses against a local copy of the HHS OIG List of Excluded Individuals/Entities. Review exact and fuzzy name candidates, look up NPIs, UPINs, and exclusion IDs, browse active exclusions by published attributes, and check which edition and reinstatement months the mirror holds. Verify candidate identities in the official OIG Online Searchable Database.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1527,7 +1527,7 @@
       "name": "internet-archive-mcp-server",
       "interface": {
         "displayName": "internet-archive-mcp-server",
-        "shortDescription": "Search the Wayback Machine and IA library (40M+ items), fetch archived snapshots, retrieve item metadata and full text via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Search the Wayback Machine and IA library (125M+ items), fetch archived snapshots, retrieve item metadata and full text via MCP. STDIO or Streamable HTTP.",
         "longDescription": "MCP server for the Internet Archive and the Wayback Machine. Five read-only tools — ia_find_snapshots (Availability/CDX lookup), ia_get_snapshot (archived page text), ia_search_items (Solr library search), ia_get_item (full metadata + file manifest), and ia_get_text (paginated book/document text) — plus an ia://item/{identifier} metadata resource. No credentials required; runs over stdio or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -1593,7 +1593,7 @@
       "name": "japan-legislation-mcp-server",
       "interface": {
         "displayName": "japan-legislation-mcp-server",
-        "shortDescription": "Search Japanese national laws, read provisions by date, and trace amendments via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Search Japanese national laws in e-Gov, read provisions as of a date, and trace amendments via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Search Japan’s national legislation by title, citation, or words in the original Japanese. Browse consolidated texts and supplementary provisions as of a given date, pin revision IDs to trace amendments, and find possible implementing instruments with evidence from titles and enactment statements. The server reads Japan’s official e-Gov Law API and returns links to the source.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -1615,7 +1615,7 @@
       "name": "japan-parliament-mcp-server",
       "interface": {
         "displayName": "japan-parliament-mcp-server",
-        "shortDescription": "Search Japanese National Diet speeches and read meeting minutes since 1947 via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Search Japan's National Diet (Kokkai) speeches and sitting agendas since 1947, and read the original Japanese minutes via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Search the Japanese minutes of both houses of the National Diet from 1947 onward. Find speeches by topic or speaker, trace a bill through committee and plenary agendas, and open the surrounding exchange in the original Japanese. Results link back to the National Diet Library minutes and to the PDF when available.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -2013,7 +2013,7 @@
       "interface": {
         "displayName": "nws-weather-mcp-server",
         "shortDescription": "Get US weather forecasts, active and recent alerts, and current observations via the National Weather Service API.",
-        "longDescription": "Real-time US weather from the National Weather Service API (api.weather.gov), covering the 50 states, US territories, and adjacent marine areas. Ten tools: 7-day and hourly forecasts, active alerts and the alert messages issued in the last 7 days, filtered by area/zone/event/severity, single-alert lookup by ID (including superseded messages), national alert counts per state and marine region, current observations from the nearest station, up to 7 days of a station's observation history, nearby station discovery, alert event-type listing, forecast-office narrative discussions (AFD/HWO/ZFP/SPS/FWF), and zone-level text forecasts. The API does not geocode — resolve place names to latitude/longitude before calling. No API key required. Runs over STDIO or Streamable HTTP.",
+        "longDescription": "Real-time US weather from the National Weather Service API (api.weather.gov), covering the 50 states, US territories, and adjacent marine areas. Ten tools: 7-day and hourly forecasts, active alerts and the alert messages issued in the last 7 days, filtered by area/zone/event/severity, single-alert lookup by ID (including superseded messages), national alert counts per state and marine region, current observations from the nearest station, up to 7 days of a station's observation history, nearby station discovery, alert event-type listing, forecast-office narrative products (AFD/HWO/ZFP/SPS/FWF, marine CWF/NSH/GLF/OFF), and zone-level text forecasts. The API does not geocode — resolve place names to latitude/longitude before calling. No API key required. Runs over STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2189,7 +2189,7 @@
       "interface": {
         "displayName": "openchargemap-mcp-server",
         "shortDescription": "Global Open Charge Map EV charging station search, detail, and reliability check-ins.",
-        "longDescription": "Find-and-detail MCP server over the community-maintained Open Charge Map registry. Find EV charging stations near a point or in a bounding box filtered by connector, power, and network; get full station detail; resolve connector/operator reference IDs offline; and read community check-ins for real-world reliability.",
+        "longDescription": "Find-and-detail MCP server over the community-maintained Open Charge Map registry. Find EV charging stations near a point, in a bounding box, or along a route filtered by connector, power, and network; get full station detail; resolve connector/operator reference IDs offline; and read community check-ins for real-world reliability.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2585,8 +2585,8 @@
       "name": "reference-data-mcp-server",
       "interface": {
         "displayName": "reference-data-mcp-server",
-        "shortDescription": "Look up countries, timezones, periodic table elements, physical constants, units, HTTP status codes, and MIME types via MCP.",
-        "longDescription": "Pure in-memory reference data server. No external API calls, no auth required. Covers countries (ISO 3166), IANA timezones, periodic table elements, CODATA 2022 physical constants, unit conversion, IANA HTTP status codes, and MIME types.",
+        "shortDescription": "Look up countries, timezones, periodic table elements, physical constants, units, HTTP status codes, MIME types, and Unicode characters via MCP.",
+        "longDescription": "Pure in-memory reference data server. No external API calls, no auth required. Covers countries (ISO 3166), IANA timezones, periodic table elements, CODATA 2022 physical constants, unit conversion, IANA HTTP status codes, MIME types, and Unicode characters (UCD 18.0.0).",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2960,8 +2960,8 @@
       "name": "uk-parliament-mcp-server",
       "interface": {
         "displayName": "uk-parliament-mcp-server",
-        "shortDescription": "Search UK Parliament bills, members, votes, Hansard, written questions, ministerial statements, and committees via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Follow business in the UK Parliament through bills, member profiles, division records, Hansard contributions, written questions and answers, written ministerial statements, and committee work. Search official records and retrieve details with source links through keyless Parliamentary APIs.",
+        "shortDescription": "Search UK Parliament bills, members, constituencies, votes, Hansard, written questions, ministerial statements, and committees via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Follow business in the UK Parliament through bills, member profiles, constituencies and election results, division records, Hansard contributions, written questions and answers, written ministerial statements, and committee work. Search official records and retrieve details with source links through keyless Parliamentary APIs.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3005,7 +3005,7 @@
       "interface": {
         "displayName": "un-comtrade-mcp-server",
         "shortDescription": "UN Comtrade trade statistics via MCP — country/HS lookups, bilateral flows, balances, rankings.",
-        "longDescription": "MCP server wrapping the UN Comtrade API for international merchandise and services trade statistics. Resolve country names to M49 codes, search HS commodity codes by keyword, fetch bilateral trade flow records with values in USD, compute trade balances with coverage ratios, rank top trading partners and commodities, check data availability before querying, and browse EBOPS 2010 service trade categories. Works on the public preview endpoint (500 records per upstream request) or with a subscription key for authenticated access subject to subscription limits. Runs over STDIO or Streamable HTTP.",
+        "longDescription": "Query UN Comtrade merchandise and services trade statistics. Resolve country and commodity codes, browse EBOPS service categories, page through bilateral flows, compute goods balances, and rank partners for a product or service. Check which periods a reporter has published before querying. The public preview serves up to 500 records per upstream request. A subscription key enables authenticated access subject to subscription limits. Runs over stdio or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3071,7 +3071,7 @@
       "interface": {
         "displayName": "uniprot-mcp-server",
         "shortDescription": "Protein research over UniProtKB: search by function, fetch curated records, map IDs, proteomes.",
-        "longDescription": "The protein-as-primary-entity research workflow over UniProt. Search UniProtKB by function, keyword, GO term, gene, or organism; retrieve full curated Swiss-Prot entries (function, catalytic activity, subcellular location, disease, PTMs, isoforms, sequence, cross-references); map identifiers across supported databases via the async ID-mapping service; and pull reference proteomes and taxonomy. Keyless, CC BY 4.0.",
+        "longDescription": "The protein-as-primary-entity research workflow over UniProt. Search UniProtKB by function, keyword, GO term, gene, or organism; retrieve full curated Swiss-Prot entries (function, catalytic activity, cofactors, biophysicochemical properties, sites, subcellular location and topology, disease, PTMs and processing, isoforms, cross-references) and FASTA sequences; map identifiers across supported databases via the async ID-mapping service; and pull reference proteomes and taxonomy. Keyless, CC BY 4.0.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
