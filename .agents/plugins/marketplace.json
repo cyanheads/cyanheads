@@ -1307,8 +1307,8 @@
       "name": "finland-law-mcp-server",
       "interface": {
         "displayName": "finland-law-mcp-server",
-        "shortDescription": "Read Finnish statutes, amendments, court decisions, and government proposals from Finlex via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Search Finnish and Swedish legal material from Finlex by title or metadata, resolve written citations, and read statutes, court decisions, and government proposals. Trace amendments and preparatory works, compare the authentic wording in the Statute Book with adopted consolidations, or request wording on a date with source evidence for established and unresolved provisions.",
+        "shortDescription": "Search and read Finnish statutes, court decisions, and government proposals from Finlex, resolve citations, and trace amendments via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search Finnish and Swedish legal material from Finlex by title or metadata, resolve written citations, and read statutes, court decisions, and government proposals. Trace amendments to their preparatory works, read the authentic Statute Book wording or an adopted consolidation, or request a provision's wording on a date with source evidence for what is established and what is unresolved.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
