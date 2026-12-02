@@ -93,6 +93,28 @@
       "category": "Security"
     },
     {
+      "name": "australia-parliament-mcp-server",
+      "interface": {
+        "displayName": "australia-parliament-mcp-server",
+        "shortDescription": "Search Australian federal Hansard, read divisions and votes, and look up parliamentarians via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Read House and Senate Hansard from February 2006 onward, including speeches, recorded votes and pairs. Find federal parliamentarians by name and look up their official service histories in the Parliamentary Handbook. The live tools need no API key. Initialize a local SQLite mirror to search across sitting days by text, speaker, bill or voter.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/australia-parliament-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/australia-parliament-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Government Data"
+    },
+    {
       "name": "austria-parliament-mcp-server",
       "interface": {
         "displayName": "austria-parliament-mcp-server",

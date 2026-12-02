@@ -58,6 +58,19 @@
       "homepage": "https://github.com/cyanheads/attack-surface-mcp-server"
     },
     {
+      "name": "australia-parliament-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/australia-parliament-mcp-server"
+      },
+      "description": "Search Australian federal Hansard, read divisions and votes, and look up parliamentarians via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/australia-parliament-mcp-server"
+    },
+    {
       "name": "austria-parliament-mcp-server",
       "source": {
         "source": "github",
