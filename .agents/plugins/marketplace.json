@@ -269,6 +269,28 @@
       "category": "Government Data"
     },
     {
+      "name": "brazil-parliament-mcp-server",
+      "interface": {
+        "displayName": "brazil-parliament-mcp-server",
+        "shortDescription": "Trace bills, votes, members, speeches, and quota expenses in Brazil’s National Congress via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Trace bills, votes, members, speeches, and quota expenses in Brazil’s National Congress via MCP. STDIO or Streamable HTTP.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/brazil-parliament-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/brazil-parliament-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Government Data"
+    },
+    {
       "name": "browser-compat-mcp-server",
       "interface": {
         "displayName": "browser-compat-mcp-server",
