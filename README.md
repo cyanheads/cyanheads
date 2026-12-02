@@ -100,20 +100,21 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 </tr>
 <tr>
 <td><a href="https://github.com/cyanheads/cdc-health-mcp-server">cdc-health-mcp-server</a> • <a href="https://cdc.caseyjhand.com/">/mcp</a></td>
+<td><a href="https://github.com/cyanheads/clingen-mcp-server">clingen-mcp-server</a></td>
 <td><a href="https://github.com/cyanheads/clinicaltrialsgov-mcp-server">clinicaltrialsgov-mcp-server</a> • <a href="https://clinicaltrials.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/cpsc-recalls-mcp-server">cpsc-recalls-mcp-server</a> • <a href="https://cpsc-recalls.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/cpsc-recalls-mcp-server">cpsc-recalls-mcp-server</a> • <a href="https://cpsc-recalls.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/hhs-oig-exclusions-mcp-server">hhs-oig-exclusions-mcp-server</a> • <a href="https://hhs-oig-exclusions.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/medical-codes-mcp-server">medical-codes-mcp-server</a> • <a href="https://medical-codes.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/npi-providers-mcp-server">npi-providers-mcp-server</a> • <a href="https://npi-providers.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/npi-providers-mcp-server">npi-providers-mcp-server</a> • <a href="https://npi-providers.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/openfda-mcp-server">openfda-mcp-server</a> • <a href="https://openfda.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/openfoodfacts-mcp-server">openfoodfacts-mcp-server</a> • <a href="https://openfoodfacts.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/pharmacogenomics-guidelines-mcp-server">pharmacogenomics-guidelines-mcp-server</a> • <a href="https://pharmacogenomics-guidelines.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/pharmacogenomics-guidelines-mcp-server">pharmacogenomics-guidelines-mcp-server</a> • <a href="https://pharmacogenomics-guidelines.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/usda-mcp-server">usda-mcp-server</a> • <a href="https://usda.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/who-gho-mcp-server">who-gho-mcp-server</a> • <a href="https://who-gho.caseyjhand.com/">/mcp</a></td>
 </tr>

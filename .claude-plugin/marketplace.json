@@ -266,6 +266,19 @@
       "homepage": "https://github.com/cyanheads/cisa-cybersecurity-mcp-server"
     },
     {
+      "name": "clingen-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/clingen-mcp-server"
+      },
+      "description": "Query ClinGen expert-panel curations for gene validity, dosage sensitivity, clinical actionability, and variant pathogenicity via MCP. STDIO or Streamable HTTP.",
+      "category": "Science",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/clingen-mcp-server"
+    },
+    {
       "name": "clinicaltrialsgov-mcp-server",
       "source": {
         "source": "github",

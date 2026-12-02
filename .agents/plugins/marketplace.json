@@ -445,6 +445,28 @@
       "category": "Security"
     },
     {
+      "name": "clingen-mcp-server",
+      "interface": {
+        "displayName": "clingen-mcp-server",
+        "shortDescription": "Query ClinGen expert-panel curations for gene validity, dosage sensitivity, clinical actionability, and variant pathogenicity via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Find expert-panel gene–disease assertions, dosage evidence for genes and copy-number intervals, and Adult and Pediatric actionability reports. Search the Evidence Repository for variant classifications and retrieve criterion assessments by UUID. Bulk queries use a local mirror with source dates and coverage on every result.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/clingen-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/clingen-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Science"
+    },
+    {
       "name": "clinicaltrialsgov-mcp-server",
       "interface": {
         "displayName": "clinicaltrialsgov-mcp-server",
