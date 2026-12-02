@@ -93,6 +93,28 @@
       "category": "Security"
     },
     {
+      "name": "austria-parliament-mcp-server",
+      "interface": {
+        "displayName": "austria-parliament-mcp-server",
+        "shortDescription": "Trace Austrian bills, club votes and debates, read plenary records, and look up members via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Research Austria’s National Council and Federal Council using the official Parliament record. Follow legislation from its introduction through club votes, plenary debates, and Federal Law Gazette citations. Read eligible protocol text, look up members and their mandates, and check the source and reuse terms supplied with each result.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/austria-parliament-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/austria-parliament-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Government Data"
+    },
+    {
       "name": "aviation-weather-mcp-server",
       "interface": {
         "displayName": "aviation-weather-mcp-server",

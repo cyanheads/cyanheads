@@ -58,6 +58,19 @@
       "homepage": "https://github.com/cyanheads/attack-surface-mcp-server"
     },
     {
+      "name": "austria-parliament-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/austria-parliament-mcp-server"
+      },
+      "description": "Trace Austrian bills, club votes and debates, read plenary records, and look up members via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/austria-parliament-mcp-server"
+    },
+    {
       "name": "aviation-weather-mcp-server",
       "source": {
         "source": "github",
