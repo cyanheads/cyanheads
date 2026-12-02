@@ -1788,6 +1788,28 @@
       "category": "Research"
     },
     {
+      "name": "italy-legislation-mcp-server",
+      "interface": {
+        "displayName": "italy-legislation-mcp-server",
+        "shortDescription": "Search Italian state legislation, read articles by date, and trace amendments via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search Normattiva for Italian state acts and resolve citations to their Gazzetta Ufficiale publication. Read the Italian text of an article as originally published or in force on a given date. Browse the current act, inspect its lifecycle, and see which modifying acts Normattiva reports.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/italy-legislation-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/italy-legislation-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Government Data"
+    },
+    {
       "name": "japan-legislation-mcp-server",
       "interface": {
         "displayName": "japan-legislation-mcp-server",

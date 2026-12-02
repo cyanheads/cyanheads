@@ -1059,6 +1059,19 @@
       "homepage": "https://github.com/cyanheads/ioda-outages-mcp-server"
     },
     {
+      "name": "italy-legislation-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/italy-legislation-mcp-server"
+      },
+      "description": "Search Italian state legislation, read articles by date, and trace amendments via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/italy-legislation-mcp-server"
+    },
+    {
       "name": "japan-legislation-mcp-server",
       "source": {
         "source": "github",
