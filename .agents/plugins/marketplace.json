@@ -1414,6 +1414,28 @@
       "category": "Data"
     },
     {
+      "name": "genealogy-mcp-server",
+      "interface": {
+        "displayName": "genealogy-mcp-server",
+        "shortDescription": "Search WikiTree family trees, Open Archives records and transcriptions, and US vital, veteran, and burial indexes via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search WikiTree family trees, Open Archives records and transcriptions, and US vital, veteran, and burial indexes via MCP. STDIO or Streamable HTTP.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/genealogy-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/genealogy-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data"
+    },
+    {
       "name": "geonames-mcp-server",
       "interface": {
         "displayName": "geonames-mcp-server",
