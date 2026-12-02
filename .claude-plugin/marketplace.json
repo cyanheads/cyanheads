@@ -799,6 +799,19 @@
       "homepage": "https://github.com/cyanheads/first-epss-mcp-server"
     },
     {
+      "name": "france-parliament-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/france-parliament-mcp-server"
+      },
+      "description": "Search members, bills, votes, and amendments from both chambers of France’s Parliament via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/france-parliament-mcp-server"
+    },
+    {
       "name": "gbif-biodiversity-mcp-server",
       "source": {
         "source": "github",

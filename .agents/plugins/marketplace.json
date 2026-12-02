@@ -1348,6 +1348,28 @@
       "category": "Security"
     },
     {
+      "name": "france-parliament-mcp-server",
+      "interface": {
+        "displayName": "france-parliament-mcp-server",
+        "shortDescription": "Search members, bills, votes, and amendments from both chambers of France’s Parliament via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Follow legislation across the Assemblée nationale and Sénat, inspect roll calls by member or group, and read full amendment text with official source links. Initialize the shared local SQLite mirror from the command line before querying.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/france-parliament-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/france-parliament-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Government Data"
+    },
+    {
       "name": "gbif-biodiversity-mcp-server",
       "interface": {
         "displayName": "gbif-biodiversity-mcp-server",
