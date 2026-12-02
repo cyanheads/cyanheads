@@ -773,6 +773,19 @@
       "homepage": "https://github.com/cyanheads/fema-mcp-server"
     },
     {
+      "name": "finland-law-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/finland-law-mcp-server"
+      },
+      "description": "Read Finnish statutes, amendments, court decisions, and government proposals from Finlex via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/finland-law-mcp-server"
+    },
+    {
       "name": "finnhub-mcp-server",
       "source": {
         "source": "github",

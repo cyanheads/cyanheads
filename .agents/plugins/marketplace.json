@@ -1304,6 +1304,28 @@
       "category": "Government Data"
     },
     {
+      "name": "finland-law-mcp-server",
+      "interface": {
+        "displayName": "finland-law-mcp-server",
+        "shortDescription": "Read Finnish statutes, amendments, court decisions, and government proposals from Finlex via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search Finnish and Swedish legal material from Finlex by title or metadata, resolve written citations, and read statutes, court decisions, and government proposals. Trace amendments and preparatory works, compare the authentic wording in the Statute Book with adopted consolidations, or request wording on a date with source evidence for established and unresolved provisions.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/finland-law-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/finland-law-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Government Data"
+    },
+    {
       "name": "finnhub-mcp-server",
       "interface": {
         "displayName": "finnhub-mcp-server",
