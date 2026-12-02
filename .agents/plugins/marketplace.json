@@ -731,6 +731,28 @@
       "category": "Productivity"
     },
     {
+      "name": "denmark-legislation-mcp-server",
+      "interface": {
+        "displayName": "denmark-legislation-mcp-server",
+        "shortDescription": "Search Danish legislation, read provisions, and trace amendments in Retsinformation via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search Danish legislation, read provisions, and trace amendments in Retsinformation via MCP. STDIO or Streamable HTTP.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/denmark-legislation-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/denmark-legislation-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Government Data"
+    },
+    {
       "name": "devops-status-mcp-server",
       "interface": {
         "displayName": "devops-status-mcp-server",

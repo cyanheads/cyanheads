@@ -435,6 +435,19 @@
       "homepage": "https://github.com/cyanheads/datamuse-mcp-server"
     },
     {
+      "name": "denmark-legislation-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/denmark-legislation-mcp-server"
+      },
+      "description": "Search Danish legislation, read provisions, and trace amendments in Retsinformation via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/denmark-legislation-mcp-server"
+    },
+    {
       "name": "devops-status-mcp-server",
       "source": {
         "source": "github",
