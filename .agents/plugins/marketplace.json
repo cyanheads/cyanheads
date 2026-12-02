@@ -2184,6 +2184,28 @@
       "category": "Government Data"
     },
     {
+      "name": "norway-legislation-mcp-server",
+      "interface": {
+        "displayName": "norway-legislation-mcp-server",
+        "shortDescription": "Read Norwegian laws and regulations, resolve citations, search provisions, and trace amendments via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search Norwegian legislation and Norsk Lovtidend announcements from a local Lovdata mirror. Resolve legal citations to a specific edition, read provisions, follow the authority for regulations, and trace amending acts to their published evidence.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/norway-legislation-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/norway-legislation-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Government Data"
+    },
+    {
       "name": "npi-providers-mcp-server",
       "interface": {
         "displayName": "npi-providers-mcp-server",

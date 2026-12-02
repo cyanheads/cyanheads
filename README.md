@@ -186,25 +186,26 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 </tr>
 <tr>
 <td><a href="https://github.com/cyanheads/nonprofit-explorer-mcp-server">nonprofit-explorer-mcp-server</a> • <a href="https://nonprofit-explorer.caseyjhand.com/">/mcp</a></td>
+<td><a href="https://github.com/cyanheads/norway-legislation-mcp-server">norway-legislation-mcp-server</a></td>
 <td><a href="https://github.com/cyanheads/openfec-mcp-server">openfec-mcp-server</a> • <a href="https://openfec.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/openstates-mcp-server">openstates-mcp-server</a> • <a href="https://openstates.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/openstates-mcp-server">openstates-mcp-server</a> • <a href="https://openstates.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/reliefweb-mcp-server">reliefweb-mcp-server</a> • <a href="https://reliefweb.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/ris-austria-mcp-server">ris-austria-mcp-server</a> • <a href="https://ris-austria.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/sanctions-screening-mcp-server">sanctions-screening-mcp-server</a> • <a href="https://sanctions-screening.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/sanctions-screening-mcp-server">sanctions-screening-mcp-server</a> • <a href="https://sanctions-screening.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/socrata-mcp-server">socrata-mcp-server</a> • <a href="https://socrata.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/sweden-parliament-mcp-server">sweden-parliament-mcp-server</a> • <a href="https://sweden-parliament.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/switzerland-parliament-mcp-server">switzerland-parliament-mcp-server</a> • <a href="https://switzerland-parliament.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/switzerland-parliament-mcp-server">switzerland-parliament-mcp-server</a> • <a href="https://switzerland-parliament.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/uk-legislation-mcp-server">uk-legislation-mcp-server</a> • <a href="https://uk-legislation.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/uk-parliament-mcp-server">uk-parliament-mcp-server</a> • <a href="https://uk-parliament.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/uk-police-crime-mcp-server">uk-police-crime-mcp-server</a> • <a href="https://uk-police-crime.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/cyanheads/uk-police-crime-mcp-server">uk-police-crime-mcp-server</a> • <a href="https://uk-police-crime.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/us-lobbying-mcp-server">us-lobbying-mcp-server</a> • <a href="https://us-lobbying.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/usaspending-mcp-server">usaspending-mcp-server</a> • <a href="https://usaspending.caseyjhand.com/">/mcp</a></td>
 </tr>
