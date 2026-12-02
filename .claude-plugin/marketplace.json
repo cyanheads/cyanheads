@@ -864,6 +864,19 @@
       "homepage": "https://github.com/cyanheads/geonames-mcp-server"
     },
     {
+      "name": "germany-parliament-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/germany-parliament-mcp-server"
+      },
+      "description": "Track German parliamentary proceedings, read printed papers and plenary protocols, and find parliamentary activities and persons via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/germany-parliament-mcp-server"
+    },
+    {
       "name": "gnomad-genetics-mcp-server",
       "source": {
         "source": "github",

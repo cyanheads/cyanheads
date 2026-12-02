@@ -1458,6 +1458,28 @@
       "category": "Data"
     },
     {
+      "name": "germany-parliament-mcp-server",
+      "interface": {
+        "displayName": "germany-parliament-mcp-server",
+        "shortDescription": "Track German parliamentary proceedings, papers, protocols, activities, and people.",
+        "longDescription": "Follow legislation and other business through Germany's Bundestag and Bundesrat. Find a proceeding in DIP, trace its steps, and read the cited printed pages from the official PDF or retrieve whole-document DIP text. Find parliamentarians by name, then look up their speeches, questions, and other activities. Results carry official citations where available. Requires BUNDESTAG_API_KEY, available from the DIP API help page.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/germany-parliament-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/germany-parliament-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Government Data"
+    },
+    {
       "name": "gnomad-genetics-mcp-server",
       "interface": {
         "displayName": "gnomad-genetics-mcp-server",
