@@ -1072,6 +1072,19 @@
       "homepage": "https://github.com/cyanheads/italy-legislation-mcp-server"
     },
     {
+      "name": "italy-parliament-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/italy-parliament-mcp-server"
+      },
+      "description": "Trace bills, votes, members, questions, and debates in both chambers of Italy’s Parliament via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/italy-parliament-mcp-server"
+    },
+    {
       "name": "japan-legislation-mcp-server",
       "source": {
         "source": "github",
