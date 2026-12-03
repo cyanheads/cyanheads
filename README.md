@@ -176,7 +176,7 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 </tr>
 <tr>
 <td><a href="https://github.com/cyanheads/france-parliament-mcp-server">france-parliament-mcp-server</a> • <a href="https://france-parliament.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/germany-parliament-mcp-server">germany-parliament-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/germany-parliament-mcp-server">germany-parliament-mcp-server</a> • <a href="https://germany-parliament.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/grantsgov-mcp-server">grantsgov-mcp-server</a> • <a href="https://grantsgov.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>

@@ -1077,7 +1077,7 @@
         "source": "github",
         "repo": "cyanheads/italy-parliament-mcp-server"
       },
-      "description": "Trace bills, votes, members, questions, and debates in both chambers of Italy’s Parliament via MCP. STDIO or Streamable HTTP.",
+      "description": "Trace bills through both chambers of Italy’s Parliament, read roll calls, and search members, questions, and debates via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
