@@ -96,7 +96,7 @@
       "name": "australia-parliament-mcp-server",
       "interface": {
         "displayName": "australia-parliament-mcp-server",
-        "shortDescription": "Search Australian federal Hansard, read divisions and votes, and look up parliamentarians via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Read and search Australian federal Hansard and recorded votes, and look up parliamentarians via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Read House and Senate Hansard from February 2006 onward, including speeches, recorded votes and pairs. Find federal parliamentarians by name and look up their official service histories in the Parliamentary Handbook. The live tools need no API key. Initialize a local SQLite mirror to search across sitting days by text, speaker, bill or voter.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -118,7 +118,7 @@
       "name": "austria-parliament-mcp-server",
       "interface": {
         "displayName": "austria-parliament-mcp-server",
-        "shortDescription": "Trace Austrian bills, club votes and debates, read plenary records, and look up members via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Trace Austrian Parliament bills through club votes and debates, read plenary protocols, and look up members via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Research Austria’s National Council and Federal Council using the official Parliament record. Follow legislation from its introduction through club votes, plenary debates, and Federal Law Gazette citations. Read eligible protocol text, look up members and their mandates, and check the source and reuse terms supplied with each result.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -778,8 +778,8 @@
       "name": "denmark-legislation-mcp-server",
       "interface": {
         "displayName": "denmark-legislation-mcp-server",
-        "shortDescription": "Search Danish legislation, read provisions, and trace amendments in Retsinformation via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Search Danish legislation, read provisions, and trace amendments in Retsinformation via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Search Danish legislation in Retsinformation, resolve citations, read provisions, trace amendments via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search Danish legislation in Retsinformation, resolve citations, read provisions, trace amendments via MCP. STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1087,8 +1087,8 @@
       "name": "faa-aircraft-registry-mcp-server",
       "interface": {
         "displayName": "faa-aircraft-registry-mcp-server",
-        "shortDescription": "Decode N-numbers to aircraft, engine, status, and owner, and search the US civil aircraft registry by owner, type, or state — offline, keyless.",
-        "longDescription": "Offline lookup of the US civil aircraft registry from the FAA's public-domain Releasable Aircraft Database, indexed locally as SQLite + FTS5. Decode an N-number to its aircraft, engine, year, status, and owner; search by owner, make/model, state, type, or Mode S code; decode manufacturer/engine codes to specs; and resolve active/deregistered/reserved status. Keyless with no runtime network. Owner PII is redacted by default.",
+        "shortDescription": "Decode N-numbers to aircraft, engine, status, and owner, search the US civil aircraft registry by owner, type, or state, and search cancellations by serial, model code, export country, or date — offline, keyless.",
+        "longDescription": "Offline lookup of the US civil aircraft registry from the FAA's public-domain Releasable Aircraft Database, indexed locally as SQLite + FTS5. Decode an N-number to its aircraft, engine, year, status, and owner; search by owner, make/model, state, type, or Mode S code; search cancellations by serial, model code, export country, or cancel date; decode manufacturer/engine codes to specs; and resolve active/deregistered/reserved status. Keyless with no runtime network. Owner PII is redacted by default.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1373,8 +1373,8 @@
       "name": "france-parliament-mcp-server",
       "interface": {
         "displayName": "france-parliament-mcp-server",
-        "shortDescription": "Search members, bills, votes, and amendments from both chambers of France’s Parliament via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Follow legislation across the Assemblée nationale and Sénat, inspect roll calls by member or group, and read full amendment text with official source links. Initialize the shared local SQLite mirror from the command line before querying.",
+        "shortDescription": "Search deputies, senators, bills, roll-call votes, and amendments from France's Assemblée nationale and Sénat via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Follow a bill through the Assemblée nationale and Sénat, see how each member or political group voted on a roll call, and read amendment text with official source links. The tools read a local SQLite mirror of the official open data: build it once with npx -y @cyanheads/france-parliament-mcp-server mirror:init before querying.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1483,8 +1483,8 @@
       "name": "germany-parliament-mcp-server",
       "interface": {
         "displayName": "germany-parliament-mcp-server",
-        "shortDescription": "Track German parliamentary proceedings, papers, protocols, activities, and people.",
-        "longDescription": "Follow legislation and other business through Germany's Bundestag and Bundesrat. Find a proceeding in DIP, trace its steps, and read the cited printed pages from the official PDF or retrieve whole-document DIP text. Find parliamentarians by name, then look up their speeches, questions, and other activities. Results carry official citations where available. Requires BUNDESTAG_API_KEY, available from the DIP API help page.",
+        "shortDescription": "Track German Bundestag and Bundesrat proceedings, read printed papers and plenary protocols, and find people and their speeches, questions, and other parliamentary activities via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Follow bills and other business through Germany's Bundestag and Bundesrat in DIP, their joint documentation system. Find a proceeding, trace its steps, and read the printed pages a step cites from the official PDF, or a paper's or protocol's whole text from DIP. Find people by name, then look up their speeches, questions, and other activities. Results carry official citations such as BT-Drs. 21/3794. Requires BUNDESTAG_API_KEY from the DIP API help page.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1593,8 +1593,8 @@
       "name": "hhs-oig-exclusions-mcp-server",
       "interface": {
         "displayName": "hhs-oig-exclusions-mcp-server",
-        "shortDescription": "Screen people and businesses against the HHS OIG exclusion list (LEIE) by name, NPI, or UPIN, and browse active exclusions via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Screen a roster of people or businesses against a local copy of the HHS OIG List of Excluded Individuals/Entities. Review exact and fuzzy name candidates, look up NPIs, UPINs, and exclusion IDs, browse active exclusions by published attributes, and check which edition and reinstatement months the mirror holds. Verify candidate identities in the official OIG Online Searchable Database.",
+        "shortDescription": "Screen people and businesses on the HHS OIG LEIE by name, NPI, or UPIN. Browse active exclusions and retained reinstatements via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Screen a roster of people or businesses against a local copy of the HHS OIG List of Excluded Individuals/Entities. Review exact and fuzzy name candidates, look up NPIs, UPINs, and exclusion IDs, browse active exclusions and retained reinstatements by published attributes, and check which edition and reinstatement months the mirror holds. Verify candidate identities in the official OIG Online Searchable Database.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1791,8 +1791,8 @@
       "name": "italy-legislation-mcp-server",
       "interface": {
         "displayName": "italy-legislation-mcp-server",
-        "shortDescription": "Search Italian state legislation, read articles by date, and trace amendments via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Search Normattiva for Italian state acts and resolve citations to their Gazzetta Ufficiale publication. Read the Italian text of an article as originally published or in force on a given date. Browse the current act, inspect its lifecycle, and see which modifying acts Normattiva reports.",
+        "shortDescription": "Search Italian state legislation in Normattiva, resolve citations, read articles in force on any date, and trace amendments via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Italian state legislation from Normattiva, published by the Istituto Poligrafico e Zecca dello Stato. Search acts, resolve citations to their Gazzetta Ufficiale publication, read articles as originally published or in force on a given date, browse the current consolidated text and its lifecycle, and follow recent changes.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2209,8 +2209,8 @@
       "name": "norway-legislation-mcp-server",
       "interface": {
         "displayName": "norway-legislation-mcp-server",
-        "shortDescription": "Read Norwegian laws and regulations, resolve citations, search provisions, and trace amendments via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Search Norwegian legislation and Norsk Lovtidend announcements from a local Lovdata mirror. Resolve legal citations to a specific edition, read provisions, follow the authority for regulations, and trace amending acts to their published evidence.",
+        "shortDescription": "Search and read Norwegian laws and regulations from Lovdata, resolve legal citations, find regulations made under an Act, and trace amendments via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search Norwegian laws, regulations, and Norsk Lovtidend announcements from a local mirror of Lovdata's public data. Resolve legal citations to a specific edition, read provisions, find the regulations made under an Act, and trace amending acts to their published evidence.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"

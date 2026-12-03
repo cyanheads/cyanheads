@@ -100,7 +100,7 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 </tr>
 <tr>
 <td><a href="https://github.com/cyanheads/cdc-health-mcp-server">cdc-health-mcp-server</a> • <a href="https://cdc.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/clingen-mcp-server">clingen-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/clingen-mcp-server">clingen-mcp-server</a> • <a href="https://clingen.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/clinicaltrialsgov-mcp-server">clinicaltrialsgov-mcp-server</a> • <a href="https://clinicaltrials.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
@@ -150,18 +150,18 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 <th colspan="3" align="left">Government &amp; Law</th>
 </tr>
 <tr>
-<td><a href="https://github.com/cyanheads/australia-parliament-mcp-server">australia-parliament-mcp-server</a></td>
-<td><a href="https://github.com/cyanheads/austria-parliament-mcp-server">austria-parliament-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/australia-parliament-mcp-server">australia-parliament-mcp-server</a> • <a href="https://australia-parliament.caseyjhand.com/">/mcp</a></td>
+<td><a href="https://github.com/cyanheads/austria-parliament-mcp-server">austria-parliament-mcp-server</a> • <a href="https://austria-parliament.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/brazil-legislation-mcp-server">brazil-legislation-mcp-server</a> • <a href="https://brazil-legislation.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/cyanheads/brazil-parliament-mcp-server">brazil-parliament-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/brazil-parliament-mcp-server">brazil-parliament-mcp-server</a> • <a href="https://brazil-parliament.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/canada-parliament-mcp-server">canada-parliament-mcp-server</a> • <a href="https://canada-parliament.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/congressgov-mcp-server">congressgov-mcp-server</a> • <a href="https://congressgov.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/cyanheads/courtlistener-mcp-server">courtlistener-mcp-server</a> • <a href="https://courtlistener.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/denmark-legislation-mcp-server">denmark-legislation-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/denmark-legislation-mcp-server">denmark-legislation-mcp-server</a> • <a href="https://denmark-legislation.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/eu-parliament-mcp-server">eu-parliament-mcp-server</a> • <a href="https://eu-parliament.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
@@ -172,22 +172,22 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 <tr>
 <td><a href="https://github.com/cyanheads/federal-regulations-mcp-server">federal-regulations-mcp-server</a> • <a href="https://federal-regulations.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/fema-mcp-server">fema-mcp-server</a> • <a href="https://fema.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/finland-law-mcp-server">finland-law-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/finland-law-mcp-server">finland-law-mcp-server</a> • <a href="https://finland-law.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/cyanheads/france-parliament-mcp-server">france-parliament-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/france-parliament-mcp-server">france-parliament-mcp-server</a> • <a href="https://france-parliament.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/germany-parliament-mcp-server">germany-parliament-mcp-server</a></td>
 <td><a href="https://github.com/cyanheads/grantsgov-mcp-server">grantsgov-mcp-server</a> • <a href="https://grantsgov.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/cyanheads/italy-legislation-mcp-server">italy-legislation-mcp-server</a></td>
-<td><a href="https://github.com/cyanheads/italy-parliament-mcp-server">italy-parliament-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/italy-legislation-mcp-server">italy-legislation-mcp-server</a> • <a href="https://italy-legislation.caseyjhand.com/">/mcp</a></td>
+<td><a href="https://github.com/cyanheads/italy-parliament-mcp-server">italy-parliament-mcp-server</a> • <a href="https://italy-parliament.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/japan-legislation-mcp-server">japan-legislation-mcp-server</a> • <a href="https://japan-legislation.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/cyanheads/japan-parliament-mcp-server">japan-parliament-mcp-server</a> • <a href="https://japan-parliament.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/nonprofit-explorer-mcp-server">nonprofit-explorer-mcp-server</a> • <a href="https://nonprofit-explorer.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/norway-legislation-mcp-server">norway-legislation-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/norway-legislation-mcp-server">norway-legislation-mcp-server</a> • <a href="https://norway-legislation.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/cyanheads/openfec-mcp-server">openfec-mcp-server</a> • <a href="https://openfec.caseyjhand.com/">/mcp</a></td>
@@ -282,7 +282,7 @@ Browse every hosted server and its tools, with endpoints and install snippets, o
 <tr>
 <td><a href="https://github.com/cyanheads/art-institute-chicago-mcp-server">art-institute-chicago-mcp-server</a> • <a href="https://art-institute-chicago.caseyjhand.com/">/mcp</a></td>
 <td><a href="https://github.com/cyanheads/datamuse-mcp-server">datamuse-mcp-server</a> • <a href="https://datamuse.caseyjhand.com/">/mcp</a></td>
-<td><a href="https://github.com/cyanheads/genealogy-mcp-server">genealogy-mcp-server</a></td>
+<td><a href="https://github.com/cyanheads/genealogy-mcp-server">genealogy-mcp-server</a> • <a href="https://genealogy.caseyjhand.com/">/mcp</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/cyanheads/gutenberg-mcp-server">gutenberg-mcp-server</a> • <a href="https://gutenberg.caseyjhand.com/">/mcp</a></td>

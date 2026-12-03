@@ -63,7 +63,7 @@
         "source": "github",
         "repo": "cyanheads/australia-parliament-mcp-server"
       },
-      "description": "Search Australian federal Hansard, read divisions and votes, and look up parliamentarians via MCP. STDIO or Streamable HTTP.",
+      "description": "Read and search Australian federal Hansard and recorded votes, and look up parliamentarians via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -76,7 +76,7 @@
         "source": "github",
         "repo": "cyanheads/austria-parliament-mcp-server"
       },
-      "description": "Trace Austrian bills, club votes and debates, read plenary records, and look up members via MCP. STDIO or Streamable HTTP.",
+      "description": "Trace Austrian Parliament bills through club votes and debates, read plenary protocols, and look up members via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -466,7 +466,7 @@
         "source": "github",
         "repo": "cyanheads/denmark-legislation-mcp-server"
       },
-      "description": "Search Danish legislation, read provisions, and trace amendments in Retsinformation via MCP. STDIO or Streamable HTTP.",
+      "description": "Search Danish legislation in Retsinformation, resolve citations, read provisions, trace amendments via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -648,7 +648,7 @@
         "source": "github",
         "repo": "cyanheads/faa-aircraft-registry-mcp-server"
       },
-      "description": "Decode N-numbers to aircraft, engine, status, and owner, and search the US civil aircraft registry by owner, type, or state — offline, keyless.",
+      "description": "Decode N-numbers to aircraft, engine, status, and owner, search the US civil aircraft registry by owner, type, or state, and search cancellations by serial, model code, export country, or date — offline, keyless.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -817,7 +817,7 @@
         "source": "github",
         "repo": "cyanheads/france-parliament-mcp-server"
       },
-      "description": "Search members, bills, votes, and amendments from both chambers of France’s Parliament via MCP. STDIO or Streamable HTTP.",
+      "description": "Search deputies, senators, bills, roll-call votes, and amendments from France's Assemblée nationale and Sénat via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -882,7 +882,7 @@
         "source": "github",
         "repo": "cyanheads/germany-parliament-mcp-server"
       },
-      "description": "Track German parliamentary proceedings, read printed papers and plenary protocols, and find parliamentary activities and persons via MCP. STDIO or Streamable HTTP.",
+      "description": "Track German Bundestag and Bundesrat proceedings, read printed papers and plenary protocols, and find people and their speeches, questions, and other parliamentary activities via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -947,7 +947,7 @@
         "source": "github",
         "repo": "cyanheads/hhs-oig-exclusions-mcp-server"
       },
-      "description": "Screen people and businesses against the HHS OIG exclusion list (LEIE) by name, NPI, or UPIN, and browse active exclusions via MCP. STDIO or Streamable HTTP.",
+      "description": "Screen people and businesses on the HHS OIG LEIE by name, NPI, or UPIN. Browse active exclusions and retained reinstatements via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -1064,7 +1064,7 @@
         "source": "github",
         "repo": "cyanheads/italy-legislation-mcp-server"
       },
-      "description": "Search Italian state legislation, read articles by date, and trace amendments via MCP. STDIO or Streamable HTTP.",
+      "description": "Search Italian state legislation in Normattiva, resolve citations, read articles in force on any date, and trace amendments via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -1311,7 +1311,7 @@
         "source": "github",
         "repo": "cyanheads/norway-legislation-mcp-server"
       },
-      "description": "Read Norwegian laws and regulations, resolve citations, search provisions, and trace amendments via MCP. STDIO or Streamable HTTP.",
+      "description": "Search and read Norwegian laws and regulations from Lovdata, resolve legal citations, find regulations made under an Act, and trace amendments via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
