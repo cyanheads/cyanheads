@@ -3555,8 +3555,8 @@
       "name": "wikipedia-mcp-server",
       "interface": {
         "displayName": "wikipedia-mcp-server",
-        "shortDescription": "Search and read Wikipedia articles and sections, list cited references, nearby pages, and languages.",
-        "longDescription": "MCP server providing encyclopedic context via the MediaWiki REST API and Action API. Supports full-text search, article summaries with Wikidata QIDs, section-targeted reads, an article's cited references, geographic proximity search, and language edition discovery across all Wikipedia language editions.",
+        "shortDescription": "Search and read Wikipedia articles, sections, references, edit history, pageviews, and languages.",
+        "longDescription": "MCP server providing encyclopedic context via the MediaWiki REST API, Action API, and Wikimedia Analytics Pageviews API. Supports full-text search, article summaries with Wikidata QIDs, current and historical section-targeted reads, cited references, revision history, pageview counts, geographic proximity search, and language edition discovery across all Wikipedia language editions.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
