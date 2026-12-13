@@ -283,6 +283,7 @@ bunx @cyanheads/mcp-ts-core init demo
 - [mcp-ts-core](https://github.com/cyanheads/mcp-ts-core) · Agent-native TypeScript framework for MCP servers
 - [model-context-protocol-resources](https://github.com/cyanheads/model-context-protocol-resources) · MCP guides and example servers
 - [paintscript](https://github.com/cyanheads/paintscript) · Simulate brush strokes with JavaScript
+- [pelagia](https://github.com/cyanheads/pelagia) · Guide a bioluminescent jellyfish through a WebGL ocean
 - [pixoo-toolkit](https://github.com/cyanheads/pixoo-toolkit) · Draw on Divoom LED displays
 - [repo-map](https://github.com/cyanheads/repo-map) · Visualize a codebase
 - [scholarly-parse](https://github.com/cyanheads/scholarly-parse) · Turn papers and PDFs into Markdown
