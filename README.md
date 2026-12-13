@@ -278,7 +278,6 @@ bunx @cyanheads/mcp-ts-core init demo
 
 ## Other projects
 
-- [claude-sidebar-modifier](https://github.com/cyanheads/claude-sidebar-modifier) · Claude sidebar browser extension
 - [mcp-crosscheck](https://github.com/cyanheads/mcp-crosscheck) · Compare tool schemas across MCP clients
 - [mcp-reporter](https://github.com/cyanheads/mcp-reporter) · MCP capability reports
 - [mcp-ts-core](https://github.com/cyanheads/mcp-ts-core) · Agent-native TypeScript framework for MCP servers
