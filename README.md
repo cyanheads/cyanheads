@@ -8,7 +8,7 @@ I build MCP servers and developer tools in Seattle.
 
 </div>
 
-## MCP servers
+## MCP Servers & Public Endpoints
 
 <details>
 <summary><strong>Science & Research [23]</strong> · PubMed, arXiv, OpenAlex...</summary>
@@ -266,7 +266,7 @@ I build MCP servers and developer tools in Seattle.
 
 [Explore the Fleet Map](https://fleet.caseyjhand.com)
 
-## Build your own server
+## Build Your Own Server
 
 [@cyanheads/mcp-ts-core](https://github.com/cyanheads/mcp-ts-core) is my agent-native TypeScript framework for [MCP](https://modelcontextprotocol.io). It runs on [Bun](https://bun.sh), Node.js or Cloudflare Workers.
 
@@ -274,7 +274,7 @@ I build MCP servers and developer tools in Seattle.
 bunx @cyanheads/mcp-ts-core init demo
 ```
 
-## Other projects
+## Other Projects
 
 - [mcp-crosscheck](https://github.com/cyanheads/mcp-crosscheck) · Compare tool schemas across MCP clients
 - [mcp-reporter](https://github.com/cyanheads/mcp-reporter) · MCP capability reports
