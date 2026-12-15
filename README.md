@@ -10,8 +10,6 @@ I build MCP servers and developer tools in Seattle.
 
 ## MCP servers
 
-Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s connection details.
-
 <details>
 <summary><strong>Science & Research [23]</strong> · PubMed, arXiv, OpenAlex...</summary>
 
