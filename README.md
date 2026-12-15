@@ -13,7 +13,7 @@ I build MCP servers and developer tools in Seattle.
 Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s connection details.
 
 <details>
-<summary><strong>Science and research</strong> · PubMed, arXiv, OpenAlex</summary>
+<summary><strong>Science & Research [23]</strong> · PubMed, arXiv, OpenAlex...</summary>
 
 - [**arxiv**-mcp-server](https://github.com/cyanheads/arxiv-mcp-server) · [/mcp](https://arxiv.caseyjhand.com/) · Research preprints and full text
 - [**biorxiv**-mcp-server](https://github.com/cyanheads/biorxiv-mcp-server) · [/mcp](https://biorxiv.caseyjhand.com/) · bioRxiv and medRxiv preprints
@@ -42,7 +42,7 @@ Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s
 </details>
 
 <details>
-<summary><strong>Health and food</strong> · ClinicalTrials.gov, openFDA, USDA</summary>
+<summary><strong>Health & Food [12]</strong> · ClinicalTrials.gov, openFDA, USDA...</summary>
 
 - [**cdc-health**-mcp-server](https://github.com/cyanheads/cdc-health-mcp-server) · [/mcp](https://cdc.caseyjhand.com/) · CDC public health datasets
 - [**clingen**-mcp-server](https://github.com/cyanheads/clingen-mcp-server) · [/mcp](https://clingen.caseyjhand.com/) · Clinical genetics evidence
@@ -60,7 +60,7 @@ Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s
 </details>
 
 <details>
-<summary><strong>Weather and environment</strong> · NOAA, USGS, Open-Meteo</summary>
+<summary><strong>Weather & Environment [15]</strong> · NOAA, USGS, Open-Meteo...</summary>
 
 - [**astronomy**-mcp-server](https://github.com/cyanheads/astronomy-mcp-server) · [/mcp](https://astronomy.caseyjhand.com/) · Planet positions and sky events
 - [**aviation-weather**-mcp-server](https://github.com/cyanheads/aviation-weather-mcp-server) · [/mcp](https://aviation-weather.caseyjhand.com/) · Flight weather reports and forecasts
@@ -81,7 +81,7 @@ Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s
 </details>
 
 <details>
-<summary><strong>Maps and transit</strong> · OpenStreetMap, OneBusAway, WSDOT</summary>
+<summary><strong>Maps & Transit [12]</strong> · OpenStreetMap, OneBusAway, WSDOT...</summary>
 
 - [**faa-aircraft-registry**-mcp-server](https://github.com/cyanheads/faa-aircraft-registry-mcp-server) · [/mcp](https://faa-aircraft-registry.caseyjhand.com/) · US aircraft registration
 - [**faa-airmen-registry**-mcp-server](https://github.com/cyanheads/faa-airmen-registry-mcp-server) · [/mcp](https://faa-airmen-registry.caseyjhand.com/) · FAA airmen certificates
@@ -99,7 +99,7 @@ Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s
 </details>
 
 <details>
-<summary><strong>Government and law</strong> · Congress.gov, CourtListener, OpenFEC</summary>
+<summary><strong>Government & Law [16]</strong> · Congress.gov, CourtListener, OpenFEC...</summary>
 
 - [**congressgov**-mcp-server](https://github.com/cyanheads/congressgov-mcp-server) · [/mcp](https://congressgov.caseyjhand.com/) · US congressional bills and votes
 - [**courtlistener**-mcp-server](https://github.com/cyanheads/courtlistener-mcp-server) · [/mcp](https://courtlistener.caseyjhand.com/) · US court opinions and federal dockets
@@ -121,7 +121,7 @@ Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s
 </details>
 
 <details>
-<summary><strong>Parliaments and legislation</strong> · UK, EU, Japan, Canada</summary>
+<summary><strong>Parliaments & Legislation [21]</strong> · UK, EU, Japan, Canada...</summary>
 
 - [**australia-parliament**-mcp-server](https://github.com/cyanheads/australia-parliament-mcp-server) · [/mcp](https://australia-parliament.caseyjhand.com/) · Australian Hansard and Parliament
 - [**austria-parliament**-mcp-server](https://github.com/cyanheads/austria-parliament-mcp-server) · [/mcp](https://austria-parliament.caseyjhand.com/) · Austrian Parliament
@@ -148,7 +148,7 @@ Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s
 </details>
 
 <details>
-<summary><strong>Economics and statistics</strong> · SEC EDGAR, Census, World Bank</summary>
+<summary><strong>Economics & Statistics [22]</strong> · SEC EDGAR, Census, World Bank...</summary>
 
 - [**bank-of-japan**-mcp-server](https://github.com/cyanheads/bank-of-japan-mcp-server) · [/mcp](https://bank-of-japan.caseyjhand.com/) · Japanese economic time series
 - [**bls-labor**-mcp-server](https://github.com/cyanheads/bls-labor-mcp-server) · [/mcp](https://bls-labor.caseyjhand.com/) · US wages, employment and inflation
@@ -176,7 +176,7 @@ Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s
 </details>
 
 <details>
-<summary><strong>Books and culture</strong> · Open Library, Smithsonian, Wikipedia</summary>
+<summary><strong>Books & Culture [14]</strong> · Open Library, Smithsonian, Wikipedia...</summary>
 
 - [**art-institute-chicago**-mcp-server](https://github.com/cyanheads/art-institute-chicago-mcp-server) · [/mcp](https://art-institute-chicago.caseyjhand.com/) · Chicago art collection and exhibitions
 - [**datamuse**-mcp-server](https://github.com/cyanheads/datamuse-mcp-server) · [/mcp](https://datamuse.caseyjhand.com/) · Related words and rhymes
@@ -196,7 +196,7 @@ Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s
 </details>
 
 <details>
-<summary><strong>Media and entertainment</strong> · Hacker News, MusicBrainz, TMDB</summary>
+<summary><strong>Media & Entertainment [10]</strong> · Hacker News, MusicBrainz, TMDB...</summary>
 
 - [**anime**-mcp-server](https://github.com/cyanheads/anime-mcp-server) · Anime and manga
 - [**bluesky**-mcp-server](https://github.com/cyanheads/bluesky-mcp-server) · [/mcp](https://bluesky.caseyjhand.com/) · Bluesky social network
@@ -212,7 +212,7 @@ Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s
 </details>
 
 <details>
-<summary><strong>Security and development</strong> · OSV, MDN, NIST</summary>
+<summary><strong>Security & Development [12]</strong> · OSV, MDN, NIST...</summary>
 
 - [**attack-surface**-mcp-server](https://github.com/cyanheads/attack-surface-mcp-server) · External asset inventory
 - [**browser-compat**-mcp-server](https://github.com/cyanheads/browser-compat-mcp-server) · [/mcp](https://browser-compat.caseyjhand.com/) · Web platform browser support
@@ -230,7 +230,7 @@ Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s
 </details>
 
 <details>
-<summary><strong>Workspace and apps</strong> · Git, Obsidian, Mailchimp</summary>
+<summary><strong>Workspace & Apps [12]</strong> · Git, Obsidian, Mailchimp...</summary>
 
 - [**atlas**-mcp-server](https://github.com/cyanheads/atlas-mcp-server) · Project and task management
 - [**calculator**-mcp-server](https://github.com/cyanheads/calculator-mcp-server) · [/mcp](https://calculator.caseyjhand.com/) · Math expressions and symbolic algebra
@@ -248,7 +248,7 @@ Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s
 </details>
 
 <details>
-<summary><strong>Hardware and notifications</strong> · macOS, Pixoo, ntfy</summary>
+<summary><strong>Hardware & Notifications [5]</strong> · macOS, Pixoo, ntfy...</summary>
 
 - [**clipboard**-mcp-server](https://github.com/cyanheads/clipboard-mcp-server) · System clipboard access
 - [**macos**-mcp-server](https://github.com/cyanheads/macos-mcp-server) · Mac apps, windows, audio and settings
@@ -259,7 +259,7 @@ Expand a topic to browse repositories. Select `/mcp` to view a hosted server’s
 </details>
 
 <details>
-<summary><strong>MCP utilities</strong> · Server discovery and workflows</summary>
+<summary><strong>MCP Utilities [2]</strong> · Server discovery and workflows</summary>
 
 - [**cyanheads**-mcp-server](https://github.com/cyanheads/cyanheads-mcp-server) · [/mcp](https://cyanheads.caseyjhand.com/) · Find MCP tools and client setup instructions
 - [**workflows**-mcp-server](https://github.com/cyanheads/workflows-mcp-server) · Multi-step YAML workflows
