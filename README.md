@@ -268,11 +268,13 @@ I build MCP servers and developer tools in Seattle.
 
 ## Build Your Own Server
 
-[@cyanheads/mcp-ts-core](https://github.com/cyanheads/mcp-ts-core) is my agent-native TypeScript framework for [MCP](https://modelcontextprotocol.io). It runs on [Bun](https://bun.sh), Node.js or Cloudflare Workers.
+[@cyanheads/mcp-ts-core](https://github.com/cyanheads/mcp-ts-core) is my TypeScript framework for MCP servers. Nearly every server above is built on it.
 
 ```bash
-bunx @cyanheads/mcp-ts-core init demo
+bunx @cyanheads/mcp-ts-core init my-mcp-server
 ```
+
+Open the new project in Claude Code, Codex or another agent and describe the server you want. It runs on Bun, Node.js or Cloudflare Workers.
 
 ## Other Projects
 
