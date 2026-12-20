@@ -89,7 +89,7 @@
         "source": "github",
         "repo": "cyanheads/aviation-weather-mcp-server"
       },
-      "description": "Fetch METARs, TAFs, PIREPs, domestic/international SIGMETs and CWAs from NWS AWC via MCP. AIRMETs not served. STDIO or Streamable HTTP.",
+      "description": "METARs, TAFs, PIREPs, domestic/international SIGMETs, CWAs, CONUS G-AIRMETs and Alaska AIRMETs from NWS AWC. STDIO or Streamable HTTP.",
       "category": "Science",
       "author": {
         "name": "cyanheads"
