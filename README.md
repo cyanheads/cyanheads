@@ -300,6 +300,7 @@ Open the new project in Claude Code, Codex or another agent and describe the ser
 - [scripts-ts](https://github.com/cyanheads/scripts-ts) · TypeScript automation scripts
 - [tonoscope](https://github.com/cyanheads/tonoscope) · Visualize sound with WebGPU
 - [TwilightAscensionRares](https://github.com/cyanheads/TwilightAscensionRares) · Track rare spawns in World of Warcraft
+- [vitrine](https://vitrine.caseyjhand.com/) · Draw glass creatures that sing in ray-traced light
 
 ---
 
