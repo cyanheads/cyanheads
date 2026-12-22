@@ -210,13 +210,14 @@ I build MCP servers and developer tools in Seattle.
 </details>
 
 <details>
-<summary><strong>Security & Development [12]</strong> · OSV, MDN, NIST...</summary>
+<summary><strong>Security & Development [13]</strong> · OSV, MDN, NIST...</summary>
 
 - [**attack-surface**-mcp-server](https://github.com/cyanheads/attack-surface-mcp-server) · External asset inventory
 - [**browser-compat**-mcp-server](https://github.com/cyanheads/browser-compat-mcp-server) · [/mcp](https://browser-compat.caseyjhand.com/) · Web platform browser support
 - [**cisa-cybersecurity**-mcp-server](https://github.com/cyanheads/cisa-cybersecurity-mcp-server) · [/mcp](https://cisa-cybersecurity.caseyjhand.com/) · CISA advisories and KEV catalog
 - [**devops-status**-mcp-server](https://github.com/cyanheads/devops-status-mcp-server) · [/mcp](https://devops-status.caseyjhand.com/) · Service status and incident reports
 - [**first-epss**-mcp-server](https://github.com/cyanheads/first-epss-mcp-server) · [/mcp](https://first-epss.caseyjhand.com/) · EPSS vulnerability scores
+- [**huggingface-hub**-mcp-server](https://github.com/cyanheads/huggingface-hub-mcp-server) · AI models, datasets, and Spaces
 - [**iana-registries**-mcp-server](https://github.com/cyanheads/iana-registries-mcp-server) · [/mcp](https://iana-registries.caseyjhand.com/) · IANA registries and RFCs
 - [**ioda-outages**-mcp-server](https://github.com/cyanheads/ioda-outages-mcp-server) · [/mcp](https://ioda-outages.caseyjhand.com/) · Internet outage reports
 - [**mitre-cwe**-mcp-server](https://github.com/cyanheads/mitre-cwe-mcp-server) · [/mcp](https://mitre-cwe.caseyjhand.com/) · Software weakness classifications

@@ -1634,6 +1634,28 @@
       "category": "Data"
     },
     {
+      "name": "huggingface-hub-mcp-server",
+      "interface": {
+        "displayName": "huggingface-hub-mcp-server",
+        "shortDescription": "Search Hugging Face models, datasets, and Spaces; check licenses and model lineage; read repository metadata, cards, and files via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Read-only access to public models, datasets, and Spaces on the Hugging Face Hub. An agent can search them, open a repository's record and README, list its files, branches, and tags, and read its text files at a chosen commit. That answers questions such as which speech recognition models are downloaded most and under which declared licenses, what a model was derived from, which files a repository holds and how large they are, or which Spaces use a given dataset. No API key is needed. The server writes nothing, runs no inference, and does not download weights.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/huggingface-hub-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/huggingface-hub-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
       "name": "iana-registries-mcp-server",
       "interface": {
         "displayName": "iana-registries-mcp-server",

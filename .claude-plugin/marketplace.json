@@ -968,6 +968,19 @@
       "homepage": "https://github.com/cyanheads/hn-mcp-server"
     },
     {
+      "name": "huggingface-hub-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/huggingface-hub-mcp-server"
+      },
+      "description": "Search Hugging Face models, datasets, and Spaces; check licenses and model lineage; read repository metadata, cards, and files via MCP. STDIO or Streamable HTTP.",
+      "category": "Developer Tools",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/huggingface-hub-mcp-server"
+    },
+    {
       "name": "iana-registries-mcp-server",
       "source": {
         "source": "github",
