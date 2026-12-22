@@ -8,7 +8,7 @@ I build MCP servers and developer tools in Seattle.
 
 </div>
 
-## MCP Servers & Public Endpoints
+## MCP Servers & Public Endpoints ([Fleet Map](https://fleet.caseyjhand.com))
 
 <details>
 <summary><strong>Science & Research [24]</strong> · PubMed, arXiv, OpenAlex...</summary>
@@ -273,8 +273,6 @@ I build MCP servers and developer tools in Seattle.
 - [**workflows**-mcp-server](https://github.com/cyanheads/workflows-mcp-server) · Multi-step YAML workflows
 
 </details>
-
-[Explore the Fleet Map](https://fleet.caseyjhand.com)
 
 ## Build Your Own Server
 
