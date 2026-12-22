@@ -276,7 +276,7 @@ I build MCP servers and developer tools in Seattle.
 
 ## Build Your Own Server
 
-[@cyanheads/mcp-ts-core](https://github.com/cyanheads/mcp-ts-core) is my TypeScript framework for MCP servers. Nearly every server above is built on it.
+[@cyanheads/mcp-ts-core](https://github.com/cyanheads/mcp-ts-core) is my TypeScript framework for MCP servers. All of my servers are built on it.
 
 ```bash
 bunx @cyanheads/mcp-ts-core init my-mcp-server
