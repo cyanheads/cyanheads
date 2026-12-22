@@ -1502,6 +1502,28 @@
       "category": "Government Data"
     },
     {
+      "name": "global-statistics-mcp-server",
+      "interface": {
+        "displayName": "global-statistics-mcp-server",
+        "shortDescription": "Search, compare, and query Our World in Data charts and indicators by country and year via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Read-only access to Our World in Data with no API key. Search charts by keyword, country, and topic, or search indicators by meaning, and read a dataset's documentation and the choices of a multi-view chart. Read observations for named countries or regions with each one's change over the period, and rank countries by value or by change. Datasets can be staged as DuckDB tables, then described and queried with SQL; dropping a staged table is an opt-in tool. Data results carry definitions, units, and credit to Our World in Data and the original producers.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/global-statistics-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/global-statistics-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data"
+    },
+    {
       "name": "gnomad-genetics-mcp-server",
       "interface": {
         "displayName": "gnomad-genetics-mcp-server",

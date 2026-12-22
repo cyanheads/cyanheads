@@ -890,6 +890,19 @@
       "homepage": "https://github.com/cyanheads/germany-parliament-mcp-server"
     },
     {
+      "name": "global-statistics-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/global-statistics-mcp-server"
+      },
+      "description": "Search, compare, and query Our World in Data charts and indicators by country and year via MCP. STDIO or Streamable HTTP.",
+      "category": "Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/global-statistics-mcp-server"
+    },
+    {
       "name": "gnomad-genetics-mcp-server",
       "source": {
         "source": "github",

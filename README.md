@@ -149,7 +149,7 @@ I build MCP servers and developer tools in Seattle.
 </details>
 
 <details>
-<summary><strong>Economics & Statistics [22]</strong> · SEC EDGAR, Census, World Bank...</summary>
+<summary><strong>Economics & Statistics [23]</strong> · SEC EDGAR, Census, World Bank...</summary>
 
 - [**bank-of-japan**-mcp-server](https://github.com/cyanheads/bank-of-japan-mcp-server) · [/mcp](https://bank-of-japan.caseyjhand.com/) · Japanese economic time series
 - [**bls-labor**-mcp-server](https://github.com/cyanheads/bls-labor-mcp-server) · [/mcp](https://bls-labor.caseyjhand.com/) · US wages, employment and inflation
@@ -164,6 +164,7 @@ I build MCP servers and developer tools in Seattle.
 - [**fdic-banks**-mcp-server](https://github.com/cyanheads/fdic-banks-mcp-server) · [/mcp](https://fdic-banks.caseyjhand.com/) · US bank records
 - [**federal-reserve**-mcp-server](https://github.com/cyanheads/federal-reserve-mcp-server) · FRED economic time series
 - [**finnhub**-mcp-server](https://github.com/cyanheads/finnhub-mcp-server) · Stock prices and earnings
+- [**global-statistics**-mcp-server](https://github.com/cyanheads/global-statistics-mcp-server) · Our World in Data charts and indicators by country and year
 - [**ilostat**-mcp-server](https://github.com/cyanheads/ilostat-mcp-server) · [/mcp](https://ilostat.caseyjhand.com/) · International labor statistics
 - [**imf**-mcp-server](https://github.com/cyanheads/imf-mcp-server) · [/mcp](https://imf.caseyjhand.com/) · IMF economic indicators
 - [**oecd**-mcp-server](https://github.com/cyanheads/oecd-mcp-server) · [/mcp](https://oecd.caseyjhand.com/) · OECD statistics
