@@ -80,7 +80,7 @@ I build MCP servers and developer tools in Seattle.
 </details>
 
 <details>
-<summary><strong>Maps & Transit [12]</strong> · OpenStreetMap, OneBusAway, WSDOT...</summary>
+<summary><strong>Maps & Transit [13]</strong> · OpenStreetMap, OneBusAway, WSDOT...</summary>
 
 - [**faa-aircraft-registry**-mcp-server](https://github.com/cyanheads/faa-aircraft-registry-mcp-server) · [/mcp](https://faa-aircraft-registry.caseyjhand.com/) · US aircraft registration
 - [**faa-airmen-registry**-mcp-server](https://github.com/cyanheads/faa-airmen-registry-mcp-server) · [/mcp](https://faa-airmen-registry.caseyjhand.com/) · FAA airmen certificates
@@ -93,6 +93,7 @@ I build MCP servers and developer tools in Seattle.
 - [**openstreetmap**-mcp-server](https://github.com/cyanheads/openstreetmap-mcp-server) · [/mcp](https://openstreetmap.caseyjhand.com/) · Places, streets and map features
 - [**ourairports**-mcp-server](https://github.com/cyanheads/ourairports-mcp-server) · [/mcp](https://ourairports.caseyjhand.com/) · Airport locations and codes
 - [**transitland**-mcp-server](https://github.com/cyanheads/transitland-mcp-server) · Public transit feeds worldwide
+- [**us-recreationgov**-mcp-server](https://github.com/cyanheads/us-recreationgov-mcp-server) · US federal campsites, permits and tours
 - [**wsdot**-mcp-server](https://github.com/cyanheads/wsdot-mcp-server) · [/mcp](https://wsdot.caseyjhand.com/) · Washington traffic and ferries
 
 </details>

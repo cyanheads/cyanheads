@@ -2086,6 +2086,19 @@
       "homepage": "https://github.com/cyanheads/us-lobbying-mcp-server"
     },
     {
+      "name": "us-recreationgov-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/us-recreationgov-mcp-server"
+      },
+      "description": "Find US federal campsites your rig fits, plus permits, tours, timed entry, and day passes, and see how early people booked last year, from Recreation.gov's RIDB via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/us-recreationgov-mcp-server"
+    },
+    {
       "name": "usaspending-mcp-server",
       "source": {
         "source": "github",
