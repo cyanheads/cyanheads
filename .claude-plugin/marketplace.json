@@ -2060,6 +2060,19 @@
       "homepage": "https://github.com/cyanheads/uniprot-mcp-server"
     },
     {
+      "name": "us-code-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/us-code-mcp-server"
+      },
+      "description": "Resolve US Code citations, read sections with their notes and amendment history, search statutes, and find citing provisions via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/us-code-mcp-server"
+    },
+    {
       "name": "us-drought-monitor-mcp-server",
       "source": {
         "source": "github",

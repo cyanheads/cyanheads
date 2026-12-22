@@ -99,7 +99,7 @@ I build MCP servers and developer tools in Seattle.
 </details>
 
 <details>
-<summary><strong>Government & Law [18]</strong> · Congress.gov, CourtListener, OpenFEC...</summary>
+<summary><strong>Government & Law [19]</strong> · Congress.gov, CourtListener, OpenFEC...</summary>
 
 - [**congressgov**-mcp-server](https://github.com/cyanheads/congressgov-mcp-server) · [/mcp](https://congressgov.caseyjhand.com/) · US congressional bills and votes
 - [**courtlistener**-mcp-server](https://github.com/cyanheads/courtlistener-mcp-server) · [/mcp](https://courtlistener.caseyjhand.com/) · US court opinions and federal dockets
@@ -117,6 +117,7 @@ I build MCP servers and developer tools in Seattle.
 - [**sanctions-screening**-mcp-server](https://github.com/cyanheads/sanctions-screening-mcp-server) · [/mcp](https://sanctions-screening.caseyjhand.com/) · International sanctions lists
 - [**socrata**-mcp-server](https://github.com/cyanheads/socrata-mcp-server) · [/mcp](https://socrata.caseyjhand.com/) · Public data portals and city records
 - [**uk-police-crime**-mcp-server](https://github.com/cyanheads/uk-police-crime-mcp-server) · [/mcp](https://uk-police-crime.caseyjhand.com/) · UK local crime records
+- [**us-code**-mcp-server](https://github.com/cyanheads/us-code-mcp-server) · US Code sections, notes, and citing provisions
 - [**us-lobbying**-mcp-server](https://github.com/cyanheads/us-lobbying-mcp-server) · [/mcp](https://us-lobbying.caseyjhand.com/) · US lobbying and foreign agent records
 - [**usaspending**-mcp-server](https://github.com/cyanheads/usaspending-mcp-server) · [/mcp](https://usaspending.caseyjhand.com/) · US federal contracts and grants
 
