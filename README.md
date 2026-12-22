@@ -201,7 +201,7 @@ I build MCP servers and developer tools in Seattle.
 </details>
 
 <details>
-<summary><strong>Media & Entertainment [10]</strong> · Hacker News, MusicBrainz, TMDB...</summary>
+<summary><strong>Media & Entertainment [11]</strong> · Hacker News, MusicBrainz, TMDB...</summary>
 
 - [**anime**-mcp-server](https://github.com/cyanheads/anime-mcp-server) · Anime and manga
 - [**bluesky**-mcp-server](https://github.com/cyanheads/bluesky-mcp-server) · [/mcp](https://bluesky.caseyjhand.com/) · Bluesky social network
@@ -209,6 +209,7 @@ I build MCP servers and developer tools in Seattle.
 - [**guardian**-mcp-server](https://github.com/cyanheads/guardian-mcp-server) · The Guardian article archive
 - [**hn**-mcp-server](https://github.com/cyanheads/hn-mcp-server) · [/mcp](https://hn.caseyjhand.com/) · Hacker News stories and comments
 - [**musicbrainz**-mcp-server](https://github.com/cyanheads/musicbrainz-mcp-server) · [/mcp](https://musicbrainz.caseyjhand.com/) · Musicians, recordings and releases
+- [**podcast-index**-mcp-server](https://github.com/cyanheads/podcast-index-mcp-server) · Podcasts, episodes and transcripts
 - [**pokeapi**-mcp-server](https://github.com/cyanheads/pokeapi-mcp-server) · [/mcp](https://pokeapi.caseyjhand.com/) · Pokémon data
 - [**sports**-mcp-server](https://github.com/cyanheads/sports-mcp-server) · Live scores, standings and schedules
 - [**tmdb**-mcp-server](https://github.com/cyanheads/tmdb-mcp-server) · Movies, TV and cast credits

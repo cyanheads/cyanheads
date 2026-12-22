@@ -2890,6 +2890,28 @@
       "category": "Developer Tools"
     },
     {
+      "name": "podcast-index-mcp-server",
+      "interface": {
+        "displayName": "podcast-index-mcp-server",
+        "shortDescription": "Search the 4.8-million-show Podcast Index catalog, list and search episodes, and read or search transcripts from each show's own feed via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Find podcasts by topic, title, host, category, language, or how recently they published, from a local copy of the weekly Podcast Index catalog of 4.8 million shows. List or search the episodes of any set of shows, read show notes, credits, and chapters, and search or read the transcripts publishers provide, with timestamps. Episodes and transcripts are read live from each show’s own feed. No API key required.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/podcast-index-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/podcast-index-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data"
+    },
+    {
       "name": "pokeapi-mcp-server",
       "interface": {
         "displayName": "pokeapi-mcp-server",

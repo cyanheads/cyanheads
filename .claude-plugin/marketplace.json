@@ -1709,6 +1709,19 @@
       "homepage": "https://github.com/cyanheads/pixoo-mcp-server"
     },
     {
+      "name": "podcast-index-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/podcast-index-mcp-server"
+      },
+      "description": "Search the 4.8-million-show Podcast Index catalog, list and search episodes, and read or search transcripts from each show's own feed via MCP. STDIO or Streamable HTTP.",
+      "category": "Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/podcast-index-mcp-server"
+    },
+    {
       "name": "pokeapi-mcp-server",
       "source": {
         "source": "github",
