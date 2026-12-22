@@ -1345,6 +1345,19 @@
       "homepage": "https://github.com/cyanheads/npi-providers-mcp-server"
     },
     {
+      "name": "nsf-awards-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/nsf-awards-mcp-server"
+      },
+      "description": "Search US National Science Foundation awards and total funding by state, institution, or program via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/nsf-awards-mcp-server"
+    },
+    {
       "name": "ntfy-mcp-server",
       "source": {
         "source": "github",

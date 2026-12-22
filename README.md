@@ -98,7 +98,7 @@ I build MCP servers and developer tools in Seattle.
 </details>
 
 <details>
-<summary><strong>Government & Law [16]</strong> · Congress.gov, CourtListener, OpenFEC...</summary>
+<summary><strong>Government & Law [17]</strong> · Congress.gov, CourtListener, OpenFEC...</summary>
 
 - [**congressgov**-mcp-server](https://github.com/cyanheads/congressgov-mcp-server) · [/mcp](https://congressgov.caseyjhand.com/) · US congressional bills and votes
 - [**courtlistener**-mcp-server](https://github.com/cyanheads/courtlistener-mcp-server) · [/mcp](https://courtlistener.caseyjhand.com/) · US court opinions and federal dockets
@@ -108,6 +108,7 @@ I build MCP servers and developer tools in Seattle.
 - [**fema**-mcp-server](https://github.com/cyanheads/fema-mcp-server) · [/mcp](https://fema.caseyjhand.com/) · Disaster declarations and assistance
 - [**grantsgov**-mcp-server](https://github.com/cyanheads/grantsgov-mcp-server) · [/mcp](https://grantsgov.caseyjhand.com/) · US federal grant opportunities
 - [**nonprofit-explorer**-mcp-server](https://github.com/cyanheads/nonprofit-explorer-mcp-server) · [/mcp](https://nonprofit-explorer.caseyjhand.com/) · US nonprofit tax filings
+- [**nsf-awards**-mcp-server](https://github.com/cyanheads/nsf-awards-mcp-server) · National Science Foundation awards and funding totals
 - [**openfec**-mcp-server](https://github.com/cyanheads/openfec-mcp-server) · [/mcp](https://openfec.caseyjhand.com/) · US campaign finance
 - [**openstates**-mcp-server](https://github.com/cyanheads/openstates-mcp-server) · [/mcp](https://openstates.caseyjhand.com/) · US state legislatures
 - [**reliefweb**-mcp-server](https://github.com/cyanheads/reliefweb-mcp-server) · [/mcp](https://reliefweb.caseyjhand.com/) · Humanitarian reports and disasters
