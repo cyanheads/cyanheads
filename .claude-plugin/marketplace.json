@@ -1254,6 +1254,19 @@
       "homepage": "https://github.com/cyanheads/nhtsa-vehicle-safety-mcp-server"
     },
     {
+      "name": "nih-reporter-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/nih-reporter-mcp-server"
+      },
+      "description": "Search NIH RePORTER grants, profile investigators, sum funding by institute and year, and link grants to PubMed articles via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/nih-reporter-mcp-server"
+    },
+    {
       "name": "nist-nvd-mcp-server",
       "source": {
         "source": "github",
