@@ -539,6 +539,19 @@
       "homepage": "https://github.com/cyanheads/elevation-mcp-server"
     },
     {
+      "name": "end-of-support-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/end-of-support-mcp-server"
+      },
+      "description": "Check end-of-support dates, status, and upgrade targets for devices, operating systems, and software from endoflife.date via MCP. STDIO or Streamable HTTP.",
+      "category": "Developer Tools",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/end-of-support-mcp-server"
+    },
+    {
       "name": "ensembl-mcp-server",
       "source": {
         "source": "github",
