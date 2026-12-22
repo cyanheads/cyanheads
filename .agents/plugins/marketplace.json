@@ -625,7 +625,7 @@
       "interface": {
         "displayName": "congressgov-mcp-server",
         "shortDescription": "Access U.S. congressional data (bills, votes, members, committees) through MCP.",
-        "longDescription": "MCP server wrapping the Congress.gov API v3 — the official machine-readable interface to U.S. legislative data. Provides tools for browsing bills, amendments, enacted laws, members, committees, roll call votes, nominations, CRS reports, committee reports, and the Congressional Record.",
+        "longDescription": "MCP server wrapping the Congress.gov API v3 — the official machine-readable interface to U.S. legislative data. Provides tools for browsing bills, amendments, enacted laws, members, committees, roll call votes, nominations, printed hearings, CRS reports, committee reports, and the Congressional Record.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -690,8 +690,8 @@
       "name": "crossref-mcp-server",
       "interface": {
         "displayName": "crossref-mcp-server",
-        "shortDescription": "Resolve DOIs, search ~188M scholarly works, fetch references, and look up publishers via the Crossref REST API.",
-        "longDescription": "MCP server wrapping the Crossref REST API. Exposes tools to resolve DOIs to full metadata records, search ~188M registered works, retrieve outgoing references, search journals by ISSN or title, search funders, resolve a member ID to its publisher record (prefixes, DOI counts, metadata deposit coverage), and resolve a DOI prefix to the publisher that registered it. Supports STDIO and Streamable HTTP transports.",
+        "shortDescription": "Resolve DOIs, search 190M+ scholarly works, fetch references, and look up publishers via the Crossref REST API.",
+        "longDescription": "MCP server wrapping the Crossref REST API. Exposes tools to resolve DOIs to full metadata records, search 190M+ registered works, retrieve outgoing references, search journals by ISSN or title, search funders, resolve a member ID to its publisher record (prefixes, DOI counts, metadata deposit coverage), and resolve a DOI prefix to the publisher that registered it. Supports STDIO and Streamable HTTP transports.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1175,8 +1175,8 @@
       "name": "fbi-crime-mcp-server",
       "interface": {
         "displayName": "fbi-crime-mcp-server",
-        "shortDescription": "Exposes the FBI Crime Data Explorer API — monthly UCR offense rates and counts, hate crime, arrest, and NIBRS breakdowns by national, state, or agency scope, agency ORI search, annual law enforcement staffing, and LEOKA officer-safety statistics via MCP.",
-        "longDescription": "Seven callable tools expose FBI Crime Data Explorer monthly offense rates, counts, population denominators, reporting coverage and optional comparison rates at national, state or agency scope; hate crime, arrest and NIBRS totals at the same scopes; agency ORI search from the CDE state directory; annual law enforcement staffing (sworn officers and civilians by sex, employees per 1,000 people, participated population); and LEOKA officer fatality trends with circumstance, demographic, timeline and weapon detail. Runs over STDIO or Streamable HTTP. Five retired UCR tools remain disabled on the operator landing page; no resources are registered.",
+        "shortDescription": "FBI Crime Data Explorer monthly UCR offense rates and counts, hate crime, arrest and NIBRS breakdowns at national, state or agency scope, agency ORI search, annual staffing, LEOKA officer-safety statistics, and BJS weighted national NIBRS estimates via MCP.",
+        "longDescription": "Eight callable tools expose FBI Crime Data Explorer monthly offense rates, counts, population denominators, reporting coverage and optional comparison rates at national, state or agency scope; hate crime, arrest and NIBRS totals at the same scopes; agency ORI search from the CDE state directory; annual law enforcement staffing (sworn officers and civilians by sex, employees per 1,000 people, participated population); and LEOKA officer fatality trends with circumstance, demographic, timeline and weapon detail. BJS supplies weighted annual national incident, offense and victimization estimates. Runs over STDIO or Streamable HTTP. Five retired UCR tools remain disabled on the operator landing page; the FBI crime guide is available as a skill resource.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1264,7 +1264,7 @@
       "interface": {
         "displayName": "federal-regulations-mcp-server",
         "shortDescription": "US federal regulations over the Federal Register, eCFR, and Regulations.gov.",
-        "longDescription": "An MCP workflow server over three official US federal regulatory sources: the Federal Register (the daily journal of proposed/final rules and notices, keyless), the eCFR (the codified Code of Federal Regulations, point-in-time full text, mirrored locally for fast lookup and FTS5 search), and Regulations.gov v4 (rulemaking dockets and public comments, key-gated). Every Federal Register document carries the docket ID and CFR-part handles that chain across sources, so a rule can be traced proposal → comments → final → codified text.",
+        "longDescription": "Search the Federal Register for proposed and final rules, notices and presidential documents. Read current or historical CFR text through the eCFR and use a local mirror for fast lookup and full-text search. Both sources work without a key. With a Regulations.gov API key, read dockets and comments. Use the docket IDs and affected CFR parts on a Federal Register document, when available, to trace a proposal through comments to the final rule and codified text.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1330,7 +1330,7 @@
       "interface": {
         "displayName": "finnhub-mcp-server",
         "shortDescription": "Real-time US-equity market data via Finnhub.",
-        "longDescription": "Six tools covering real-time US-equity market data via the Finnhub REST API: resolve a company name to a US ticker, fetch a live quote paired with market-open status (never presenting a stale price as live), get one-call company context (profile + fundamentals + peers), read earnings history and the upcoming-releases calendar, pull company or market news, and surface analyst recommendation trends. Free tier covers US stocks only; a free Finnhub API key is required.",
+        "longDescription": "Seven tools covering real-time US-equity market data via the Finnhub REST API: resolve a company name to a ticker, fetch a quote paired with exchange-date market-status freshness, get one-call company context (profile + fundamentals + distinct peers), read earnings history and the date-window earnings calendar (estimates and reported actuals), pull company or market news, surface analyst recommendation trends, and inspect insider transactions and monthly sentiment. Free tier covers US stocks only; a free Finnhub API key is required.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1616,7 +1616,7 @@
       "interface": {
         "displayName": "hn-mcp-server",
         "shortDescription": "Browse Hacker News feeds, threads, and user profiles with full-text search.",
-        "longDescription": "Read-only access to Hacker News over the Firebase API and Algolia search. Fetch ranked feeds (top, new, best, ask, show, jobs) with pagination, search items by keyword, by type, author, story, date, score, and comment-count filters alone, or both, retrieve a user profile with their submissions, and pull any item with its full comment tree (drill into a subtree by passing a comment id). Items are addressed by integer id, reused across stories, comments, jobs, and polls. HN populates fields sparsely, so absent values are surfaced as unknown rather than fabricated.",
+        "longDescription": "Read-only access to Hacker News over the Firebase API and Algolia search. Fetch ranked feeds (top, new, best, ask, show, jobs) with pagination, search items by keyword, by type, author, story, parent, date, score, and comment-count filters alone, or both, retrieve a user profile with their submissions, and pull any item with its full comment tree (drill into a subtree by passing a comment id). Items are addressed by integer id, reused across stories, comments, jobs, and polls. HN populates fields sparsely, so absent values are surfaced as unknown rather than fabricated.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2033,8 +2033,8 @@
       "name": "musicbrainz-mcp-server",
       "interface": {
         "displayName": "musicbrainz-mcp-server",
-        "shortDescription": "Search artists, releases, recordings, works, and labels; traverse relationships; resolve ISRC/ISWC/barcode; fetch cover art via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Read-only access to the MusicBrainz Web Service v2 and the Cover Art Archive. Full-text search across artists, release-groups, releases, recordings, works, and labels; entity lookups that fold in discographies, tracklists, and relationships; complete linked-set enumeration via browse; deterministic ISRC/ISWC/barcode resolution; and Cover Art Archive image fetch. Keyless and CC0 core data, rate-limited to ~1 request/second against MusicBrainz.",
+        "shortDescription": "Search MusicBrainz artists, releases, recordings, works and labels. Follow credits and relationships, resolve ISRCs, ISWCs, barcodes and URLs, and find cover art via MCP over stdio or Streamable HTTP.",
+        "longDescription": "Search MusicBrainz artists, release groups, releases, recordings, works, labels and areas. Browse discographies, compare pressings, link tracks to compositions and find Cover Art Archive images. Resolve ISRCs, ISWCs, barcodes and external URLs to MusicBrainz IDs. Read-only access to CC0 core data requires no key. MusicBrainz requests run at about one per second.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2405,6 +2405,28 @@
       "category": "Data"
     },
     {
+      "name": "open-access-journals-mcp-server",
+      "interface": {
+        "displayName": "open-access-journals-mcp-server",
+        "shortDescription": "Vet open-access journals, find venues by fees and policy, track withdrawals, search DOAJ articles.",
+        "longDescription": "Check a list of ISSNs or titles against the Directory of Open Access Journals and see which journals are listed, withdrawn and why, not listed, or falsely claiming to be listed. Find journals that publish on a topic and fit limits on author fees, license, peer review, language, and speed, count and compare journals across those policies, follow additions and withdrawals, and search open-access articles by topic, author, ORCID iD, institution, or DOI. Keyless and read-only.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/open-access-journals-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/open-access-journals-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research"
+    },
+    {
       "name": "open-meteo-mcp-server",
       "interface": {
         "displayName": "open-meteo-mcp-server",
@@ -2475,7 +2497,7 @@
       "interface": {
         "displayName": "openchargemap-mcp-server",
         "shortDescription": "Global Open Charge Map EV charging station search, detail, and reliability check-ins.",
-        "longDescription": "Find-and-detail MCP server over the community-maintained Open Charge Map registry. Find EV charging stations near a point, in a bounding box, or along a route filtered by connector, power, and network; get full station detail; resolve connector/operator reference IDs offline; and read community check-ins for real-world reliability.",
+        "longDescription": "Find EV charging stations in the Open Charge Map registry near a point, in a bounding box, along a route or across a country. Filter by connector, power and network, resolve reference IDs offline, inspect station details and read community check-ins for evidence of recent faults.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2651,7 +2673,7 @@
       "interface": {
         "displayName": "osv-advisory-mcp-server",
         "shortDescription": "Query OSV.dev for package vulnerabilities, batch-audit dependency lists, and fetch full advisory records via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Read-only access to the OSV.dev vulnerability database over MCP. Check a package version by tuple or PURL with osv_query_package, audit up to 1000 package identifiers per call with osv_query_batch, and query a full Git commit hash with osv_query_commit. Resume incomplete scans with returned cursors. Fetch full advisory records with osv_get_vulnerability and valid ecosystem identifiers with osv_list_ecosystems. CVE aliases link to nist-nvd-mcp-server for CVSS scoring and CISA KEV status. Runs over STDIO or Streamable HTTP.",
+        "longDescription": "Read-only access to the OSV.dev vulnerability database over MCP. Use osv_query_package with a tuple or PURL to check one version or track advisories across versions. Audit up to 1,000 resolved dependencies per call with osv_query_batch, or check a full Git commit hash with osv_query_commit. Resume incomplete scans with returned cursors. Fetch full advisory records with osv_get_vulnerability and valid ecosystem identifiers with osv_list_ecosystems. CVE aliases link to nist-nvd-mcp-server for CVSS scoring and CISA KEV status. Runs over STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2960,7 +2982,7 @@
       "interface": {
         "displayName": "secedgar-mcp-server",
         "shortDescription": "Query SEC EDGAR filings, XBRL financials, and company data through MCP.",
-        "longDescription": "Read-only access to SEC EDGAR: resolve companies by ticker, name, or CIK; run full-text search across filings since 1993; fetch filing document text; pull historical XBRL financials and frames by friendly concept name or raw tag; build a one-call company financial profile; and compare named companies across concepts on aligned calendar periods. Material events come back as 8-K filings filtered by item code, and ownership runs both ways: insider transactions (Form 4 / 4-A) and 13F-HR holdings parsed from source, plus a reverse lookup from an issuer to the managers reporting it and the 5%-and-over blockholders from structured SCHEDULE 13D/13G filings. Fund portfolios come from the quarterly NPORT-P report, dated to the reporting period rather than to today. Data-returning tools also stage their full result set as a DuckDB dataframe for downstream SQL. No API keys required.",
+        "longDescription": "Read-only access to SEC EDGAR: resolve companies by ticker, name, or CIK; run full-text search across filings since 1993; fetch filing document text; pull historical XBRL financials and frames by friendly concept name or raw tag; build a one-call company financial profile; and compare named companies across concepts on aligned calendar periods. Material events come back as 8-K filings filtered by item code, and ownership runs both ways: insider transactions (Form 4 / 4/A) and 13F-HR holdings parsed from source, plus a reverse lookup from an issuer to the managers reporting it and the 5%-and-over blockholders from structured SCHEDULE 13D/13G filings. Fund portfolios come from the quarterly NPORT-P report, dated to the reporting period rather than to today. Data-returning tools also stage their full result set as a DuckDB dataframe for downstream SQL. No API keys required.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3048,8 +3070,8 @@
       "name": "stackexchange-mcp-server",
       "interface": {
         "displayName": "stackexchange-mcp-server",
-        "shortDescription": "Search Stack Exchange questions, fetch Q&A threads as markdown, look up tag FAQs and user profiles.",
-        "longDescription": "Read-only access to the Stack Exchange network — Stack Overflow, Super User, Server Fault, Unix & Linux, and 180+ other sites. List sites to resolve an api_site_parameter, search questions by full-text query or browse a tag's FAQ to find question IDs, then fetch a complete Q&A thread with HTML bodies normalized to markdown. Resolve answer authors to user profiles by ID. Runs over STDIO or Streamable HTTP; keyless at ~300 requests/day per IP, or set STACKEXCHANGE_API_KEY for ~10,000/day.",
+        "shortDescription": "Search Stack Exchange Q&A, read threads and edits, browse FAQs, top answerers and profiles.",
+        "longDescription": "Read-only access to the Stack Exchange network — Stack Overflow, Super User, Server Fault, Unix & Linux, and 180+ other sites. List sites to resolve an api_site_parameter, search questions by full-text query or browse a tag's FAQ to find question IDs, then fetch a complete Q&A thread with HTML bodies normalized to markdown. Trace edits with post revisions, rank a tag’s answerers and open user profiles by site ID. Runs over STDIO or Streamable HTTP; keyless at ~300 requests/day per IP, or set STACKEXCHANGE_API_KEY for ~10,000/day.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3136,8 +3158,8 @@
       "name": "toolkit-mcp-server",
       "interface": {
         "displayName": "toolkit-mcp-server",
-        "shortDescription": "Generate random IDs, QR codes, and hashes, encode and decode values, and geolocate IPs, plus gated network and system diagnostics, via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "A grab-bag of fast developer utilities: cryptographically-random ID generation (UUIDv4/v7, ULID), QR code generation (SVG/PNG/terminal), IP geolocation, cryptographic hashing with constant-time compare, and base64/hex/URL encoding. Two host-probing tools (network diagnostics and system info) are gated off by default, fail-closed, so a hosted instance carries no SSRF or info-disclosure surface.",
+        "shortDescription": "Generate and inspect IDs, create QR codes and hashes, encode and decode values, and geolocate IPs. Optional host diagnostics. MCP over stdio or Streamable HTTP.",
+        "longDescription": "Generate UUIDv4, UUIDv7 and ULID identifiers, inspect UUID metadata and read embedded UUIDv7 and ULID timestamps. Create QR codes (SVG, PNG or terminal), geolocate IPs, hash values, compare digests in constant time and convert between base64, base64url, hex, URL and form encodings. Network diagnostics and system information are off by default.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3533,8 +3555,8 @@
       "name": "who-gho-mcp-server",
       "interface": {
         "displayName": "who-gho-mcp-server",
-        "shortDescription": "Query WHO Global Health Observatory data — 3,102 indicators across 194 member states with country, region, year, and sex filters.",
-        "longDescription": "WHO Global Health Observatory MCP server providing access to 3,102 health indicators across 194 WHO member states. Supports WHO country codes including historical codes, WHO regions, World Bank income groups, year ranges, sex, and positional dimension 1/2/3 filters. Primary workflow: search indicators → get metadata → query data.",
+        "shortDescription": "Query WHO Global Health Observatory data — over 3,000 indicators across 194 member states with country, region, year, and sex filters.",
+        "longDescription": "Query over 3,000 WHO Global Health Observatory indicators across 194 member states. Search the catalog, check data availability and inspect dimension types. Filter observations by WHO country code or label, aggregate geography, period, sex, data source and up to three positional dimensions. Rank numeric observations or browse by year.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"

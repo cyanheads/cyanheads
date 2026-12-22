@@ -414,7 +414,7 @@
         "source": "github",
         "repo": "cyanheads/crossref-mcp-server"
       },
-      "description": "Resolve DOIs, search ~188M scholarly works, fetch references, and look up publishers via the Crossref REST API. STDIO or Streamable HTTP.",
+      "description": "Resolve DOIs, search 190M+ scholarly works, fetch references, and look up publishers via the Crossref REST API. STDIO or Streamable HTTP.",
       "category": "Research",
       "author": {
         "name": "cyanheads"
@@ -700,7 +700,7 @@
         "source": "github",
         "repo": "cyanheads/fbi-crime-mcp-server"
       },
-      "description": "Exposes the FBI Crime Data Explorer API — monthly UCR offense rates and counts, hate crime, arrest, and NIBRS breakdowns by national, state, or agency scope, agency ORI search, annual law enforcement staffing, and LEOKA officer-safety statistics via MCP. STDIO or Streamable HTTP.",
+      "description": "FBI Crime Data Explorer monthly UCR offense rates and counts, hate crime, arrest and NIBRS breakdowns at national, state or agency scope, agency ORI search, annual staffing, LEOKA officer-safety statistics, and BJS weighted national NIBRS estimates via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -1207,7 +1207,7 @@
         "source": "github",
         "repo": "cyanheads/musicbrainz-mcp-server"
       },
-      "description": "Search artists, releases, recordings, works, and labels; traverse relationships; resolve ISRC/ISWC/barcode; fetch cover art via MCP. STDIO or Streamable HTTP.",
+      "description": "Search MusicBrainz artists, releases, recordings, works and labels. Follow credits and relationships, resolve ISRCs, ISWCs, barcodes and URLs, and find cover art via MCP over stdio or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -1421,6 +1421,19 @@
         "name": "cyanheads"
       },
       "homepage": "https://github.com/cyanheads/onebusaway-mcp-server"
+    },
+    {
+      "name": "open-access-journals-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/open-access-journals-mcp-server"
+      },
+      "description": "Vet open-access journals, find venues by fees and policy, track withdrawals, search DOAJ articles via MCP. STDIO or Streamable HTTP.",
+      "category": "Research",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/open-access-journals-mcp-server"
     },
     {
       "name": "open-meteo-mcp-server",
@@ -1805,7 +1818,7 @@
         "source": "github",
         "repo": "cyanheads/stackexchange-mcp-server"
       },
-      "description": "Search Stack Exchange questions, fetch Q&A threads as markdown, look up tag FAQs and user profiles.",
+      "description": "Search Stack Exchange Q&A, read threads and edits, browse FAQs, top answerers and profiles.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -1857,7 +1870,7 @@
         "source": "github",
         "repo": "cyanheads/toolkit-mcp-server"
       },
-      "description": "Generate random IDs, QR codes, and hashes, encode and decode values, and geolocate IPs, plus gated network and system diagnostics, via MCP. STDIO or Streamable HTTP.",
+      "description": "Generate and inspect IDs, create QR codes and hashes, encode and decode values, and geolocate IPs. Optional host diagnostics. MCP over stdio or Streamable HTTP.",
       "category": "Developer Tools",
       "author": {
         "name": "cyanheads"
@@ -2091,7 +2104,7 @@
         "source": "github",
         "repo": "cyanheads/who-gho-mcp-server"
       },
-      "description": "Query WHO Global Health Observatory data — 3,102 indicators across 194 member states with country, region, year, and sex filters via MCP. STDIO or Streamable HTTP.",
+      "description": "Query WHO Global Health Observatory data — over 3,000 indicators across 194 member states with country, region, year, and sex filters via MCP. STDIO or Streamable HTTP.",
       "category": "Science",
       "author": {
         "name": "cyanheads"

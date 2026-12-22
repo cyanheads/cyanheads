@@ -11,7 +11,7 @@ I build MCP servers and developer tools in Seattle.
 ## MCP Servers & Public Endpoints
 
 <details>
-<summary><strong>Science & Research [23]</strong> · PubMed, arXiv, OpenAlex...</summary>
+<summary><strong>Science & Research [24]</strong> · PubMed, arXiv, OpenAlex...</summary>
 
 - [**arxiv**-mcp-server](https://github.com/cyanheads/arxiv-mcp-server) · [/mcp](https://arxiv.caseyjhand.com/) · Research preprints and full text
 - [**biorxiv**-mcp-server](https://github.com/cyanheads/biorxiv-mcp-server) · [/mcp](https://biorxiv.caseyjhand.com/) · bioRxiv and medRxiv preprints
@@ -27,6 +27,7 @@ I build MCP servers and developer tools in Seattle.
 - [**inaturalist**-mcp-server](https://github.com/cyanheads/inaturalist-mcp-server) · [/mcp](https://inaturalist.caseyjhand.com/) · Wildlife observations
 - [**interpro**-mcp-server](https://github.com/cyanheads/interpro-mcp-server) · [/mcp](https://interpro.caseyjhand.com/) · Protein families and domains
 - [**oeis**-mcp-server](https://github.com/cyanheads/oeis-mcp-server) · [/mcp](https://oeis.caseyjhand.com/) · Integer sequences
+- [**open-access-journals**-mcp-server](https://github.com/cyanheads/open-access-journals-mcp-server) · Journal vetting, fees, and withdrawals
 - [**openalex**-mcp-server](https://github.com/cyanheads/openalex-mcp-server) · [/mcp](https://openalex.caseyjhand.com/) · Scholarly works and citation networks
 - [**orcid**-mcp-server](https://github.com/cyanheads/orcid-mcp-server) · [/mcp](https://orcid.caseyjhand.com/) · Researcher profiles and publications
 - [**paleobiology**-mcp-server](https://github.com/cyanheads/paleobiology-mcp-server) · [/mcp](https://paleobiology.caseyjhand.com/) · Fossils and ancient life
