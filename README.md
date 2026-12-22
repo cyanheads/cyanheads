@@ -27,7 +27,7 @@ I build MCP servers and developer tools in Seattle.
 - [**inaturalist**-mcp-server](https://github.com/cyanheads/inaturalist-mcp-server) · [/mcp](https://inaturalist.caseyjhand.com/) · Wildlife observations
 - [**interpro**-mcp-server](https://github.com/cyanheads/interpro-mcp-server) · [/mcp](https://interpro.caseyjhand.com/) · Protein families and domains
 - [**oeis**-mcp-server](https://github.com/cyanheads/oeis-mcp-server) · [/mcp](https://oeis.caseyjhand.com/) · Integer sequences
-- [**open-access-journals**-mcp-server](https://github.com/cyanheads/open-access-journals-mcp-server) · Journal vetting, fees, and withdrawals
+- [**open-access-journals**-mcp-server](https://github.com/cyanheads/open-access-journals-mcp-server) · [/mcp](https://open-access-journals.caseyjhand.com/) · Journal vetting, fees, and withdrawals
 - [**openalex**-mcp-server](https://github.com/cyanheads/openalex-mcp-server) · [/mcp](https://openalex.caseyjhand.com/) · Scholarly works and citation networks
 - [**orcid**-mcp-server](https://github.com/cyanheads/orcid-mcp-server) · [/mcp](https://orcid.caseyjhand.com/) · Researcher profiles and publications
 - [**paleobiology**-mcp-server](https://github.com/cyanheads/paleobiology-mcp-server) · [/mcp](https://paleobiology.caseyjhand.com/) · Fossils and ancient life
@@ -93,7 +93,7 @@ I build MCP servers and developer tools in Seattle.
 - [**openstreetmap**-mcp-server](https://github.com/cyanheads/openstreetmap-mcp-server) · [/mcp](https://openstreetmap.caseyjhand.com/) · Places, streets and map features
 - [**ourairports**-mcp-server](https://github.com/cyanheads/ourairports-mcp-server) · [/mcp](https://ourairports.caseyjhand.com/) · Airport locations and codes
 - [**transitland**-mcp-server](https://github.com/cyanheads/transitland-mcp-server) · Public transit feeds worldwide
-- [**us-recreationgov**-mcp-server](https://github.com/cyanheads/us-recreationgov-mcp-server) · US federal campsites, permits and tours
+- [**us-recreationgov**-mcp-server](https://github.com/cyanheads/us-recreationgov-mcp-server) · [/mcp](https://us-recreationgov.caseyjhand.com/) · US federal campsites, permits and tours
 - [**wsdot**-mcp-server](https://github.com/cyanheads/wsdot-mcp-server) · [/mcp](https://wsdot.caseyjhand.com/) · Washington traffic and ferries
 
 </details>
@@ -108,18 +108,18 @@ I build MCP servers and developer tools in Seattle.
 - [**federal-regulations**-mcp-server](https://github.com/cyanheads/federal-regulations-mcp-server) · [/mcp](https://federal-regulations.caseyjhand.com/) · Federal rules and public comments
 - [**fema**-mcp-server](https://github.com/cyanheads/fema-mcp-server) · [/mcp](https://fema.caseyjhand.com/) · Disaster declarations and assistance
 - [**grantsgov**-mcp-server](https://github.com/cyanheads/grantsgov-mcp-server) · [/mcp](https://grantsgov.caseyjhand.com/) · US federal grant opportunities
-- [**nih-reporter**-mcp-server](https://github.com/cyanheads/nih-reporter-mcp-server) · NIH grants, investigators, and funding totals
+- [**nih-reporter**-mcp-server](https://github.com/cyanheads/nih-reporter-mcp-server) · [/mcp](https://nih-reporter.caseyjhand.com/) · NIH grants, investigators, and funding totals
 - [**nonprofit-explorer**-mcp-server](https://github.com/cyanheads/nonprofit-explorer-mcp-server) · [/mcp](https://nonprofit-explorer.caseyjhand.com/) · US nonprofit tax filings
-- [**nsf-awards**-mcp-server](https://github.com/cyanheads/nsf-awards-mcp-server) · National Science Foundation awards and funding totals
+- [**nsf-awards**-mcp-server](https://github.com/cyanheads/nsf-awards-mcp-server) · [/mcp](https://nsf-awards.caseyjhand.com/) · National Science Foundation awards and funding totals
 - [**openfec**-mcp-server](https://github.com/cyanheads/openfec-mcp-server) · [/mcp](https://openfec.caseyjhand.com/) · US campaign finance
 - [**openstates**-mcp-server](https://github.com/cyanheads/openstates-mcp-server) · [/mcp](https://openstates.caseyjhand.com/) · US state legislatures
 - [**reliefweb**-mcp-server](https://github.com/cyanheads/reliefweb-mcp-server) · [/mcp](https://reliefweb.caseyjhand.com/) · Humanitarian reports and disasters
 - [**sanctions-screening**-mcp-server](https://github.com/cyanheads/sanctions-screening-mcp-server) · [/mcp](https://sanctions-screening.caseyjhand.com/) · International sanctions lists
 - [**socrata**-mcp-server](https://github.com/cyanheads/socrata-mcp-server) · [/mcp](https://socrata.caseyjhand.com/) · Public data portals and city records
 - [**uk-police-crime**-mcp-server](https://github.com/cyanheads/uk-police-crime-mcp-server) · [/mcp](https://uk-police-crime.caseyjhand.com/) · UK local crime records
-- [**us-code**-mcp-server](https://github.com/cyanheads/us-code-mcp-server) · US Code sections, notes, and citing provisions
+- [**us-code**-mcp-server](https://github.com/cyanheads/us-code-mcp-server) · [/mcp](https://us-code.caseyjhand.com/) · US Code sections, notes, and citing provisions
 - [**us-lobbying**-mcp-server](https://github.com/cyanheads/us-lobbying-mcp-server) · [/mcp](https://us-lobbying.caseyjhand.com/) · US lobbying and foreign agent records
-- [**usajobs**-mcp-server](https://github.com/cyanheads/usajobs-mcp-server) · Open US federal jobs and hiring history
+- [**usajobs**-mcp-server](https://github.com/cyanheads/usajobs-mcp-server) · [/mcp](https://usajobs.caseyjhand.com/) · Open US federal jobs and hiring history
 - [**usaspending**-mcp-server](https://github.com/cyanheads/usaspending-mcp-server) · [/mcp](https://usaspending.caseyjhand.com/) · US federal contracts and grants
 
 </details>
@@ -167,7 +167,7 @@ I build MCP servers and developer tools in Seattle.
 - [**fdic-banks**-mcp-server](https://github.com/cyanheads/fdic-banks-mcp-server) · [/mcp](https://fdic-banks.caseyjhand.com/) · US bank records
 - [**federal-reserve**-mcp-server](https://github.com/cyanheads/federal-reserve-mcp-server) · FRED economic time series
 - [**finnhub**-mcp-server](https://github.com/cyanheads/finnhub-mcp-server) · Stock prices and earnings
-- [**global-statistics**-mcp-server](https://github.com/cyanheads/global-statistics-mcp-server) · Our World in Data charts and indicators by country and year
+- [**global-statistics**-mcp-server](https://github.com/cyanheads/global-statistics-mcp-server) · [/mcp](https://global-statistics.caseyjhand.com/) · Our World in Data charts and indicators by country and year
 - [**ilostat**-mcp-server](https://github.com/cyanheads/ilostat-mcp-server) · [/mcp](https://ilostat.caseyjhand.com/) · International labor statistics
 - [**imf**-mcp-server](https://github.com/cyanheads/imf-mcp-server) · [/mcp](https://imf.caseyjhand.com/) · IMF economic indicators
 - [**oecd**-mcp-server](https://github.com/cyanheads/oecd-mcp-server) · [/mcp](https://oecd.caseyjhand.com/) · OECD statistics
@@ -209,7 +209,7 @@ I build MCP servers and developer tools in Seattle.
 - [**guardian**-mcp-server](https://github.com/cyanheads/guardian-mcp-server) · The Guardian article archive
 - [**hn**-mcp-server](https://github.com/cyanheads/hn-mcp-server) · [/mcp](https://hn.caseyjhand.com/) · Hacker News stories and comments
 - [**musicbrainz**-mcp-server](https://github.com/cyanheads/musicbrainz-mcp-server) · [/mcp](https://musicbrainz.caseyjhand.com/) · Musicians, recordings and releases
-- [**podcast-index**-mcp-server](https://github.com/cyanheads/podcast-index-mcp-server) · Podcasts, episodes and transcripts
+- [**podcast-index**-mcp-server](https://github.com/cyanheads/podcast-index-mcp-server) · [/mcp](https://podcast-index.caseyjhand.com/) · Podcasts, episodes and transcripts
 - [**pokeapi**-mcp-server](https://github.com/cyanheads/pokeapi-mcp-server) · [/mcp](https://pokeapi.caseyjhand.com/) · Pokémon data
 - [**sports**-mcp-server](https://github.com/cyanheads/sports-mcp-server) · Live scores, standings and schedules
 - [**tmdb**-mcp-server](https://github.com/cyanheads/tmdb-mcp-server) · Movies, TV and cast credits
@@ -224,9 +224,9 @@ I build MCP servers and developer tools in Seattle.
 - [**browser-compat**-mcp-server](https://github.com/cyanheads/browser-compat-mcp-server) · [/mcp](https://browser-compat.caseyjhand.com/) · Web platform browser support
 - [**cisa-cybersecurity**-mcp-server](https://github.com/cyanheads/cisa-cybersecurity-mcp-server) · [/mcp](https://cisa-cybersecurity.caseyjhand.com/) · CISA advisories and KEV catalog
 - [**devops-status**-mcp-server](https://github.com/cyanheads/devops-status-mcp-server) · [/mcp](https://devops-status.caseyjhand.com/) · Service status and incident reports
-- [**end-of-support**-mcp-server](https://github.com/cyanheads/end-of-support-mcp-server) · Support end dates for devices and software
+- [**end-of-support**-mcp-server](https://github.com/cyanheads/end-of-support-mcp-server) · [/mcp](https://end-of-support.caseyjhand.com/) · Support end dates for devices and software
 - [**first-epss**-mcp-server](https://github.com/cyanheads/first-epss-mcp-server) · [/mcp](https://first-epss.caseyjhand.com/) · EPSS vulnerability scores
-- [**huggingface-hub**-mcp-server](https://github.com/cyanheads/huggingface-hub-mcp-server) · AI models, datasets, and Spaces
+- [**huggingface-hub**-mcp-server](https://github.com/cyanheads/huggingface-hub-mcp-server) · [/mcp](https://huggingface-hub.caseyjhand.com/) · AI models, datasets, and Spaces
 - [**iana-registries**-mcp-server](https://github.com/cyanheads/iana-registries-mcp-server) · [/mcp](https://iana-registries.caseyjhand.com/) · IANA registries and RFCs
 - [**ioda-outages**-mcp-server](https://github.com/cyanheads/ioda-outages-mcp-server) · [/mcp](https://ioda-outages.caseyjhand.com/) · Internet outage reports
 - [**mitre-cwe**-mcp-server](https://github.com/cyanheads/mitre-cwe-mcp-server) · [/mcp](https://mitre-cwe.caseyjhand.com/) · Software weakness classifications
