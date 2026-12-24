@@ -1896,7 +1896,7 @@
         "source": "github",
         "repo": "cyanheads/rock-geochemistry-mcp-server"
       },
-      "description": "Look up the measured chemistry of rocks, minerals, and meteorites from PetDB and Astromat, with statistics, sample tables, and source papers via MCP. STDIO or Streamable HTTP.",
+      "description": "Search PetDB and Astromat for published chemical analyses of rocks, minerals, meteorites, and lunar samples, with statistics and source papers via MCP. STDIO or Streamable HTTP.",
       "category": "Science",
       "author": {
         "name": "cyanheads"
