@@ -911,7 +911,7 @@
       "name": "end-of-support-mcp-server",
       "interface": {
         "displayName": "end-of-support-mcp-server",
-        "shortDescription": "Check end-of-support dates, status, and upgrade targets for devices, operating systems, and software from endoflife.date via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Check end-of-life dates, support status, and upgrade targets on endoflife.date for devices, operating systems, software, and AI models via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Answers whether a phone, operating system, software release, cloud service, or hosted AI model is still supported, until when, and what to move to, using the endoflife.date catalog. Check up to 500 items in one call, written the way you have them: a device model, \"Windows 10 Home\", a container image, a CPE, or a purl. Other tools browse one product's releases, search the catalog, and list support that ends in a date window. Read-only, with no API key. The data is community-maintained, and some end dates are not published.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -1527,8 +1527,8 @@
       "name": "global-statistics-mcp-server",
       "interface": {
         "displayName": "global-statistics-mcp-server",
-        "shortDescription": "Search, compare, and query Our World in Data charts and indicators by country and year via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Read-only access to Our World in Data with no API key. Search charts by keyword, country, and topic, or search indicators by meaning, and read a dataset's documentation and the choices of a multi-view chart. Read observations for named countries or regions with each one's change over the period, and rank countries by value or by change. Datasets can be staged as DuckDB tables, then described and queried with SQL; dropping a staged table is an opt-in tool. Data results carry definitions, units, and credit to Our World in Data and the original producers.",
+        "shortDescription": "Search Our World in Data charts and indicators, compare countries over time, and rank them via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Read-only access to Our World in Data with no API key. Search charts by keyword, country, and topic, or search indicators by meaning, and read a dataset's documentation and the choices of a multi-view chart. Read observations for named countries or regions with each one's change over the period, and rank countries by value or by change. Stage datasets as DuckDB tables to join or aggregate them with SQL. Each read and ranking comes with definitions, units, notes on breaks in method, and credit to Our World in Data and the original producers.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2165,7 +2165,7 @@
       "name": "nih-reporter-mcp-server",
       "interface": {
         "displayName": "nih-reporter-mcp-server",
-        "shortDescription": "Search NIH RePORTER grants, profile investigators, sum funding by institute and year, and link grants to PubMed articles via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Search NIH RePORTER for funded research grants, profile investigators, total funding by institute and year, and trace grants to PubMed articles via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Read-only access to NIH RePORTER, the public record of research projects funded by NIH, CDC, FDA, AHRQ, ACF, HRSA, SAMHSA, and VA since fiscal year 1985. Search funded projects by topic, investigator, organization, institute, activity code, or fiscal year; read one grant with its abstract, investigators, and year-by-year funding history; and follow the links between grants and PubMed articles in either direction. An investigator name shared by several people returns the candidates instead of merging them. Funding totals count each dollar once, so a center's subprojects are not added on top of its award, and large sets can be queried with SQL. No API key required.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -2341,7 +2341,7 @@
       "name": "nsf-awards-mcp-server",
       "interface": {
         "displayName": "nsf-awards-mcp-server",
-        "shortDescription": "Search US National Science Foundation awards and total funding by state, institution, or program via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Search US National Science Foundation (NSF) awards, read full records, and total their funding by year, program, institution, and state via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Find out what the US National Science Foundation has funded: which awards cover a topic, who holds them and where, what a program or institution has received, how much NSF committed in each fiscal year, how a total splits by division, program, awardee, and state, and which awards NSF ended early. Full records add abstracts, publications, and project outcomes reports, and SQL regroups the awards behind a total. The database holds funded awards from the 1950s on: it has no declined proposals and does not show money actually spent. The data comes from NSF's public API, this project is independent of NSF, and no API key is required.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -2496,7 +2496,7 @@
       "name": "open-access-journals-mcp-server",
       "interface": {
         "displayName": "open-access-journals-mcp-server",
-        "shortDescription": "Vet open-access journals, find venues by fees and policy, track withdrawals, search DOAJ articles.",
+        "shortDescription": "Check journals against the Directory of Open Access Journals (DOAJ), find where to publish by topic and fees, see which journals were withdrawn and why, search open-access articles.",
         "longDescription": "Check a list of ISSNs or titles against the Directory of Open Access Journals and see which journals are listed, withdrawn and why, not listed, or falsely claiming to be listed. Find journals that publish on a topic and fit limits on author fees, license, peer review, language, and speed, count and compare journals across those policies, follow additions and withdrawals, and search open-access articles by topic, author, ORCID iD, institution, or DOI. Keyless and read-only.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -2519,7 +2519,7 @@
       "interface": {
         "displayName": "open-meteo-mcp-server",
         "shortDescription": "Geocode places, fetch global weather forecasts, historical climate, marine conditions, air quality, and terrain elevation via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Keyless access to the Open-Meteo global weather APIs over MCP. Resolve place names to coordinates with openmeteo_search_locations, then pull forecasts up to 16 days out — Open-Meteo best match, or chosen deterministic models side by side (openmeteo_get_forecast), the historical archive back to 1940 — Open-Meteo Best Match (IFS HRES + ERA5 + ERA5-Land) by default, or a pinned model (openmeteo_get_historical), marine wave and swell conditions forecast or archived (openmeteo_get_marine), CAMS air quality and AQI forecast or archived (openmeteo_get_air_quality), Copernicus DEM terrain elevation (openmeteo_get_elevation), probabilistic ensemble runs (openmeteo_get_ensemble), GloFAS river-discharge flood data (openmeteo_get_flood), and bias-corrected daily CMIP6 climate projections 1950–2050 (openmeteo_get_climate). Every weather tool takes latitude/longitude, so run openmeteo_search_locations first for name-based queries. Large forecast, historical, marine, air-quality, ensemble, flood, or climate pulls spill to a DataCanvas table queryable with SQL via openmeteo_dataframe_describe and openmeteo_dataframe_query (on by default); with CANVAS_PROVIDER_TYPE=none they return a bounded preview marked truncated rather than an unbounded payload. Setting OPENMETEO_DATAFRAME_DROP_ENABLED=true adds openmeteo_dataframe_drop to remove one staged table. Runs over STDIO or Streamable HTTP. No API key required for non-commercial use; weather data by Open-Meteo.com under CC BY 4.0.",
+        "longDescription": "Keyless access to the Open-Meteo global weather APIs over MCP. Resolve place names and postal codes to coordinates with openmeteo_search_locations, then pull forecasts up to 16 days out — Open-Meteo best match, or chosen deterministic models side by side (openmeteo_get_forecast), the historical archive back to 1940 — Open-Meteo Best Match (IFS HRES + ERA5 + ERA5-Land) by default, or a pinned model (openmeteo_get_historical), marine wave and swell conditions forecast or archived (openmeteo_get_marine), CAMS air quality and AQI forecast or archived (openmeteo_get_air_quality), Copernicus DEM terrain elevation (openmeteo_get_elevation), probabilistic ensemble runs (openmeteo_get_ensemble), GloFAS river-discharge flood data (openmeteo_get_flood), bias-corrected daily CMIP6 climate projections 1950–2050 (openmeteo_get_climate), and monthly and weekly outlooks as departures from normal for this month and the next six and this week and the next five or six (openmeteo_get_seasonal). Every weather tool takes latitude/longitude, so run openmeteo_search_locations first for name-based queries. Large forecast, historical, marine, air-quality, ensemble, flood, or climate pulls spill to a DataCanvas table queryable with SQL via openmeteo_dataframe_describe and openmeteo_dataframe_query (on by default); with CANVAS_PROVIDER_TYPE=none they return a bounded preview marked truncated rather than an unbounded payload. Setting OPENMETEO_DATAFRAME_DROP_ENABLED=true adds openmeteo_dataframe_drop to remove one staged table. Runs over STDIO or Streamable HTTP. No API key required for non-commercial use; weather data by Open-Meteo.com under CC BY 4.0.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2893,8 +2893,8 @@
       "name": "podcast-index-mcp-server",
       "interface": {
         "displayName": "podcast-index-mcp-server",
-        "shortDescription": "Search the 4.8-million-show Podcast Index catalog, list and search episodes, and read or search transcripts from each show's own feed via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Find podcasts by topic, title, host, category, language, or how recently they published, from a local copy of the weekly Podcast Index catalog of 4.8 million shows. List or search the episodes of any set of shows, read show notes, credits, and chapters, and search or read the transcripts publishers provide, with timestamps. Episodes and transcripts are read live from each show’s own feed. No API key required.",
+        "shortDescription": "Find podcasts among the 4.8 million in Podcast Index, search a show's episodes by topic or guest, and read or search published transcripts via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Find podcasts by topic, title, host, category, language, or how recently they published, in a local copy of Podcast Index's catalog of 4.8 million shows. List or search the episodes of up to 25 shows at a time, read show notes, credits, and chapters, and read or search the transcripts their publishers provide, with times and speaker labels where given. Needs a one-time catalog build (a 1.9 GB download) and no API key.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3441,6 +3441,28 @@
       "category": "Data"
     },
     {
+      "name": "un-sdg-indicators-mcp-server",
+      "interface": {
+        "displayName": "un-sdg-indicators-mcp-server",
+        "shortDescription": "Look up, compare, and rank countries on the UN Sustainable Development Goal indicators via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Read-only access to the UN Global SDG Indicators Database: find the official series behind each of the 17 goals, read how each is defined, see how a country or region stands on a topic, follow a measure over time by sex, age, location, and other breakdowns, and rank countries. Units, bounds, sources, and data gaps come with the numbers. No API keys required.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/un-sdg-indicators-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/un-sdg-indicators-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data"
+    },
+    {
       "name": "unesco-heritage-mcp-server",
       "interface": {
         "displayName": "unesco-heritage-mcp-server",
@@ -3510,8 +3532,8 @@
       "name": "us-code-mcp-server",
       "interface": {
         "displayName": "us-code-mcp-server",
-        "shortDescription": "Resolve US Code citations, read sections with their notes and amendment history, search statutes, and find citing provisions via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Look up federal statutes in the United States Code, as published by the House Office of the Law Revision Counsel. Paste a citation in any common form, down to the subsection, and read the text with its source credits, amendment history, and editorial notes. Search the Code by words, browse titles and chapters, and list the provisions elsewhere in the Code that cite a section. Every answer names the release point it is current through, and sections and search results say whether their title is positive law.",
+        "shortDescription": "Read US Code sections by citation with notes and amendment history, trace what a law changed, find citing provisions, and search statutes via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Look up federal statutes in the United States Code, as published by the House Office of the Law Revision Counsel. Paste a citation in any common form, down to the subsection, and read the text with its source credit, amendment history, and editorial notes. Search the Code by words, browse titles and chapters, list the provisions that cite a section, and see which sections a law enacted, amended, or repealed. Every answer names the release point it is current through, and sections and search results say whether their title is positive law. The first run downloads 109 MB and builds a local index of about 670 MB.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3576,8 +3598,8 @@
       "name": "us-recreationgov-mcp-server",
       "interface": {
         "displayName": "us-recreationgov-mcp-server",
-        "shortDescription": "Find US federal campsites your rig fits, plus permits, tours, timed entry, and day passes, and see how early people booked last year, from Recreation.gov's RIDB via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "A local, keyless copy of the Recreation.gov directory, built from the daily RIDB export. Find campgrounds and individual sites by rig type and length, hookups, amps, and group size; look up permits and their entry points, tours by effort and steps, timed entry, day passes, and the forests, parks, and lakes they belong to; and read one past fiscal year of booking lead times and lottery applications. It has no live availability, current prices, closures, or alerts, and it cannot book. Data Source: Recreation.gov. Not affiliated with Recreation.gov or RIDB.",
+        "shortDescription": "Find US federal campsites that fit your tent or RV, look up permits, tours, and timed entry, and check past booking lead times and lottery demand, using Recreation.gov data via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Answers from a local copy of the Recreation.gov directory, built from the site's daily data export, with no API key. Find campgrounds and individual sites by rig type and length, hookups, amps, and group size; look up permits and their entry points, tours by effort and steps, timed entry, day passes, and the forests, parks, and lakes they belong to; and read one past fiscal year of booking lead times and lottery applications. It has no live availability, current prices, closures, or alerts, and it cannot book. Data Source: Recreation.gov. Not affiliated with Recreation.gov or RIDB.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3598,8 +3620,8 @@
       "name": "usajobs-mcp-server",
       "interface": {
         "displayName": "usajobs-mcp-server",
-        "shortDescription": "Search open USAJOBS federal jobs by who may apply, read full text, and analyze hiring history via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Read-only access to USAJOBS, where the US government posts its civilian jobs. Search every open announcement by the groups it accepts, including the ones limited to veterans, current federal employees, or one agency's own staff, and filter by occupation, agency, place, grade, and pay. Read any announcement in full, open or closed, and look at how often an agency has hired for a job, what it advertised, and how many announcements it canceled.",
+        "shortDescription": "Search USAJOBS federal job openings by hiring path (public, veterans, federal employees), read full announcements, analyze past postings since 2017 via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Read-only access to USAJOBS, where the US government posts its civilian jobs. Search every open announcement by the groups it accepts, including the ones limited to veterans, current federal employees, or one agency's own staff, and filter by occupation, agency, place, grade, and pay. Read any announcement in full, open or closed, and see how often an agency has announced a job since 2017, what pay it advertised, and how many announcements it canceled. Unofficial, and not endorsed by the US Office of Personnel Management.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"

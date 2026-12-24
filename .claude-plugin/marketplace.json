@@ -544,7 +544,7 @@
         "source": "github",
         "repo": "cyanheads/end-of-support-mcp-server"
       },
-      "description": "Check end-of-support dates, status, and upgrade targets for devices, operating systems, and software from endoflife.date via MCP. STDIO or Streamable HTTP.",
+      "description": "Check end-of-life dates, support status, and upgrade targets on endoflife.date for devices, operating systems, software, and AI models via MCP. STDIO or Streamable HTTP.",
       "category": "Developer Tools",
       "author": {
         "name": "cyanheads"
@@ -908,7 +908,7 @@
         "source": "github",
         "repo": "cyanheads/global-statistics-mcp-server"
       },
-      "description": "Search, compare, and query Our World in Data charts and indicators by country and year via MCP. STDIO or Streamable HTTP.",
+      "description": "Search Our World in Data charts and indicators, compare countries over time, and rank them via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -1285,7 +1285,7 @@
         "source": "github",
         "repo": "cyanheads/nih-reporter-mcp-server"
       },
-      "description": "Search NIH RePORTER grants, profile investigators, sum funding by institute and year, and link grants to PubMed articles via MCP. STDIO or Streamable HTTP.",
+      "description": "Search NIH RePORTER for funded research grants, profile investigators, total funding by institute and year, and trace grants to PubMed articles via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -1389,7 +1389,7 @@
         "source": "github",
         "repo": "cyanheads/nsf-awards-mcp-server"
       },
-      "description": "Search US National Science Foundation awards and total funding by state, institution, or program via MCP. STDIO or Streamable HTTP.",
+      "description": "Search US National Science Foundation (NSF) awards, read full records, and total their funding by year, program, institution, and state via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -1480,7 +1480,7 @@
         "source": "github",
         "repo": "cyanheads/open-access-journals-mcp-server"
       },
-      "description": "Vet open-access journals, find venues by fees and policy, track withdrawals, search DOAJ articles via MCP. STDIO or Streamable HTTP.",
+      "description": "Check journals against the Directory of Open Access Journals (DOAJ), find where to publish by topic and fees, see which journals were withdrawn and why, search open-access articles via MCP. STDIO or Streamable HTTP.",
       "category": "Research",
       "author": {
         "name": "cyanheads"
@@ -1714,7 +1714,7 @@
         "source": "github",
         "repo": "cyanheads/podcast-index-mcp-server"
       },
-      "description": "Search the 4.8-million-show Podcast Index catalog, list and search episodes, and read or search transcripts from each show's own feed via MCP. STDIO or Streamable HTTP.",
+      "description": "Find podcasts among the 4.8 million in Podcast Index, search a show's episodes by topic or guest, and read or search published transcripts via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -2034,6 +2034,19 @@
       "homepage": "https://github.com/cyanheads/un-comtrade-mcp-server"
     },
     {
+      "name": "un-sdg-indicators-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/un-sdg-indicators-mcp-server"
+      },
+      "description": "Look up, compare, and rank countries on the UN Sustainable Development Goal indicators via MCP. STDIO or Streamable HTTP.",
+      "category": "Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/un-sdg-indicators-mcp-server"
+    },
+    {
       "name": "unesco-heritage-mcp-server",
       "source": {
         "source": "github",
@@ -2078,7 +2091,7 @@
         "source": "github",
         "repo": "cyanheads/us-code-mcp-server"
       },
-      "description": "Resolve US Code citations, read sections with their notes and amendment history, search statutes, and find citing provisions via MCP. STDIO or Streamable HTTP.",
+      "description": "Read US Code sections by citation with notes and amendment history, trace what a law changed, find citing provisions, and search statutes via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -2117,7 +2130,7 @@
         "source": "github",
         "repo": "cyanheads/us-recreationgov-mcp-server"
       },
-      "description": "Find US federal campsites your rig fits, plus permits, tours, timed entry, and day passes, and see how early people booked last year, from Recreation.gov's RIDB via MCP. STDIO or Streamable HTTP.",
+      "description": "Find US federal campsites that fit your tent or RV, look up permits, tours, and timed entry, and check past booking lead times and lottery demand, using Recreation.gov data via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -2130,7 +2143,7 @@
         "source": "github",
         "repo": "cyanheads/usajobs-mcp-server"
       },
-      "description": "Search open USAJOBS federal jobs by who may apply, read full text, and analyze hiring history via MCP. STDIO or Streamable HTTP.",
+      "description": "Search USAJOBS federal job openings by hiring path (public, veterans, federal employees), read full announcements, analyze past postings since 2017 via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"

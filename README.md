@@ -152,7 +152,7 @@ I build MCP servers and developer tools in Seattle.
 </details>
 
 <details>
-<summary><strong>Economics & Statistics [23]</strong> · SEC EDGAR, Census, World Bank...</summary>
+<summary><strong>Economics & Statistics [24]</strong> · SEC EDGAR, Census, World Bank...</summary>
 
 - [**bank-of-japan**-mcp-server](https://github.com/cyanheads/bank-of-japan-mcp-server) · [/mcp](https://bank-of-japan.caseyjhand.com/) · Japanese economic time series
 - [**bls-labor**-mcp-server](https://github.com/cyanheads/bls-labor-mcp-server) · [/mcp](https://bls-labor.caseyjhand.com/) · US wages, employment and inflation
@@ -174,6 +174,7 @@ I build MCP servers and developer tools in Seattle.
 - [**secedgar**-mcp-server](https://github.com/cyanheads/secedgar-mcp-server) · [/mcp](https://secedgar.caseyjhand.com/) · SEC company filings
 - [**treasury-fiscaldata**-mcp-server](https://github.com/cyanheads/treasury-fiscaldata-mcp-server) · [/mcp](https://treasury-fiscaldata.caseyjhand.com/) · US Treasury finances
 - [**un-comtrade**-mcp-server](https://github.com/cyanheads/un-comtrade-mcp-server) · [/mcp](https://un-comtrade.caseyjhand.com/) · International trade flows
+- [**un-sdg-indicators**-mcp-server](https://github.com/cyanheads/un-sdg-indicators-mcp-server) · UN Sustainable Development Goal indicators by country
 - [**unhcr-refugees**-mcp-server](https://github.com/cyanheads/unhcr-refugees-mcp-server) · [/mcp](https://unhcr-refugees.caseyjhand.com/) · Refugees and forced displacement
 - [**usitc-tariffs**-mcp-server](https://github.com/cyanheads/usitc-tariffs-mcp-server) · [/mcp](https://usitc-tariffs.caseyjhand.com/) · US tariff schedule
 - [**worldbank**-mcp-server](https://github.com/cyanheads/worldbank-mcp-server) · [/mcp](https://worldbank.caseyjhand.com/) · World Bank development indicators
