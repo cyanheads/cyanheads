@@ -617,6 +617,19 @@
       "homepage": "https://github.com/cyanheads/eu-parliament-mcp-server"
     },
     {
+      "name": "eu-research-funding-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/eu-research-funding-mcp-server"
+      },
+      "description": "Find EU funding calls and research projects, total grants by recipient, and trace project outputs via MCP. STDIO or Streamable HTTP.",
+      "category": "Government Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/eu-research-funding-mcp-server"
+    },
+    {
       "name": "eur-lex-mcp-server",
       "source": {
         "source": "github",

@@ -104,10 +104,11 @@ I build MCP servers and developer tools in Seattle.
 </details>
 
 <details>
-<summary><strong>Government & Law [20]</strong> · Congress.gov, CourtListener, OpenFEC...</summary>
+<summary><strong>Government & Law [21]</strong> · Congress.gov, CourtListener, OpenFEC...</summary>
 
 - [**congressgov**-mcp-server](https://github.com/cyanheads/congressgov-mcp-server) · [/mcp](https://congressgov.caseyjhand.com/) · US congressional bills and votes
 - [**courtlistener**-mcp-server](https://github.com/cyanheads/courtlistener-mcp-server) · [/mcp](https://courtlistener.caseyjhand.com/) · US court opinions and federal dockets
+- [**eu-research-funding**-mcp-server](https://github.com/cyanheads/eu-research-funding-mcp-server) · EU research calls, grants and results
 - [**fbi-crime**-mcp-server](https://github.com/cyanheads/fbi-crime-mcp-server) · [/mcp](https://fbi-crime.caseyjhand.com/) · US crime statistics
 - [**fcc-spectrum**-mcp-server](https://github.com/cyanheads/fcc-spectrum-mcp-server) · [/mcp](https://fcc-spectrum.caseyjhand.com/) · US radio spectrum licenses
 - [**federal-regulations**-mcp-server](https://github.com/cyanheads/federal-regulations-mcp-server) · [/mcp](https://federal-regulations.caseyjhand.com/) · Federal rules and public comments
