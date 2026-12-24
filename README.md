@@ -11,7 +11,7 @@ I build MCP servers and developer tools in Seattle.
 ## MCP Servers & Public Endpoints ([Fleet Map](https://fleet.caseyjhand.com))
 
 <details>
-<summary><strong>Science & Research [25]</strong> · PubMed, arXiv, OpenAlex...</summary>
+<summary><strong>Science & Research [26]</strong> · PubMed, arXiv, OpenAlex...</summary>
 
 - [**arxiv**-mcp-server](https://github.com/cyanheads/arxiv-mcp-server) · [/mcp](https://arxiv.caseyjhand.com/) · Research preprints and full text
 - [**biorxiv**-mcp-server](https://github.com/cyanheads/biorxiv-mcp-server) · [/mcp](https://biorxiv.caseyjhand.com/) · bioRxiv and medRxiv preprints
@@ -26,6 +26,7 @@ I build MCP servers and developer tools in Seattle.
 - [**gnomad-genetics**-mcp-server](https://github.com/cyanheads/gnomad-genetics-mcp-server) · [/mcp](https://gnomad-genetics.caseyjhand.com/) · Genetic variant frequencies and ClinVar
 - [**inaturalist**-mcp-server](https://github.com/cyanheads/inaturalist-mcp-server) · [/mcp](https://inaturalist.caseyjhand.com/) · Wildlife observations
 - [**interpro**-mcp-server](https://github.com/cyanheads/interpro-mcp-server) · [/mcp](https://interpro.caseyjhand.com/) · Protein families and domains
+- [**ncbi-geo**-mcp-server](https://github.com/cyanheads/ncbi-geo-mcp-server) · Gene expression studies and samples
 - [**oeis**-mcp-server](https://github.com/cyanheads/oeis-mcp-server) · [/mcp](https://oeis.caseyjhand.com/) · Integer sequences
 - [**open-access-journals**-mcp-server](https://github.com/cyanheads/open-access-journals-mcp-server) · [/mcp](https://open-access-journals.caseyjhand.com/) · Journal vetting, fees, and withdrawals
 - [**openalex**-mcp-server](https://github.com/cyanheads/openalex-mcp-server) · [/mcp](https://openalex.caseyjhand.com/) · Scholarly works and citation networks

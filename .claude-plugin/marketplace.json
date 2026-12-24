@@ -1280,6 +1280,19 @@
       "homepage": "https://github.com/cyanheads/national-parks-mcp-server"
     },
     {
+      "name": "ncbi-geo-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/ncbi-geo-mcp-server"
+      },
+      "description": "Find NCBI GEO functional-genomics studies and samples, see how samples are grouped, and read gene expression values via MCP. STDIO or Streamable HTTP.",
+      "category": "Science",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/ncbi-geo-mcp-server"
+    },
+    {
       "name": "nhtsa-vehicle-safety-mcp-server",
       "source": {
         "source": "github",
