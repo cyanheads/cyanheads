@@ -11,7 +11,7 @@ I build MCP servers and developer tools in Seattle.
 ## MCP Servers & Public Endpoints ([Fleet Map](https://fleet.caseyjhand.com))
 
 <details>
-<summary><strong>Science & Research [26]</strong> · PubMed, arXiv, OpenAlex...</summary>
+<summary><strong>Science & Research [27]</strong> · PubMed, arXiv, OpenAlex...</summary>
 
 - [**arxiv**-mcp-server](https://github.com/cyanheads/arxiv-mcp-server) · [/mcp](https://arxiv.caseyjhand.com/) · Research preprints and full text
 - [**biorxiv**-mcp-server](https://github.com/cyanheads/biorxiv-mcp-server) · [/mcp](https://biorxiv.caseyjhand.com/) · bioRxiv and medRxiv preprints
@@ -24,6 +24,7 @@ I build MCP servers and developer tools in Seattle.
 - [**ensembl**-mcp-server](https://github.com/cyanheads/ensembl-mcp-server) · [/mcp](https://ensembl.caseyjhand.com/) · Genome annotations
 - [**gbif-biodiversity**-mcp-server](https://github.com/cyanheads/gbif-biodiversity-mcp-server) · [/mcp](https://gbif-biodiversity.caseyjhand.com/) · Species observations and biodiversity
 - [**gnomad-genetics**-mcp-server](https://github.com/cyanheads/gnomad-genetics-mcp-server) · [/mcp](https://gnomad-genetics.caseyjhand.com/) · Genetic variant frequencies and ClinVar
+- [**human-protein-atlas**-mcp-server](https://github.com/cyanheads/human-protein-atlas-mcp-server) · Gene and protein expression, with staining images
 - [**inaturalist**-mcp-server](https://github.com/cyanheads/inaturalist-mcp-server) · [/mcp](https://inaturalist.caseyjhand.com/) · Wildlife observations
 - [**interpro**-mcp-server](https://github.com/cyanheads/interpro-mcp-server) · [/mcp](https://interpro.caseyjhand.com/) · Protein families and domains
 - [**ncbi-geo**-mcp-server](https://github.com/cyanheads/ncbi-geo-mcp-server) · Gene expression studies and samples

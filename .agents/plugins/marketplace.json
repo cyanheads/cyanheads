@@ -1722,6 +1722,28 @@
       "category": "Developer Tools"
     },
     {
+      "name": "human-protein-atlas-mcp-server",
+      "interface": {
+        "displayName": "human-protein-atlas-mcp-server",
+        "shortDescription": "Find where human genes and proteins are expressed, how specific that expression is, and what the evidence shows, antibody staining images included, from the Human Protein Atlas via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Answers from the Human Protein Atlas, with no API key. Find genes by tissue, cell type, protein class, location, or cancer change; profile a gene; compare RNA, mass-spectrometry, and antibody-staining values across tissues, single-cell types, brain regions, immune cells, and cell lines, one source at a time; read tumor staining, tumor-versus-normal protein, and survival associations; see which plasma proteins change in a disease; and view the staining images themselves. Data from the Human Protein Atlas, CC BY 4.0. Not affiliated with the Human Protein Atlas.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/human-protein-atlas-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/human-protein-atlas-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Science"
+    },
+    {
       "name": "iana-registries-mcp-server",
       "interface": {
         "displayName": "iana-registries-mcp-server",
