@@ -2231,7 +2231,7 @@
       "name": "ncbi-geo-mcp-server",
       "interface": {
         "displayName": "ncbi-geo-mcp-server",
-        "shortDescription": "Find NCBI GEO functional-genomics studies and samples, see how samples are grouped, and read gene expression values via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Search NCBI GEO (Gene Expression Omnibus) studies and samples, read gene expression by sample or group, and open submitted data tables via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Search the NCBI Gene Expression Omnibus for functional-genomics studies and samples, see what each study compared and which samples belong to which group, and read values by gene. Values come from NCBI's RNA-seq counts for human studies, where it has computed them, and from the Series Matrix of array studies, with statistics for each group. For other studies, read the tables the submitter deposited, with columns matched to samples where their headers allow. Sample sheets, matrices, and tables can be loaded into DuckDB and queried with SQL. Submitter values may be raw, normalized, or logged, and no differential-expression test is run. No API key is needed; an NCBI key raises the request rate.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -3620,7 +3620,7 @@
       "name": "un-sdg-indicators-mcp-server",
       "interface": {
         "displayName": "un-sdg-indicators-mcp-server",
-        "shortDescription": "Look up, compare, and rank countries on the UN Sustainable Development Goal indicators via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Look up, compare, and rank countries on the Sustainable Development Goals with official figures from the UN Global SDG Indicators Database via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Read-only access to the UN Global SDG Indicators Database: find the official series behind each of the 17 goals, read how each is defined, see how a country or region stands on a topic, follow a measure over time by sex, age, location, and other breakdowns, and rank countries. Units, bounds, sources, and data gaps come with the numbers. No API keys required.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -3752,7 +3752,7 @@
       "name": "us-grid-mcp-server",
       "interface": {
         "displayName": "us-grid-mcp-server",
-        "shortDescription": "Get US wholesale electricity prices, demand, forecasts, and generation by fuel from grid operators and the EIA via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Get US wholesale electricity prices, demand, forecasts, and generation by fuel from grid operators (CAISO, ERCOT, MISO, NYISO, ISO-NE, SPP) and the EIA via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Read-only access to US wholesale electricity data. Read real-time and day-ahead prices from the CAISO, ERCOT, MISO, NYISO, ISO New England, and SPP markets, and from PJM with your own key, along with demand, demand forecasts, and generation by fuel for grid regions across the Lower 48. Start from a place name, a trading hub, or an exact node ID; every result names the operator and report it came from. No key is needed; an optional free EIA key adds the most recent hours, about the last two days, of demand and generation for areas without a public operator feed.",
         "developerName": "cyanheads",
         "capabilities": [

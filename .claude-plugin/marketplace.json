@@ -1324,7 +1324,7 @@
         "source": "github",
         "repo": "cyanheads/ncbi-geo-mcp-server"
       },
-      "description": "Find NCBI GEO functional-genomics studies and samples, see how samples are grouped, and read gene expression values via MCP. STDIO or Streamable HTTP.",
+      "description": "Search NCBI GEO (Gene Expression Omnibus) studies and samples, read gene expression by sample or group, and open submitted data tables via MCP. STDIO or Streamable HTTP.",
       "category": "Science",
       "author": {
         "name": "cyanheads"
@@ -2143,7 +2143,7 @@
         "source": "github",
         "repo": "cyanheads/un-sdg-indicators-mcp-server"
       },
-      "description": "Look up, compare, and rank countries on the UN Sustainable Development Goal indicators via MCP. STDIO or Streamable HTTP.",
+      "description": "Look up, compare, and rank countries on the Sustainable Development Goals with official figures from the UN Global SDG Indicators Database via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -2221,7 +2221,7 @@
         "source": "github",
         "repo": "cyanheads/us-grid-mcp-server"
       },
-      "description": "Get US wholesale electricity prices, demand, forecasts, and generation by fuel from grid operators and the EIA via MCP. STDIO or Streamable HTTP.",
+      "description": "Get US wholesale electricity prices, demand, forecasts, and generation by fuel from grid operators (CAISO, ERCOT, MISO, NYISO, ISO-NE, SPP) and the EIA via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
