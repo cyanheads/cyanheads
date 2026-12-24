@@ -845,7 +845,7 @@
       "name": "dwd-weather-mcp-server",
       "interface": {
         "displayName": "dwd-weather-mcp-server",
-        "shortDescription": "Get DWD weather, forecasts, warnings, rain radar and pollen for any place in Germany, and rank station climate records back to the 19th century via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Get current weather, forecasts, official warnings, rain radar and climate records from Germany's national weather service (DWD) via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Read-only access to Deutscher Wetterdienst (DWD), Germany's national weather service, by place name. See current conditions, the 10-day forecast, radar rain for the next two hours, official severe-weather warnings, pollen and UV, and what the forecasters write for each state. Look up what a station has measured, at some stations back to the 19th century, and see whether a hot day or a wet month was a record, with the gaps, station moves and quality flags that decide whether the record holds. Unofficial, and not endorsed by DWD.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -1043,7 +1043,7 @@
       "name": "eu-research-funding-mcp-server",
       "interface": {
         "displayName": "eu-research-funding-mcp-server",
-        "shortDescription": "Find EU funding calls and research projects, total grants by recipient, and trace project outputs via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Find EU funding calls, funded research projects, partners, grant totals, and publications (Funding & Tenders Portal, CORDIS, OpenAIRE) via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Read-only access to EU research funding with no API key. Find open and upcoming calls from the EU Funding & Tenders Portal with their deadlines, budgets, and conditions. Search projects funded from FP1 to Horizon Europe, their partners, and the EU money committed to each participant, from CORDIS. Total EU contributions by country, programme, topic, or field on a stated basis, and list the publications, datasets, and software linked to a project in the OpenAIRE Graph.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -1087,8 +1087,8 @@
       "name": "europe-electricity-mcp-server",
       "interface": {
         "displayName": "europe-electricity-mcp-server",
-        "shortDescription": "Query ENTSO-E data on European electricity prices, generation, load, flows, outages, imbalances, capacity, and hydro storage via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Read-only access to the ENTSO-E Transparency Platform: day-ahead and intraday electricity prices, generation by fuel and by plant, load and its forecasts, cross-border flows, outages, imbalance prices, installed capacity and reservoir levels for Europe's bidding zones and countries. Areas take plain names or codes, and long windows can be staged as DuckDB tables for SQL. Needs a free ENTSO-E Transparency Platform account.",
+        "shortDescription": "Look up European electricity prices, generation, demand, cross-border flows, and power plant outages from ENTSO-E via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Data from the ENTSO-E Transparency Platform for Europe's countries and price zones, mostly from 2014 on: day-ahead and intraday electricity prices, generation by fuel and by plant unit, load and its forecasts, cross-border flows, outages, imbalance prices, installed capacity, and reservoir levels. Areas take plain names or codes, and long windows can be put in DuckDB tables for SQL. Needs a free ENTSO-E Transparency Platform account.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1769,7 +1769,7 @@
       "name": "human-protein-atlas-mcp-server",
       "interface": {
         "displayName": "human-protein-atlas-mcp-server",
-        "shortDescription": "Find where human genes and proteins are expressed, how specific that expression is, and what the evidence shows, antibody staining images included, from the Human Protein Atlas via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Search the Human Protein Atlas for gene and protein expression by tissue and cell type, antibody staining images, cancer evidence, and plasma protein changes in disease via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Answers from the Human Protein Atlas, with no API key. Find genes by tissue, cell type, protein class, location, or cancer change; profile a gene; compare RNA, mass-spectrometry, and antibody-staining values across tissues, single-cell types, brain regions, immune cells, and cell lines, one source at a time; read tumor staining, tumor-versus-normal protein, and survival associations; see which plasma proteins change in a disease; and view the staining images themselves. Data from the Human Protein Atlas, CC BY 4.0. Not affiliated with the Human Protein Atlas.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -3223,8 +3223,8 @@
       "name": "satellite-imagery-mcp-server",
       "interface": {
         "displayName": "satellite-imagery-mcp-server",
-        "shortDescription": "Get satellite images of any place on land by name and date, compare before and after an event, and measure vegetation, water, snow, burned area, and land cover via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Satellite and aerial pictures of any place on land, by place name and rough date, with no API key. Get the latest usable image, a before-and-after pair around a flood, fire, or earthquake, or measured areas of vegetation, open water, snow, burned ground, and land cover. Sentinel-2, Landsat, and Sentinel-1 radar cover land and coast worldwide, aerial photographs cover the United States, and disaster releases show single houses for the events their publishers chose. Cloud is checked over the area asked about, and every image comes with its date, source, license, and credit line. The disaster releases are licensed for non-commercial use only.",
+        "shortDescription": "Get Sentinel and Landsat satellite images of any place on land by name and date, compare before and after an event, and measure burned area, water, and vegetation via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Satellite and aerial pictures of any place on land, by place name and rough date, with no API key. Get the latest usable image, a before-and-after pair around a flood, fire, or earthquake, or measurements of vegetation, open water, snow, burned ground, and land cover. Sentinel-2, Landsat, and Sentinel-1 radar cover land and coast worldwide, aerial photographs cover the United States, and disaster releases can show single houses for the events their publishers chose. Cloud is counted over the area asked about where the source publishes a cloud layer, and every image comes with its date, source, license, and credit line. The disaster releases are licensed for non-commercial use only.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"

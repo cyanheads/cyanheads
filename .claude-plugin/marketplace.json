@@ -505,7 +505,7 @@
         "source": "github",
         "repo": "cyanheads/dwd-weather-mcp-server"
       },
-      "description": "Get DWD weather, forecasts, warnings, rain radar and pollen for any place in Germany, and rank station climate records back to the 19th century via MCP. STDIO or Streamable HTTP.",
+      "description": "Get current weather, forecasts, official warnings, rain radar and climate records from Germany's national weather service (DWD) via MCP. STDIO or Streamable HTTP.",
       "category": "Science",
       "author": {
         "name": "cyanheads"
@@ -622,7 +622,7 @@
         "source": "github",
         "repo": "cyanheads/eu-research-funding-mcp-server"
       },
-      "description": "Find EU funding calls and research projects, total grants by recipient, and trace project outputs via MCP. STDIO or Streamable HTTP.",
+      "description": "Find EU funding calls, funded research projects, partners, grant totals, and publications (Funding & Tenders Portal, CORDIS, OpenAIRE) via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -648,7 +648,7 @@
         "source": "github",
         "repo": "cyanheads/europe-electricity-mcp-server"
       },
-      "description": "Query ENTSO-E data on European electricity prices, generation, load, flows, outages, imbalances, capacity, and hydro storage via MCP. STDIO or Streamable HTTP.",
+      "description": "Look up European electricity prices, generation, demand, cross-border flows, and power plant outages from ENTSO-E via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -1051,7 +1051,7 @@
         "source": "github",
         "repo": "cyanheads/human-protein-atlas-mcp-server"
       },
-      "description": "Find where human genes and proteins are expressed, how specific that expression is, and what the evidence shows, antibody staining images included, from the Human Protein Atlas via MCP. STDIO or Streamable HTTP.",
+      "description": "Search the Human Protein Atlas for gene and protein expression by tissue and cell type, antibody staining images, cancer evidence, and plasma protein changes in disease via MCP. STDIO or Streamable HTTP.",
       "category": "Science",
       "author": {
         "name": "cyanheads"
@@ -1909,7 +1909,7 @@
         "source": "github",
         "repo": "cyanheads/satellite-imagery-mcp-server"
       },
-      "description": "Get satellite images of any place on land by name and date, compare before and after an event, and measure vegetation, water, snow, burned area, and land cover via MCP. STDIO or Streamable HTTP.",
+      "description": "Get Sentinel and Landsat satellite images of any place on land by name and date, compare before and after an event, and measure burned area, water, and vegetation via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
