@@ -2647,6 +2647,28 @@
       "category": "Science"
     },
     {
+      "name": "open-standards-mcp-server",
+      "interface": {
+        "displayName": "open-standards-mcp-server",
+        "shortDescription": "Search, read, and compare RFCs, W3C, WHATWG, NIST, OASIS, and other open standards by section, with their current status, via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Read the specifications developers cite, one section at a time: IETF RFCs and Internet-Drafts, W3C and WHATWG web specs, NIST FIPS and Special Publications, OASIS standards such as MQTT and SAML, ECMAScript, OpenID Connect, OpenAPI, JSON Schema, GraphQL, the Model Context Protocol, CloudEvents, OCI, and CommonMark. Search the text, check whether a cited document or section is still current, list what a specification requires, look up a definition, and compare two versions. Each answer carries the publisher's own words, a link to the clause, and the document's current status.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/open-standards-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/open-standards-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
       "name": "openalex-mcp-server",
       "interface": {
         "displayName": "openalex-mcp-server",

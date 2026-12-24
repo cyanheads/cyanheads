@@ -227,7 +227,7 @@ I build MCP servers and developer tools in Seattle.
 </details>
 
 <details>
-<summary><strong>Security & Development [14]</strong> · OSV, MDN, NIST...</summary>
+<summary><strong>Security & Development [15]</strong> · OSV, MDN, NIST...</summary>
 
 - [**attack-surface**-mcp-server](https://github.com/cyanheads/attack-surface-mcp-server) · External asset inventory
 - [**browser-compat**-mcp-server](https://github.com/cyanheads/browser-compat-mcp-server) · [/mcp](https://browser-compat.caseyjhand.com/) · Web platform browser support
@@ -240,6 +240,7 @@ I build MCP servers and developer tools in Seattle.
 - [**ioda-outages**-mcp-server](https://github.com/cyanheads/ioda-outages-mcp-server) · [/mcp](https://ioda-outages.caseyjhand.com/) · Internet outage reports
 - [**mitre-cwe**-mcp-server](https://github.com/cyanheads/mitre-cwe-mcp-server) · [/mcp](https://mitre-cwe.caseyjhand.com/) · Software weakness classifications
 - [**nist-nvd**-mcp-server](https://github.com/cyanheads/nist-nvd-mcp-server) · [/mcp](https://nist-nvd.caseyjhand.com/) · NIST vulnerability records
+- [**open-standards**-mcp-server](https://github.com/cyanheads/open-standards-mcp-server) · RFCs, W3C, NIST, and OASIS specs by section
 - [**osv-advisory**-mcp-server](https://github.com/cyanheads/osv-advisory-mcp-server) · [/mcp](https://osv-advisory.caseyjhand.com/) · Open source package advisories
 - [**pentest**-mcp-server](https://github.com/cyanheads/pentest-mcp-server) · [/mcp](https://pentest.caseyjhand.com/) · Security assessment references
 - [**whois**-mcp-server](https://github.com/cyanheads/whois-mcp-server) · Domain registration and ownership
