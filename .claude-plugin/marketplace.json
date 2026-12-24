@@ -2138,6 +2138,19 @@
       "homepage": "https://github.com/cyanheads/us-drought-monitor-mcp-server"
     },
     {
+      "name": "us-grid-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/us-grid-mcp-server"
+      },
+      "description": "Get US wholesale electricity prices, demand, forecasts, and generation by fuel from grid operators and the EIA via MCP. STDIO or Streamable HTTP.",
+      "category": "Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/us-grid-mcp-server"
+    },
+    {
       "name": "us-lobbying-mcp-server",
       "source": {
         "source": "github",
