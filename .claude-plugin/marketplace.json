@@ -617,6 +617,19 @@
       "homepage": "https://github.com/cyanheads/eur-lex-mcp-server"
     },
     {
+      "name": "europe-electricity-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/europe-electricity-mcp-server"
+      },
+      "description": "Query ENTSO-E data on European electricity prices, generation, load, flows, outages, imbalances, capacity, and hydro storage via MCP. STDIO or Streamable HTTP.",
+      "category": "Data",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/europe-electricity-mcp-server"
+    },
+    {
       "name": "eurostat-mcp-server",
       "source": {
         "source": "github",

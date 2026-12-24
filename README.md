@@ -152,7 +152,7 @@ I build MCP servers and developer tools in Seattle.
 </details>
 
 <details>
-<summary><strong>Economics & Statistics [24]</strong> · SEC EDGAR, Census, World Bank...</summary>
+<summary><strong>Economics & Statistics [25]</strong> · SEC EDGAR, Census, World Bank...</summary>
 
 - [**bank-of-japan**-mcp-server](https://github.com/cyanheads/bank-of-japan-mcp-server) · [/mcp](https://bank-of-japan.caseyjhand.com/) · Japanese economic time series
 - [**bls-labor**-mcp-server](https://github.com/cyanheads/bls-labor-mcp-server) · [/mcp](https://bls-labor.caseyjhand.com/) · US wages, employment and inflation
@@ -160,6 +160,7 @@ I build MCP servers and developer tools in Seattle.
 - [**coingecko**-mcp-server](https://github.com/cyanheads/coingecko-mcp-server) · Cryptocurrency prices and markets
 - [**college-scorecard**-mcp-server](https://github.com/cyanheads/college-scorecard-mcp-server) · [/mcp](https://college-scorecard.caseyjhand.com/) · US colleges, costs and outcomes
 - [**eia-energy**-mcp-server](https://github.com/cyanheads/eia-energy-mcp-server) · [/mcp](https://eia-energy.caseyjhand.com/) · Energy prices and production
+- [**europe-electricity**-mcp-server](https://github.com/cyanheads/europe-electricity-mcp-server) · European power prices, generation and flows
 - [**eurostat**-mcp-server](https://github.com/cyanheads/eurostat-mcp-server) · [/mcp](https://eurostat.caseyjhand.com/) · European Union statistics
 - [**exchange-rates**-mcp-server](https://github.com/cyanheads/exchange-rates-mcp-server) · [/mcp](https://exchange-rates.caseyjhand.com/) · ECB currency exchange rates
 - [**faostat**-mcp-server](https://github.com/cyanheads/faostat-mcp-server) · [/mcp](https://faostat.caseyjhand.com/) · Global food and agriculture statistics
