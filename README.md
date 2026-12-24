@@ -11,7 +11,7 @@ I build MCP servers and developer tools in Seattle.
 ## MCP Servers & Public Endpoints ([Fleet Map](https://fleet.caseyjhand.com))
 
 <details>
-<summary><strong>Science & Research [24]</strong> · PubMed, arXiv, OpenAlex...</summary>
+<summary><strong>Science & Research [25]</strong> · PubMed, arXiv, OpenAlex...</summary>
 
 - [**arxiv**-mcp-server](https://github.com/cyanheads/arxiv-mcp-server) · [/mcp](https://arxiv.caseyjhand.com/) · Research preprints and full text
 - [**biorxiv**-mcp-server](https://github.com/cyanheads/biorxiv-mcp-server) · [/mcp](https://biorxiv.caseyjhand.com/) · bioRxiv and medRxiv preprints
@@ -34,6 +34,7 @@ I build MCP servers and developer tools in Seattle.
 - [**protein**-mcp-server](https://github.com/cyanheads/protein-mcp-server) · [/mcp](https://protein.caseyjhand.com/) · Protein structures and predictions
 - [**pubchem**-mcp-server](https://github.com/cyanheads/pubchem-mcp-server) · [/mcp](https://pubchem.caseyjhand.com/) · Chemical compounds and properties
 - [**pubmed**-mcp-server](https://github.com/cyanheads/pubmed-mcp-server) · [/mcp](https://pubmed.caseyjhand.com/) · Biomedical papers and full text
+- [**rock-geochemistry**-mcp-server](https://github.com/cyanheads/rock-geochemistry-mcp-server) · Rock, mineral and meteorite chemistry
 - [**uniprot**-mcp-server](https://github.com/cyanheads/uniprot-mcp-server) · [/mcp](https://uniprot.caseyjhand.com/) · Protein sequences and annotations
 - [**worms-marine-taxa**-mcp-server](https://github.com/cyanheads/worms-marine-taxa-mcp-server) · [/mcp](https://worms-marine-taxa.caseyjhand.com/) · Marine species and taxonomy
 - [**zenodo**-mcp-server](https://github.com/cyanheads/zenodo-mcp-server) · [/mcp](https://zenodo.caseyjhand.com/) · Open research data and publications
