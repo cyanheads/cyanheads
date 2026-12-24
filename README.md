@@ -24,10 +24,10 @@ I build MCP servers and developer tools in Seattle.
 - [**ensembl**-mcp-server](https://github.com/cyanheads/ensembl-mcp-server) · [/mcp](https://ensembl.caseyjhand.com/) · Genome annotations
 - [**gbif-biodiversity**-mcp-server](https://github.com/cyanheads/gbif-biodiversity-mcp-server) · [/mcp](https://gbif-biodiversity.caseyjhand.com/) · Species observations and biodiversity
 - [**gnomad-genetics**-mcp-server](https://github.com/cyanheads/gnomad-genetics-mcp-server) · [/mcp](https://gnomad-genetics.caseyjhand.com/) · Genetic variant frequencies and ClinVar
-- [**human-protein-atlas**-mcp-server](https://github.com/cyanheads/human-protein-atlas-mcp-server) · Gene and protein expression, with staining images
+- [**human-protein-atlas**-mcp-server](https://github.com/cyanheads/human-protein-atlas-mcp-server) · [/mcp](https://human-protein-atlas.caseyjhand.com/) · Gene and protein expression, with staining images
 - [**inaturalist**-mcp-server](https://github.com/cyanheads/inaturalist-mcp-server) · [/mcp](https://inaturalist.caseyjhand.com/) · Wildlife observations
 - [**interpro**-mcp-server](https://github.com/cyanheads/interpro-mcp-server) · [/mcp](https://interpro.caseyjhand.com/) · Protein families and domains
-- [**ncbi-geo**-mcp-server](https://github.com/cyanheads/ncbi-geo-mcp-server) · Gene expression studies and samples
+- [**ncbi-geo**-mcp-server](https://github.com/cyanheads/ncbi-geo-mcp-server) · [/mcp](https://ncbi-geo.caseyjhand.com/) · Gene expression studies and samples
 - [**oeis**-mcp-server](https://github.com/cyanheads/oeis-mcp-server) · [/mcp](https://oeis.caseyjhand.com/) · Integer sequences
 - [**open-access-journals**-mcp-server](https://github.com/cyanheads/open-access-journals-mcp-server) · [/mcp](https://open-access-journals.caseyjhand.com/) · Journal vetting, fees, and withdrawals
 - [**openalex**-mcp-server](https://github.com/cyanheads/openalex-mcp-server) · [/mcp](https://openalex.caseyjhand.com/) · Scholarly works and citation networks
@@ -36,7 +36,7 @@ I build MCP servers and developer tools in Seattle.
 - [**protein**-mcp-server](https://github.com/cyanheads/protein-mcp-server) · [/mcp](https://protein.caseyjhand.com/) · Protein structures and predictions
 - [**pubchem**-mcp-server](https://github.com/cyanheads/pubchem-mcp-server) · [/mcp](https://pubchem.caseyjhand.com/) · Chemical compounds and properties
 - [**pubmed**-mcp-server](https://github.com/cyanheads/pubmed-mcp-server) · [/mcp](https://pubmed.caseyjhand.com/) · Biomedical papers and full text
-- [**rock-geochemistry**-mcp-server](https://github.com/cyanheads/rock-geochemistry-mcp-server) · Rock, mineral and meteorite chemistry
+- [**rock-geochemistry**-mcp-server](https://github.com/cyanheads/rock-geochemistry-mcp-server) · [/mcp](https://rock-geochemistry.caseyjhand.com/) · Rock, mineral and meteorite chemistry
 - [**uniprot**-mcp-server](https://github.com/cyanheads/uniprot-mcp-server) · [/mcp](https://uniprot.caseyjhand.com/) · Protein sequences and annotations
 - [**worms-marine-taxa**-mcp-server](https://github.com/cyanheads/worms-marine-taxa-mcp-server) · [/mcp](https://worms-marine-taxa.caseyjhand.com/) · Marine species and taxonomy
 - [**zenodo**-mcp-server](https://github.com/cyanheads/zenodo-mcp-server) · [/mcp](https://zenodo.caseyjhand.com/) · Open research data and publications
@@ -66,7 +66,7 @@ I build MCP servers and developer tools in Seattle.
 
 - [**astronomy**-mcp-server](https://github.com/cyanheads/astronomy-mcp-server) · [/mcp](https://astronomy.caseyjhand.com/) · Planet positions and sky events
 - [**aviation-weather**-mcp-server](https://github.com/cyanheads/aviation-weather-mcp-server) · [/mcp](https://aviation-weather.caseyjhand.com/) · Flight weather reports and forecasts
-- [**dwd-weather**-mcp-server](https://github.com/cyanheads/dwd-weather-mcp-server) · German forecasts, warnings and climate records
+- [**dwd-weather**-mcp-server](https://github.com/cyanheads/dwd-weather-mcp-server) · [/mcp](https://dwd-weather.caseyjhand.com/) · German forecasts, warnings and climate records
 - [**earthquake**-mcp-server](https://github.com/cyanheads/earthquake-mcp-server) · [/mcp](https://earthquake.caseyjhand.com/) · USGS and EMSC seismic events
 - [**elevation**-mcp-server](https://github.com/cyanheads/elevation-mcp-server) · [/mcp](https://elevation.caseyjhand.com/) · Terrain heights by location
 - [**epa-drinking-water**-mcp-server](https://github.com/cyanheads/epa-drinking-water-mcp-server) · [/mcp](https://epa-drinking-water.caseyjhand.com/) · US public water systems and contaminants
@@ -78,7 +78,7 @@ I build MCP servers and developer tools in Seattle.
 - [**nws-weather**-mcp-server](https://github.com/cyanheads/nws-weather-mcp-server) · [/mcp](https://nws.caseyjhand.com/) · US forecasts and weather alerts
 - [**open-meteo**-mcp-server](https://github.com/cyanheads/open-meteo-mcp-server) · [/mcp](https://open-meteo.caseyjhand.com/) · Global forecasts and historical weather
 - [**openaq**-mcp-server](https://github.com/cyanheads/openaq-mcp-server) · Air quality measurements
-- [**satellite-imagery**-mcp-server](https://github.com/cyanheads/satellite-imagery-mcp-server) · Satellite images by place and date
+- [**satellite-imagery**-mcp-server](https://github.com/cyanheads/satellite-imagery-mcp-server) · [/mcp](https://satellite-imagery.caseyjhand.com/) · Satellite images by place and date
 - [**us-drought-monitor**-mcp-server](https://github.com/cyanheads/us-drought-monitor-mcp-server) · [/mcp](https://us-drought-monitor.caseyjhand.com/) · US drought conditions
 - [**usgs-water**-mcp-server](https://github.com/cyanheads/usgs-water-mcp-server) · [/mcp](https://usgs-water.caseyjhand.com/) · River gauges and streamflow
 
@@ -108,7 +108,7 @@ I build MCP servers and developer tools in Seattle.
 
 - [**congressgov**-mcp-server](https://github.com/cyanheads/congressgov-mcp-server) · [/mcp](https://congressgov.caseyjhand.com/) · US congressional bills and votes
 - [**courtlistener**-mcp-server](https://github.com/cyanheads/courtlistener-mcp-server) · [/mcp](https://courtlistener.caseyjhand.com/) · US court opinions and federal dockets
-- [**eu-research-funding**-mcp-server](https://github.com/cyanheads/eu-research-funding-mcp-server) · EU research calls, grants and results
+- [**eu-research-funding**-mcp-server](https://github.com/cyanheads/eu-research-funding-mcp-server) · [/mcp](https://eu-research-funding.caseyjhand.com/) · EU research calls, grants and results
 - [**fbi-crime**-mcp-server](https://github.com/cyanheads/fbi-crime-mcp-server) · [/mcp](https://fbi-crime.caseyjhand.com/) · US crime statistics
 - [**fcc-spectrum**-mcp-server](https://github.com/cyanheads/fcc-spectrum-mcp-server) · [/mcp](https://fcc-spectrum.caseyjhand.com/) · US radio spectrum licenses
 - [**federal-regulations**-mcp-server](https://github.com/cyanheads/federal-regulations-mcp-server) · [/mcp](https://federal-regulations.caseyjhand.com/) · Federal rules and public comments
@@ -166,7 +166,7 @@ I build MCP servers and developer tools in Seattle.
 - [**coingecko**-mcp-server](https://github.com/cyanheads/coingecko-mcp-server) · Cryptocurrency prices and markets
 - [**college-scorecard**-mcp-server](https://github.com/cyanheads/college-scorecard-mcp-server) · [/mcp](https://college-scorecard.caseyjhand.com/) · US colleges, costs and outcomes
 - [**eia-energy**-mcp-server](https://github.com/cyanheads/eia-energy-mcp-server) · [/mcp](https://eia-energy.caseyjhand.com/) · Energy prices and production
-- [**europe-electricity**-mcp-server](https://github.com/cyanheads/europe-electricity-mcp-server) · European power prices, generation and flows
+- [**europe-electricity**-mcp-server](https://github.com/cyanheads/europe-electricity-mcp-server) · [/mcp](https://europe-electricity.caseyjhand.com/) · European power prices, generation and flows
 - [**eurostat**-mcp-server](https://github.com/cyanheads/eurostat-mcp-server) · [/mcp](https://eurostat.caseyjhand.com/) · European Union statistics
 - [**exchange-rates**-mcp-server](https://github.com/cyanheads/exchange-rates-mcp-server) · [/mcp](https://exchange-rates.caseyjhand.com/) · ECB currency exchange rates
 - [**faostat**-mcp-server](https://github.com/cyanheads/faostat-mcp-server) · [/mcp](https://faostat.caseyjhand.com/) · Global food and agriculture statistics
@@ -181,9 +181,9 @@ I build MCP servers and developer tools in Seattle.
 - [**secedgar**-mcp-server](https://github.com/cyanheads/secedgar-mcp-server) · [/mcp](https://secedgar.caseyjhand.com/) · SEC company filings
 - [**treasury-fiscaldata**-mcp-server](https://github.com/cyanheads/treasury-fiscaldata-mcp-server) · [/mcp](https://treasury-fiscaldata.caseyjhand.com/) · US Treasury finances
 - [**un-comtrade**-mcp-server](https://github.com/cyanheads/un-comtrade-mcp-server) · [/mcp](https://un-comtrade.caseyjhand.com/) · International trade flows
-- [**un-sdg-indicators**-mcp-server](https://github.com/cyanheads/un-sdg-indicators-mcp-server) · UN Sustainable Development Goal indicators by country
+- [**un-sdg-indicators**-mcp-server](https://github.com/cyanheads/un-sdg-indicators-mcp-server) · [/mcp](https://un-sdg-indicators.caseyjhand.com/) · UN Sustainable Development Goal indicators by country
 - [**unhcr-refugees**-mcp-server](https://github.com/cyanheads/unhcr-refugees-mcp-server) · [/mcp](https://unhcr-refugees.caseyjhand.com/) · Refugees and forced displacement
-- [**us-grid**-mcp-server](https://github.com/cyanheads/us-grid-mcp-server) · US wholesale power prices, demand and generation
+- [**us-grid**-mcp-server](https://github.com/cyanheads/us-grid-mcp-server) · [/mcp](https://us-grid.caseyjhand.com/) · US wholesale power prices, demand and generation
 - [**usitc-tariffs**-mcp-server](https://github.com/cyanheads/usitc-tariffs-mcp-server) · [/mcp](https://usitc-tariffs.caseyjhand.com/) · US tariff schedule
 - [**worldbank**-mcp-server](https://github.com/cyanheads/worldbank-mcp-server) · [/mcp](https://worldbank.caseyjhand.com/) · World Bank development indicators
 
