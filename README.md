@@ -62,10 +62,11 @@ I build MCP servers and developer tools in Seattle.
 </details>
 
 <details>
-<summary><strong>Weather & Environment [16]</strong> · NOAA, USGS, Open-Meteo...</summary>
+<summary><strong>Weather & Environment [17]</strong> · NOAA, USGS, Open-Meteo...</summary>
 
 - [**astronomy**-mcp-server](https://github.com/cyanheads/astronomy-mcp-server) · [/mcp](https://astronomy.caseyjhand.com/) · Planet positions and sky events
 - [**aviation-weather**-mcp-server](https://github.com/cyanheads/aviation-weather-mcp-server) · [/mcp](https://aviation-weather.caseyjhand.com/) · Flight weather reports and forecasts
+- [**dwd-weather**-mcp-server](https://github.com/cyanheads/dwd-weather-mcp-server) · German forecasts, warnings and climate records
 - [**earthquake**-mcp-server](https://github.com/cyanheads/earthquake-mcp-server) · [/mcp](https://earthquake.caseyjhand.com/) · USGS and EMSC seismic events
 - [**elevation**-mcp-server](https://github.com/cyanheads/elevation-mcp-server) · [/mcp](https://elevation.caseyjhand.com/) · Terrain heights by location
 - [**epa-drinking-water**-mcp-server](https://github.com/cyanheads/epa-drinking-water-mcp-server) · [/mcp](https://epa-drinking-water.caseyjhand.com/) · US public water systems and contaminants

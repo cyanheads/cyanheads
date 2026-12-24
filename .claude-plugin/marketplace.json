@@ -500,6 +500,19 @@
       "homepage": "https://github.com/cyanheads/docgen-mcp-server"
     },
     {
+      "name": "dwd-weather-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "cyanheads/dwd-weather-mcp-server"
+      },
+      "description": "Get DWD weather, forecasts, warnings, rain radar and pollen for any place in Germany, and rank station climate records back to the 19th century via MCP. STDIO or Streamable HTTP.",
+      "category": "Science",
+      "author": {
+        "name": "cyanheads"
+      },
+      "homepage": "https://github.com/cyanheads/dwd-weather-mcp-server"
+    },
+    {
       "name": "earthquake-mcp-server",
       "source": {
         "source": "github",
