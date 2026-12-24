@@ -3176,6 +3176,28 @@
       "category": "Government Data"
     },
     {
+      "name": "satellite-imagery-mcp-server",
+      "interface": {
+        "displayName": "satellite-imagery-mcp-server",
+        "shortDescription": "Get satellite images of any place on land by name and date, compare before and after an event, and measure vegetation, water, snow, burned area, and land cover via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Satellite and aerial pictures of any place on land, by place name and rough date, with no API key. Get the latest usable image, a before-and-after pair around a flood, fire, or earthquake, or measured areas of vegetation, open water, snow, burned ground, and land cover. Sentinel-2, Landsat, and Sentinel-1 radar cover land and coast worldwide, aerial photographs cover the United States, and disaster releases show single houses for the events their publishers chose. Cloud is checked over the area asked about, and every image comes with its date, source, license, and credit line. The disaster releases are licensed for non-commercial use only.",
+        "developerName": "cyanheads",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/cyanheads/satellite-imagery-mcp-server"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cyanheads/satellite-imagery-mcp-server.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data"
+    },
+    {
       "name": "secedgar-mcp-server",
       "interface": {
         "displayName": "secedgar-mcp-server",

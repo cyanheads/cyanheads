@@ -62,7 +62,7 @@ I build MCP servers and developer tools in Seattle.
 </details>
 
 <details>
-<summary><strong>Weather & Environment [15]</strong> · NOAA, USGS, Open-Meteo...</summary>
+<summary><strong>Weather & Environment [16]</strong> · NOAA, USGS, Open-Meteo...</summary>
 
 - [**astronomy**-mcp-server](https://github.com/cyanheads/astronomy-mcp-server) · [/mcp](https://astronomy.caseyjhand.com/) · Planet positions and sky events
 - [**aviation-weather**-mcp-server](https://github.com/cyanheads/aviation-weather-mcp-server) · [/mcp](https://aviation-weather.caseyjhand.com/) · Flight weather reports and forecasts
@@ -77,6 +77,7 @@ I build MCP servers and developer tools in Seattle.
 - [**nws-weather**-mcp-server](https://github.com/cyanheads/nws-weather-mcp-server) · [/mcp](https://nws.caseyjhand.com/) · US forecasts and weather alerts
 - [**open-meteo**-mcp-server](https://github.com/cyanheads/open-meteo-mcp-server) · [/mcp](https://open-meteo.caseyjhand.com/) · Global forecasts and historical weather
 - [**openaq**-mcp-server](https://github.com/cyanheads/openaq-mcp-server) · Air quality measurements
+- [**satellite-imagery**-mcp-server](https://github.com/cyanheads/satellite-imagery-mcp-server) · Satellite images by place and date
 - [**us-drought-monitor**-mcp-server](https://github.com/cyanheads/us-drought-monitor-mcp-server) · [/mcp](https://us-drought-monitor.caseyjhand.com/) · US drought conditions
 - [**usgs-water**-mcp-server](https://github.com/cyanheads/usgs-water-mcp-server) · [/mcp](https://usgs-water.caseyjhand.com/) · River gauges and streamflow
 
