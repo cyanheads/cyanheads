@@ -1337,7 +1337,7 @@
         "source": "github",
         "repo": "cyanheads/nhtsa-vehicle-safety-mcp-server"
       },
-      "description": "Decode VINs, search recalls, complaints, crash ratings, and investigations via MCP. STDIO or Streamable HTTP.",
+      "description": "Decode VINs and search recalls, bulletins, complaints, crash ratings and investigations via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
