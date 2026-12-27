@@ -102,7 +102,7 @@
         "source": "github",
         "repo": "cyanheads/bank-of-japan-mcp-server"
       },
-      "description": "Search Bank of Japan statistics and retrieve time series, Tankan surveys, and policy rates via MCP. STDIO or Streamable HTTP.",
+      "description": "Search Bank of Japan statistics, Tankan surveys, monetary policy meetings and JGB yields via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
