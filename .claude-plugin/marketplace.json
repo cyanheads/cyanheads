@@ -323,7 +323,7 @@
         "source": "github",
         "repo": "cyanheads/clinicaltrialsgov-mcp-server"
       },
-      "description": "Search ClinicalTrials.gov trials, retrieve study details and results, and match patients to candidate trials via MCP. STDIO or Streamable HTTP.",
+      "description": "Search ClinicalTrials.gov trials, retrieve study details, results, and protocol text, and match patients to candidate trials via MCP. STDIO or Streamable HTTP.",
       "category": "Research",
       "author": {
         "name": "cyanheads"
