@@ -30,11 +30,12 @@
       "name": "arxiv-mcp-server",
       "interface": {
         "displayName": "arxiv-mcp-server",
-        "shortDescription": "Search arXiv, fetch paper metadata, and read full-text content via MCP.",
-        "longDescription": "Search the arXiv academic paper corpus. Supports field-prefixed paper search, paper metadata retrieval by ID, full-text reading (HTML render, or text extracted from the PDF when none exists), and category taxonomy listing. Deployable as stdio or streamable HTTP.",
+        "shortDescription": "Search arXiv and its full text, trace citations, and read or save papers via MCP.",
+        "longDescription": "Search the arXiv academic paper corpus. Supports field-prefixed paper search, full-text search and citation lists through OpenAlex, paper metadata retrieval by ID with published versions, full-text reading (HTML render, or text extracted from the PDF when none exists), saving PDFs to a local folder over stdio, and category taxonomy listing. Deployable as stdio or streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
-          "Read"
+          "Read",
+          "Write"
         ],
         "websiteURL": "https://github.com/cyanheads/arxiv-mcp-server"
       },
@@ -53,7 +54,7 @@
       "interface": {
         "displayName": "astronomy-mcp-server",
         "shortDescription": "What's in the sky, computed offline — positions, rise/set, phases, eclipses, and seasons.",
-        "longDescription": "Observational astronomy computed in-process via astronomy-engine — apparent positions of the Sun, Moon, and planets; rise, set, and culmination times with twilight; moon phase and illumination; eclipses; equinoxes and solstices; oppositions, conjunctions, elongations, and apsides; meteor shower maxima; and a one-call 'what's up tonight' list. Keyless, offline, and deterministic for any observer location and time. Optional gated extensions add JPL Horizons small-body ephemerides and CelesTrak satellite passes.",
+        "longDescription": "Observational astronomy computed in-process via astronomy-engine — apparent positions of the Sun, Moon, and planets; rise, set, and culmination times with twilight; moon phase and illumination; eclipses; equinoxes and solstices; oppositions, conjunctions, elongations, and apsides; meteor shower maxima; and a one-call 'what's up tonight' list. Keyless, offline, and deterministic for any observer location and time. Optional gated extensions add JPL Horizons ephemerides, JPL Earth close approaches, and CelesTrak satellite passes.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -140,8 +141,8 @@
       "name": "aviation-weather-mcp-server",
       "interface": {
         "displayName": "aviation-weather-mcp-server",
-        "shortDescription": "NWS AWC METARs, TAFs, PIREPs, SIGMETs, CWAs, CONUS G-AIRMETs and Alaska AIRMETs.",
-        "longDescription": "Fetch METARs, TAFs, PIREPs, domestic/international SIGMETs and Center Weather Advisories from the NWS Aviation Weather Center, plus station discovery. A separate tool retrieves CONUS G-AIRMET forecast slices and Alaska AIRMETs. Advisory coverage names failed sources and preserves sparse bulletin fields and multipart geometry. STDIO or Streamable HTTP.",
+        "shortDescription": "NWS METARs, TAFs, PIREPs, SIGMETs, CWAs, AIRMETs, area forecasts and GFS winds aloft.",
+        "longDescription": "Fetch METARs, TAFs, PIREPs, domestic/international SIGMETs and Center Weather Advisories from the NWS Aviation Weather Center, plus station discovery. A separate tool retrieves CONUS G-AIRMET forecast slices and Alaska AIRMETs. Advisory coverage names failed sources and preserves sparse bulletin fields and multipart geometry. Read current regional discussions and Alaska area forecasts, inspect runways, trace TAF amendments, and sample NOAA GFS winds and temperatures aloft. STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -427,7 +428,7 @@
       "interface": {
         "displayName": "cern-inspire-mcp-server",
         "shortDescription": "Search INSPIRE-HEP papers, authors, experiments, HEPData records; get citation metrics and BibTeX.",
-        "longDescription": "High-energy physics literature from INSPIRE-HEP. Search papers with INSPIRE query syntax or free text, filtered by document type, subject, and year; read a paper's full record by recid, arXiv ID, or DOI, with authors and affiliations, abstract, identifiers, citation counts, and linked experiments; and export INSPIRE's BibTeX or LaTeX entries for any set of papers. Find physicist profiles by name, BAI, ORCID, or INSPIRE ID, and compute citation summaries (h-index, citation totals, papers per citation bucket, citations per year) for an author, a collaboration, or a topic. Look up experiments and collaborations such as ATLAS or DUNE, with their accelerators, institutions, and lifecycle dates. Resolve institutions by name or by the exact name a paper's affiliations carry, with their hierarchy, location, and parent records, and get the affid query that selects their papers or feeds a citation summary. Find HEPData measurement records by process, observable, or energy through INSPIRE's index: each reports the record DOI, latest version, table count, and the hepdata.net page where the table values are read. A reference tool decodes the query syntax and filter vocabularies. No API key required; requests are paced under INSPIRE's limit of 15 per 5 seconds. INSPIRE metadata is mostly CC0 and HEPData tables are CC0; cite the HEPData record DOI when reusing its data.",
+        "longDescription": "High-energy physics literature from INSPIRE-HEP. Search papers with INSPIRE query syntax or free text, filtered by document type, subject, and year, with optional facet breakdowns. Read a paper's full record by recid, arXiv ID, DOI, or texkey, with authors and affiliations, abstract, identifiers, citation counts, linked experiments, and optional full reference lists. Export INSPIRE's BibTeX or LaTeX entries for any set of papers. Find physicist profiles by name, BAI, ORCID, or INSPIRE ID, and compute citation summaries (h-index, citation totals, papers per citation bucket, citations per year) for an author, a collaboration, or a topic. Look up experiments and collaborations such as ATLAS or DUNE, with their accelerators, institutions, and lifecycle dates. Resolve institutions by name, exact recorded names, or recids, with their hierarchy, location, and parent records, and get the affid query that selects their papers or feeds a citation summary. Search conferences by name, CNUM or record ID. Use the returned proceedings IDs and literature query to find papers from the meeting. Find HEPData measurement records by process, observable, or energy through INSPIRE's index. Each reports the record DOI, latest version, table count, and the hepdata.net page where the table values are read. A reference tool decodes the query syntax and filter vocabularies. No API key required. Requests are paced under INSPIRE's limit of 15 per 5 seconds. INSPIRE metadata is mostly CC0 and HEPData tables are CC0. Cite the HEPData record DOI when reusing its data.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -668,8 +669,8 @@
       "name": "cpsc-recalls-mcp-server",
       "interface": {
         "displayName": "cpsc-recalls-mcp-server",
-        "shortDescription": "Search and retrieve US consumer product recalls from the CPSC (Consumer Product Safety Commission) via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Search and retrieve US consumer product recalls from the CPSC (Consumer Product Safety Commission) via MCP. Covers toys, electronics, furniture, appliances, children's products, tools, and clothing. STDIO or Streamable HTTP.",
+        "shortDescription": "Search and retrieve US consumer product recalls, stop-use safety warnings, enforcement penalties, and SaferProducts.gov incident reports from the CPSC via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search and retrieve US consumer product recalls, stop-use safety warnings, civil and criminal enforcement penalties, and SaferProducts.gov public incident reports from the CPSC via MCP. Covers toys, electronics, furniture, appliances, children's products, tools, and clothing. STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -955,8 +956,8 @@
       "name": "ensembl-mcp-server",
       "interface": {
         "displayName": "ensembl-mcp-server",
-        "shortDescription": "Look up genes, fetch sequences, predict variant consequences, find orthologs, and retrieve cross-database xrefs from Ensembl REST via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "MCP server for the Ensembl REST API, covering vertebrate and model-organism genomics. Resolve genes by symbol or stable ID (ensembl_lookup_gene), fetch genomic/cDNA/CDS/protein sequence (ensembl_get_sequence), list overlapping features in a region (ensembl_query_region), predict variant consequences via VEP (ensembl_predict_variant), retrieve orthologs and paralogs (ensembl_get_homology), follow external cross-references (ensembl_get_xrefs), and enumerate available species (ensembl_list_species). Gene, transcript, and species records are also exposed as addressable resources, and the ensembl_gene_dossier prompt chains the tools into a complete gene research workflow. Species use Ensembl's lowercase_underscore scientific names (homo_sapiens, mus_musculus); set ENSEMBL_BASE_URL to target GRCh37 or a local mirror. Runs over stdio or Streamable HTTP.",
+        "shortDescription": "Look up genes, sequences, homologs, phenotypes and cross-references, map coordinates and predict variant consequences with Ensembl REST. Stdio or Streamable HTTP.",
+        "longDescription": "MCP server for the Ensembl REST API, covering vertebrate and model-organism genomics. Resolve genes by symbol or stable ID (ensembl_lookup_gene), fetch genomic/cDNA/CDS/protein sequence (ensembl_get_sequence), map assemblies and transcript or protein positions (ensembl_map_coordinates), retrieve reported trait associations (ensembl_get_phenotypes), list overlapping features in a region (ensembl_query_region), predict variant consequences via VEP (ensembl_predict_variant), retrieve orthologs and paralogs (ensembl_get_homology), follow external cross-references (ensembl_get_xrefs), and enumerate available species (ensembl_list_species). Gene, transcript, and species records are also exposed as addressable resources, and the ensembl_gene_dossier prompt chains the tools into a complete gene research workflow. Species use Ensembl's lowercase_underscore scientific names (homo_sapiens, mus_musculus); set ENSEMBL_BASE_URL to target GRCh37 or a local mirror. Runs over stdio or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1175,8 +1176,8 @@
       "name": "faa-aircraft-registry-mcp-server",
       "interface": {
         "displayName": "faa-aircraft-registry-mcp-server",
-        "shortDescription": "Decode N-numbers to aircraft, engine, status, and owner, search the US civil aircraft registry by owner, type, or state, and search cancellations by serial, model code, export country, or date — offline, keyless.",
-        "longDescription": "Offline lookup of the US civil aircraft registry from the FAA's public-domain Releasable Aircraft Database, indexed locally as SQLite + FTS5. Decode an N-number to its aircraft, engine, year, status, and owner; search by owner, make/model, state, type, or Mode S code; search cancellations by serial, model code, export country, or cancel date; decode manufacturer/engine codes to specs; and resolve active/deregistered/reserved status. Keyless with no runtime network. Owner PII is redacted by default.",
+        "shortDescription": "Decode N-numbers to aircraft, engine, status, and owner, search and group US civil aircraft registrations and cancellations, and search aircraft and engine types — offline, keyless.",
+        "longDescription": "Offline lookup of the US civil aircraft registry from the FAA's public-domain Releasable Aircraft Database, indexed locally as SQLite + FTS5. Decode an N-number to its aircraft, engine, year, status, pending N-number change, and owner; search or group registrations by owner, make/model, kit manufacturer, code, status, state, type, or Mode S code; search or group cancellations by serial, model code, export country, or cancel date; search aircraft and engine reference tables; and resolve active/deregistered/reserved status with recent filings. Keyless with no runtime network. Owner PII is redacted by default.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1286,7 +1287,7 @@
       "interface": {
         "displayName": "fcc-broadband-mcp-server",
         "shortDescription": "Query FCC broadband availability, coverage analysis, and digital-divide data for US geographies and census blocks via MCP.",
-        "longDescription": "MCP server for FCC broadband data. Geocode coordinates to census blocks, query reported providers and advertised speeds, and compare geography-level coverage populations using the June 2021 Form 477 filing. Discover newer BDC bulk-file manifests with credentials. Historical population aggregates support gap research but do not establish current address service or funding eligibility. STDIO and Streamable HTTP transports.",
+        "longDescription": "MCP server for FCC broadband data. Geocode coordinates to census blocks, query reported providers and advertised speeds, and compare geography-level coverage populations across December 2016–June 2021 Form 477 filings. Discover newer BDC bulk-file manifests with credentials. Historical population aggregates support gap research but do not establish current address service or funding eligibility. STDIO and Streamable HTTP transports.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1527,8 +1528,8 @@
       "name": "genealogy-mcp-server",
       "interface": {
         "displayName": "genealogy-mcp-server",
-        "shortDescription": "Search WikiTree family trees, Open Archives records and transcriptions, and US vital, veteran, and burial indexes via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Search WikiTree family trees, Open Archives records and transcriptions, and US vital, veteran, and burial indexes via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Research family history across WikiTree, Open Archives, and public birth, marriage, death, burial, military, court, and immigration records from Europe, Africa, the Americas, and Australia via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Research family history across WikiTree, Open Archives, and public birth, marriage, death, burial, military, court, and immigration records from Europe, Africa, the Americas, and Australia via MCP. STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2496,8 +2497,8 @@
       "name": "nws-weather-mcp-server",
       "interface": {
         "displayName": "nws-weather-mcp-server",
-        "shortDescription": "Get US weather forecasts, active and recent alerts, and current observations via the National Weather Service API.",
-        "longDescription": "Real-time US weather from the National Weather Service API (api.weather.gov), covering the 50 states, US territories, and adjacent marine areas. Ten tools: 7-day and hourly forecasts, active alerts and the alert messages issued in the last 7 days, filtered by area/zone/event/severity, single-alert lookup by ID (including superseded messages), national alert counts per state and marine region, current observations from the nearest station, up to 7 days of a station's observation history, nearby station discovery, alert event-type listing, forecast-office narrative products (AFD/HWO/ZFP/SPS/FWF, marine CWF/NSH/GLF/OFF), and zone-level text forecasts. The API does not geocode — resolve place names to latitude/longitude before calling. No API key required. Runs over STDIO or Streamable HTTP.",
+        "shortDescription": "Get US weather forecasts, active and recent alerts, current observations, river forecasts, and storm reports from the National Weather Service.",
+        "longDescription": "Real-time US weather from the National Weather Service, covering the 50 states, US territories, and adjacent marine areas. Twelve tools: 7-day and hourly forecasts, active alerts and the alert messages issued in the last 7 days, filtered by area/zone/event/severity, single-alert lookup by ID (including superseded messages), national alert counts per state and marine region, current observations from the nearest station, up to 7 days of a station's observation history, nearby station discovery, alert event-type listing, forecast-office narrative products (AFD/HWO/ZFP/SPS/FWF, marine CWF/NSH/GLF/OFF), national severe storm, rainfall, and tropical outlooks (SWO/QPF/TWO/TCP/TCD), zone-level text forecasts, river levels and official river forecasts, and preliminary storm reports. The API does not geocode — resolve place names to latitude/longitude before calling. No API key required. Runs over STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2606,7 +2607,7 @@
       "name": "open-access-journals-mcp-server",
       "interface": {
         "displayName": "open-access-journals-mcp-server",
-        "shortDescription": "Check journals against the Directory of Open Access Journals (DOAJ), find where to publish by topic and fees, see which journals were withdrawn and why, search open-access articles.",
+        "shortDescription": "Check journals against the Directory of Open Access Journals (DOAJ), find where to publish by topic and fees, see which journals were withdrawn and why, search open-access articles via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Check a list of ISSNs or titles against the Directory of Open Access Journals and see which journals are listed, withdrawn and why, not listed, or falsely claiming to be listed. Find journals that publish on a topic and fit limits on author fees, license, peer review, language, and speed, count and compare journals across those policies, follow additions and withdrawals, and search open-access articles by topic, author, ORCID iD, institution, or DOI. Keyless and read-only.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -2629,7 +2630,7 @@
       "interface": {
         "displayName": "open-meteo-mcp-server",
         "shortDescription": "Geocode places, fetch global weather forecasts, historical climate, marine conditions, air quality, and terrain elevation via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Keyless access to the Open-Meteo global weather APIs over MCP. Resolve place names and postal codes to coordinates with openmeteo_search_locations, then pull forecasts up to 16 days out — Open-Meteo best match, or chosen deterministic models side by side (openmeteo_get_forecast), the historical archive back to 1940 — Open-Meteo Best Match (IFS HRES + ERA5 + ERA5-Land) by default, or a pinned model (openmeteo_get_historical), marine wave and swell conditions forecast or archived (openmeteo_get_marine), CAMS air quality and AQI forecast or archived (openmeteo_get_air_quality), Copernicus DEM terrain elevation (openmeteo_get_elevation), probabilistic ensemble runs (openmeteo_get_ensemble), GloFAS river-discharge flood data (openmeteo_get_flood), bias-corrected daily CMIP6 climate projections 1950–2050 (openmeteo_get_climate), and monthly and weekly outlooks as departures from normal for this month and the next six and this week and the next five or six (openmeteo_get_seasonal). Every weather tool takes latitude/longitude, so run openmeteo_search_locations first for name-based queries. Large forecast, historical, marine, air-quality, ensemble, flood, or climate pulls spill to a DataCanvas table queryable with SQL via openmeteo_dataframe_describe and openmeteo_dataframe_query (on by default); with CANVAS_PROVIDER_TYPE=none they return a bounded preview marked truncated rather than an unbounded payload. Setting OPENMETEO_DATAFRAME_DROP_ENABLED=true adds openmeteo_dataframe_drop to remove one staged table. Runs over STDIO or Streamable HTTP. No API key required for non-commercial use; weather data by Open-Meteo.com under CC BY 4.0.",
+        "longDescription": "Access to the Open-Meteo global weather APIs over MCP. Resolve place names and postal codes to coordinates with openmeteo_search_locations, then pull forecasts up to 16 days out — Open-Meteo best match, or chosen deterministic models side by side (openmeteo_get_forecast), the historical archive back to 1940 — Open-Meteo Best Match (IFS HRES + ERA5 + ERA5-Land) by default, or a pinned model (openmeteo_get_historical), marine wave and swell conditions forecast or archived (openmeteo_get_marine), CAMS air quality and AQI forecast or archived (openmeteo_get_air_quality), Copernicus DEM terrain elevation (openmeteo_get_elevation), probabilistic ensemble runs (openmeteo_get_ensemble), GloFAS river-discharge flood data (openmeteo_get_flood), bias-corrected daily CMIP6 climate projections 1950–2050 (openmeteo_get_climate), and monthly and weekly outlooks as departures from normal for this month and the next six and this week and the next five or six (openmeteo_get_seasonal). Every weather tool takes latitude/longitude, so run openmeteo_search_locations first for name-based queries. Large forecast, historical, marine, air-quality, ensemble, flood, or climate pulls spill to a DataCanvas table queryable with SQL via openmeteo_dataframe_describe and openmeteo_dataframe_query (on by default); with CANVAS_PROVIDER_TYPE=none they return a bounded preview marked truncated rather than an unbounded payload. Setting OPENMETEO_DATAFRAME_DROP_ENABLED=true adds openmeteo_dataframe_drop to remove one staged table. Runs over STDIO or Streamable HTTP. No API key is required for non-commercial use, and OPEN_METEO_API_KEY uses a paid Open-Meteo plan. Weather data by Open-Meteo.com under CC BY 4.0.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2650,7 +2651,7 @@
       "name": "open-standards-mcp-server",
       "interface": {
         "displayName": "open-standards-mcp-server",
-        "shortDescription": "Search, read, and compare RFCs, W3C, WHATWG, NIST, OASIS, and other open standards by section, with their current status, via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Search, read, and compare RFCs, W3C, WHATWG, NIST, OASIS, and other open standards by section, and check whether a citation is still current, via MCP. STDIO or Streamable HTTP.",
         "longDescription": "Read the specifications developers cite, one section at a time: IETF RFCs and Internet-Drafts, W3C and WHATWG web specs, NIST FIPS and Special Publications, OASIS standards such as MQTT and SAML, ECMAScript, OpenID Connect, OpenAPI, JSON Schema, GraphQL, the Model Context Protocol, CloudEvents, OCI, and CommonMark. Search the text, check whether a cited document or section is still current, list what a specification requires, look up a definition, and compare two versions. Each answer carries the publisher's own words, a link to the clause, and the document's current status.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -2738,8 +2739,8 @@
       "name": "openfda-mcp-server",
       "interface": {
         "displayName": "openfda-mcp-server",
-        "shortDescription": "Query FDA data on drugs, food, devices, and recalls via openFDA.",
-        "longDescription": "Query the openFDA public API for drugs, food, devices, and animal/veterinary products. Search adverse events, drug approvals, device clearances, and recalls; look up NDC codes; fetch drug labels; aggregate field counts.",
+        "shortDescription": "Search FDA adverse events, recalls, drug labels, approvals, shortages, NDCs, and device clearances.",
+        "longDescription": "FDA data on drugs, food, cosmetics, devices, tobacco, and veterinary products from the openFDA public API. Search adverse events, recalls, drug approvals, Orange Book patents, drug shortages, device clearances, and tobacco problem reports; look up NDC codes and drug labels; profile one drug across datasets; count field values on any endpoint.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3223,7 +3224,7 @@
       "name": "sanctions-screening-mcp-server",
       "interface": {
         "displayName": "sanctions-screening-mcp-server",
-        "shortDescription": "Screen names against eleven OFAC, EU, UK, UN, BIS, and State sanctions and export-control lists and resolve legal entities against GLEIF, matched offline over a local SQLite + FTS5 mirror. A screening aid, not a compliance determination.",
+        "shortDescription": "Screen names and identifiers against OFAC, EU, UK, UN, BIS, and US State Department sanctions and export-control lists, and look up companies and their corporate parents in GLEIF, via MCP. A screening aid, not a compliance determination.",
         "longDescription": "Screen names and identifiers against eleven OFAC, EU, UK, UN, BIS, and State sanctions and export-control lists from a keyless local mirror. Resolve legal entities through GLEIF and page through their accounting-consolidation parents and subsidiaries with optional screening. Approximate name matches carry raw Jaro-Winkler similarity, never a confidence percentage. Verify candidates against official agency lists and Federal Register publications; an empty result is not a clearance.",
         "developerName": "cyanheads",
         "capabilities": [
@@ -3267,8 +3268,8 @@
       "name": "secedgar-mcp-server",
       "interface": {
         "displayName": "secedgar-mcp-server",
-        "shortDescription": "Query SEC EDGAR filings, XBRL financials, and company data through MCP.",
-        "longDescription": "Read-only access to SEC EDGAR: resolve companies by ticker, name, or CIK; run full-text search across filings since 1993; fetch filing document text; pull historical XBRL financials and frames by friendly concept name or raw tag; build a one-call company financial profile; and compare named companies across concepts on aligned calendar periods. Material events come back as 8-K filings filtered by item code, and ownership runs both ways: insider transactions (Form 4 / 4/A) and 13F-HR holdings parsed from source, plus a reverse lookup from an issuer to the managers reporting it and the 5%-and-over blockholders from structured SCHEDULE 13D/13G filings. Fund portfolios come from the quarterly NPORT-P report, dated to the reporting period rather than to today. Data-returning tools also stage their full result set as a DuckDB dataframe for downstream SQL. No API keys required.",
+        "shortDescription": "Search and read SEC EDGAR filings, compare XBRL financials, and look up insider trades, 13F holdings, 5% owners, and fund portfolios via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Read-only access to SEC EDGAR, with no API key. Look up a company by ticker, name, or CIK, search filings back to 1993 (full text from 2001), and read a filing by page, section, or phrase. Get XBRL financials for one company, compare several, or rank every reporting company on one line item. Screen 8-K filings by item code. Follow ownership from either side: insider trades on Form 4, 13F holdings by manager or by company held, 13D and 13G stakes of 5% or more, and ETF and mutual fund portfolios. Large results are also staged as DuckDB tables for SQL.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3356,8 +3357,8 @@
       "name": "stackexchange-mcp-server",
       "interface": {
         "displayName": "stackexchange-mcp-server",
-        "shortDescription": "Search Stack Exchange Q&A, read threads and edits, browse FAQs, top answerers and profiles.",
-        "longDescription": "Read-only access to the Stack Exchange network — Stack Overflow, Super User, Server Fault, Unix & Linux, and 180+ other sites. List sites to resolve an api_site_parameter, search questions by full-text query or browse a tag's FAQ to find question IDs, then fetch a complete Q&A thread with HTML bodies normalized to markdown. Trace edits with post revisions, rank a tag’s answerers and open user profiles by site ID. Runs over STDIO or Streamable HTTP; keyless at ~300 requests/day per IP, or set STACKEXCHANGE_API_KEY for ~10,000/day.",
+        "shortDescription": "Search Stack Exchange, read threads and answers, trace edits, browse FAQs and find users.",
+        "longDescription": "Search questions on Stack Overflow, Super User, Server Fault, Unix & Linux and other Stack Exchange sites. Browse a tag’s FAQ, read full threads or fetch answers by ID, and trace post revisions. Find users by display name, rank a tag’s answerers and inspect their top answers. Read-only access over STDIO or Streamable HTTP. The default daily quota is about 300 requests per IP, or 10,000 with STACKEXCHANGE_API_KEY.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3731,7 +3732,7 @@
       "interface": {
         "displayName": "us-drought-monitor-mcp-server",
         "shortDescription": "Query U.S. Drought Monitor severity, DSCI, population, and drought duration via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Explore weekly U.S. Drought Monitor statistics across national areas, states, counties, HUC watersheds, tribal areas and climate divisions. Retrieve current or dated severity, population and experimental DSCI, follow historical series, rank areas by severity or change, and count county drought weeks without treating duration as program eligibility. Large results stage complete tables for read-only SQL in npm and Docker installations; the portable Claude Desktop bundle supports inline results only. Missing observations and source provenance remain explicit. No API key is required.",
+        "longDescription": "Explore weekly U.S. Drought Monitor maps, regional discussions and statistics. Check a point and its county, follow history across watersheds and operational regions, rank states and counties by severity or change, and count weeks in drought. The server retains source attribution and distinguishes missing observations from zero drought. npm and Docker installations support read-only SQL over staged results. The Claude Desktop bundle returns results inline. No API key is required.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"

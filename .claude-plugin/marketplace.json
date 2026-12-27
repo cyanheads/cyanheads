@@ -24,7 +24,7 @@
         "source": "github",
         "repo": "cyanheads/arxiv-mcp-server"
       },
-      "description": "Search arXiv, fetch paper metadata, and read full-text content via MCP. STDIO or Streamable HTTP.",
+      "description": "Search arXiv and its full text, fetch paper metadata, trace citations, and read or save papers via MCP. STDIO or Streamable HTTP.",
       "category": "Research",
       "author": {
         "name": "cyanheads"
@@ -89,7 +89,7 @@
         "source": "github",
         "repo": "cyanheads/aviation-weather-mcp-server"
       },
-      "description": "METARs, TAFs, PIREPs, domestic/international SIGMETs, CWAs, CONUS G-AIRMETs and Alaska AIRMETs from NWS AWC. STDIO or Streamable HTTP.",
+      "description": "Get NWS METARs, TAFs, PIREPs, SIGMETs, CWAs, AIRMETs, regional forecasts and GFS winds aloft via MCP. STDIO or Streamable HTTP.",
       "category": "Science",
       "author": {
         "name": "cyanheads"
@@ -401,7 +401,7 @@
         "source": "github",
         "repo": "cyanheads/cpsc-recalls-mcp-server"
       },
-      "description": "Search and retrieve US consumer product recalls from the CPSC (Consumer Product Safety Commission) via MCP. STDIO or Streamable HTTP.",
+      "description": "Search and retrieve US consumer product recalls, stop-use safety warnings, enforcement penalties, and SaferProducts.gov incident reports from the CPSC via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -570,7 +570,7 @@
         "source": "github",
         "repo": "cyanheads/ensembl-mcp-server"
       },
-      "description": "Look up genes, fetch sequences, predict variant consequences, find orthologs, and retrieve cross-database xrefs from Ensembl REST via MCP. STDIO or Streamable HTTP.",
+      "description": "Look up genes, sequences, homologs, phenotypes and cross-references, map coordinates and predict variant consequences with Ensembl REST. Stdio or Streamable HTTP.",
       "category": "Science",
       "author": {
         "name": "cyanheads"
@@ -700,7 +700,7 @@
         "source": "github",
         "repo": "cyanheads/faa-aircraft-registry-mcp-server"
       },
-      "description": "Decode N-numbers to aircraft, engine, status, and owner, search the US civil aircraft registry by owner, type, or state, and search cancellations by serial, model code, export country, or date — offline, keyless.",
+      "description": "Decode N-numbers to aircraft, engine, status, and owner, search and group US civil aircraft registrations and cancellations, and search aircraft and engine types — offline, keyless.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -908,7 +908,7 @@
         "source": "github",
         "repo": "cyanheads/genealogy-mcp-server"
       },
-      "description": "Search WikiTree family trees, Open Archives records and transcriptions, and US vital, veteran, and burial indexes via MCP. STDIO or Streamable HTTP.",
+      "description": "Research family history across WikiTree, Open Archives, and public birth, marriage, death, burial, military, court, and immigration records from Europe, Africa, the Americas, and Australia via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -1480,7 +1480,7 @@
         "source": "github",
         "repo": "cyanheads/nws-weather-mcp-server"
       },
-      "description": "Get US weather forecasts, active and recent alerts, and current observations via the National Weather Service API. STDIO or Streamable HTTP.",
+      "description": "Get US weather forecasts, active and recent alerts, current observations, river forecasts, and storm reports from the National Weather Service. STDIO or Streamable HTTP.",
       "category": "Science",
       "author": {
         "name": "cyanheads"
@@ -1571,7 +1571,7 @@
         "source": "github",
         "repo": "cyanheads/open-standards-mcp-server"
       },
-      "description": "Search, read, and compare RFCs, W3C, WHATWG, NIST, OASIS, and other open standards by section, with their current status, via MCP. STDIO or Streamable HTTP.",
+      "description": "Search, read, and compare RFCs, W3C, WHATWG, NIST, OASIS, and other open standards by section, and check whether a citation is still current, via MCP. STDIO or Streamable HTTP.",
       "category": "Developer Tools",
       "author": {
         "name": "cyanheads"
@@ -1623,7 +1623,7 @@
         "source": "github",
         "repo": "cyanheads/openfda-mcp-server"
       },
-      "description": "Query FDA data on drugs, food, devices, and recalls via openFDA. STDIO or Streamable HTTP.",
+      "description": "Search FDA adverse events, recalls, drug labels, approvals, shortages, NDCs, and device clearances.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -1909,7 +1909,7 @@
         "source": "github",
         "repo": "cyanheads/sanctions-screening-mcp-server"
       },
-      "description": "Screen names against eleven OFAC, EU, UK, UN, BIS, and State sanctions and export-control lists and resolve legal entities against GLEIF, matched offline over a local SQLite + FTS5 mirror. A screening aid, not a compliance determination.",
+      "description": "Screen names and identifiers against OFAC, EU, UK, UN, BIS, and US State Department sanctions and export-control lists, and look up companies and their corporate parents in GLEIF, via MCP. A screening aid, not a compliance determination.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -1935,7 +1935,7 @@
         "source": "github",
         "repo": "cyanheads/secedgar-mcp-server"
       },
-      "description": "Query SEC EDGAR filings, XBRL financials, and company data via MCP. STDIO or Streamable HTTP.",
+      "description": "Search and read SEC EDGAR filings, compare XBRL financials, and look up insider trades, 13F holdings, 5% owners, and fund portfolios via MCP. STDIO or Streamable HTTP.",
       "category": "Finance",
       "author": {
         "name": "cyanheads"
@@ -1987,7 +1987,7 @@
         "source": "github",
         "repo": "cyanheads/stackexchange-mcp-server"
       },
-      "description": "Search Stack Exchange Q&A, read threads and edits, browse FAQs, top answerers and profiles.",
+      "description": "Search Stack Exchange, read threads and answers, trace edits, browse FAQs and find users.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
