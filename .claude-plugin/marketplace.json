@@ -1064,7 +1064,7 @@
         "source": "github",
         "repo": "cyanheads/iana-registries-mcp-server"
       },
-      "description": "Look up IANA ports, media types, HTTP status codes and fields, URI schemes, enterprise numbers, and BCP 47 language tags; check RFC status; search and read any IANA registry.",
+      "description": "Look up IANA ports, media types, HTTP status codes and fields, URI schemes, enterprise numbers, BCP 47 tags, and top-level domains. Search protocol registries and check RFC status via MCP. STDIO or Streamable HTTP.",
       "category": "Developer Tools",
       "author": {
         "name": "cyanheads"
