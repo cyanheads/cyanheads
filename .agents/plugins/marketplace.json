@@ -8,8 +8,8 @@
       "name": "art-institute-chicago-mcp-server",
       "interface": {
         "displayName": "art-institute-chicago-mcp-server",
-        "shortDescription": "Search the Art Institute of Chicago collection: artworks, artists, exhibitions, and audio guides.",
-        "longDescription": "Read-only, keyless access to the Art Institute of Chicago's public API: about 133,000 artworks, plus artists, exhibitions, and the museum's audio guide. Search artworks by text and by artist, department, type, style, subject, classification, material, technique, theme, place, gallery, or year range, with facet counts and filters for public-domain and on-view works. Read full records with curatorial descriptions, provenance, exhibition and publication history, links to the museum's online scholarly catalogue entries, and IIIF image URLs marked public_domain or in_copyright. Resolve artists and cultures to ids with artwork counts and sample works, find current, upcoming, or past exhibitions and the works shown, search audio-guide transcripts, and list the exact values each search filter accepts. Artwork, artist, exhibition, and audio-guide results carry the API's license text: metadata is CC0, artwork descriptions are CC BY 4.0, and audio-guide content and publication sections are for noncommercial educational use.",
+        "shortDescription": "Search Art Institute of Chicago artworks, artists, exhibitions, audio, catalogues, events and hours.",
+        "longDescription": "Search the Art Institute of Chicago collection by artist, credit, vocabulary, date, publishing level, provenance or exhibition history. Get facet counts, full records, image rights and IIIF URLs. Resolve artists and cultures, check exhibitions and find audio-guide transcripts. Search scholarly catalogues and read individual sections by API id while original links may lead to the museum's migration notice. Check upcoming events and current Chicago opening hours. No API key required. Results carry the museum's license terms, including separate attribution and noncommercial use provisions for the relevant content.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -406,7 +406,7 @@
       "interface": {
         "displayName": "census-mcp-server",
         "shortDescription": "Query U.S. Census Bureau data, variables, and geography via MCP.",
-        "longDescription": "Query U.S. Census Bureau data through the official Census Data API. List available datasets and their vintage years (census_list_datasets), search variables by human-readable concept like \"median household income\" (census_search_variables), and resolve place names to FIPS codes (census_resolve_geography). Retrieve estimates for a single geography (census_query_data) or rank and compare a measure across many geographies (census_compare_geographies), with geography discovery (census_list_geographies), per-variable metadata (census_get_variable), and filter-dimension value lookup (census_list_predicate_values). Runs over stdio or Streamable HTTP; a free CENSUS_API_KEY is required for data queries, while variable search and geography resolution work without one.",
+        "longDescription": "Query U.S. Census Bureau data through the Census Data API and public Census files. List available datasets and their vintages or estimate years (census_list_datasets), search variables by human-readable concept like \"median household income\" (census_search_variables), and resolve place names to FIPS codes (census_resolve_geography). Retrieve estimates for one or more geographies across vintages (census_query_data) or rank and compare a measure across many geographies (census_compare_geographies), with geography discovery (census_list_geographies), per-variable metadata (census_get_variable), and filter-dimension value lookup (census_list_predicate_values). Runs over stdio or Streamable HTTP. API-backed data queries and live predicate checks require CENSUS_API_KEY. The pep/subcounty, pep/components and bps files, variable search and geography resolution work without a key.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1374,8 +1374,8 @@
       "name": "fema-mcp-server",
       "interface": {
         "displayName": "fema-mcp-server",
-        "shortDescription": "Query FEMA disaster declarations, public assistance grants, housing aid, and NFIP flood insurance claims.",
-        "longDescription": "Query FEMA disaster declarations, public assistance grants, housing aid, and NFIP flood insurance claims via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Query FEMA disasters, recovery centers, PA/housing aid, NFIP claims, and mapped flood zones.",
+        "longDescription": "Query FEMA disaster declarations, recovery centers, public assistance, housing aid, NFIP claims, and mapped flood zones via MCP. STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1815,7 +1815,7 @@
       "interface": {
         "displayName": "ilostat-mcp-server",
         "shortDescription": "Search ILOSTAT labour indicators, query and compare series, build country profiles, run SQL.",
-        "longDescription": "Labour statistics from ILOSTAT, the International Labour Organization's statistical database: employment, unemployment, labour-force participation, earnings, working time, informality, and more, broken down by sex, age, economic activity, and other classifications. Search the indicator catalog, read an indicator's definition, unit, and coverage, then pull time series for countries, regions, income groups, or the world. Every observation keeps its source, status flag, and notes, and ILO modelled estimates and projections stay labelled apart from national data. Compare reference areas on the same indicator, build a headline labour-market profile for one country, and query larger result sets with SQL. Both ILO APIs it reads are free and keyless.",
+        "longDescription": "Labour statistics from ILOSTAT, the International Labour Organization's statistical database: employment, unemployment, labour-force participation, earnings, working time, informality, and more, broken down by sex, age, economic activity, and other classifications. Search the indicator catalog, read an indicator's definition, unit, and coverage, then pull time series for countries, regions, income groups, or the world. Every observation keeps its source, status flag, and notes, and ILO modelled estimates and projections stay labelled apart from national data. Compare reference areas on the same indicator, build a headline labour-market profile for one country, and query larger result sets with SQL. The ILOSTAT data API is free and requires no key.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2564,7 +2564,7 @@
       "interface": {
         "displayName": "oeis-mcp-server",
         "shortDescription": "Identify integer sequences by terms, search the OEIS, read formulas, programs, b-files, cross-refs.",
-        "longDescription": "Look up integer sequences in the On-Line Encyclopedia of Integer Sequences (OEIS). Identify an unknown sequence from a run of observed terms, with the index where the run begins in each match, or search with OEIS's own query syntax: words, quoted phrases, and prefixes such as keyword:, author:, and formula:. Read an entry by A-number with its formulas, generating functions, programs, comments, and references; pull extended terms from its b-file as exact decimal strings; and list the sequences it cross-references or that mention it. A reference tool decodes keyword flags, search syntax, and offsets. Requests to oeis.org are paced to one every 10 seconds and cached. No API key required; OEIS content is CC BY-SA 4.0, and every record carries its oeis.org URL for attribution.",
+        "longDescription": "Look up integer sequences in the On-Line Encyclopedia of Integer Sequences (OEIS). Identify an unknown sequence from a run of observed terms, with the index where the run begins in each match, or search with OEIS's own query syntax: words, quoted phrases, and prefixes such as keyword:, author:, and formula:. Read an entry by A-number with its formulas, generating functions, programs, comments, and references; pull extended terms from its b-file as exact decimal strings (up to 25,000 per call, or stage full b-files into an opt-in DuckDB DataCanvas for read-only SQL across sequences); read contributor-linked text and HTML files; and list the sequences an entry cross-references (including ascending written ranges) or that mention it. A reference tool decodes keyword flags, search syntax, and offsets. Requests to oeis.org are paced to one every 10 seconds and cached. No API key required; OEIS content is CC BY-SA 4.0, and every record carries its oeis.org URL for attribution.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2586,7 +2586,7 @@
       "interface": {
         "displayName": "onebusaway-mcp-server",
         "shortDescription": "Query stops, routes, real-time arrivals, vehicle positions, and schedules from OneBusAway transit APIs via MCP.",
-        "longDescription": "Real-time public transit data from OneBusAway instances — Puget Sound (King County Metro, Sound Transit, Pierce Transit, Community Transit) by default, or any OneBusAway-compatible REST API. Resolve a place or name to a stop with the find/search stop tools, then pull live predicted arrivals and departures, vehicle positions, full route and trip details, and stop or route schedules. Surface service alerts, walk trip-to-block relationships for a vehicle's full-day assignment, and list agencies and the routes they operate. Stop and route IDs use the agency-prefixed format ({agencyId}_{localId}, e.g. \"1_75403\"). Read-only; trip planning is out of scope.",
+        "longDescription": "Real-time public transit data from OneBusAway instances — Puget Sound (King County Metro, Sound Transit, Pierce Transit, Community Transit) by default, or any OneBusAway-compatible REST API. Resolve a place or name to a stop with the find/search stop tools, then pull live predicted arrivals and departures, vehicle positions, full route and trip details, and stop or route schedules. Browse agency alerts where the instance exports GTFS Realtime feeds. Follow a vehicle across trips in a block, and list agencies and their routes. Stop and route IDs use the agency-prefixed format ({agencyId}_{localId}, e.g. \"1_75403\"). Read-only; trip planning is out of scope.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3118,7 +3118,8 @@
         "longDescription": "Search PubMed/Europe PMC, fetch articles and full text (PMC/EPMC/Unpaywall), citations, MeSH terms via MCP. STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
-          "Read"
+          "Read",
+          "Write"
         ],
         "websiteURL": "https://github.com/cyanheads/pubmed-mcp-server"
       },
@@ -3224,8 +3225,8 @@
       "name": "sanctions-screening-mcp-server",
       "interface": {
         "displayName": "sanctions-screening-mcp-server",
-        "shortDescription": "Screen names and identifiers against OFAC, EU, UK, UN, BIS, and US State Department sanctions and export-control lists, and look up companies and their corporate parents in GLEIF, via MCP. A screening aid, not a compliance determination.",
-        "longDescription": "Screen names and identifiers against eleven OFAC, EU, UK, UN, BIS, and State sanctions and export-control lists from a keyless local mirror. Resolve legal entities through GLEIF and page through their accounting-consolidation parents and subsidiaries with optional screening. Approximate name matches carry raw Jaro-Winkler similarity, never a confidence percentage. Verify candidates against official agency lists and Federal Register publications; an empty result is not a clearance.",
+        "shortDescription": "Screen names and identifiers against OFAC, EU, UK, UN, BIS, State Department, and Canadian sanctions and export-control lists and against forced-labor, military-company, FinCEN, and development-bank lists, and look up companies and their corporate parents in GLEIF, via MCP. A screening aid, not a compliance determination.",
+        "longDescription": "Screen names and identifiers against seventeen lists from a keyless local mirror: OFAC, EU, UK, UN, BIS, State Department, and Canadian sanctions and export controls, EU Regulation 833/2014, UFLPA, Section 1260H, FinCEN special measures, and development-bank debarments. They restrict different things, so a hit names its list. Resolve legal entities through GLEIF and page through their accounting-consolidation parents and subsidiaries with optional screening. Approximate name matches carry raw Jaro-Winkler similarity, never a confidence percentage. Verify candidates against official agency lists and Federal Register publications; an empty result is not a clearance.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3268,8 +3269,8 @@
       "name": "secedgar-mcp-server",
       "interface": {
         "displayName": "secedgar-mcp-server",
-        "shortDescription": "Search and read SEC EDGAR filings, compare XBRL financials, and look up insider trades, 13F holdings, 5% owners, and fund portfolios via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Read-only access to SEC EDGAR, with no API key. Look up a company by ticker, name, or CIK, search filings back to 1993 (full text from 2001), and read a filing by page, section, or phrase. Get XBRL financials for one company, compare several, or rank every reporting company on one line item. Screen 8-K filings by item code. Follow ownership from either side: insider trades on Form 4, 13F holdings by manager or by company held, 13D and 13G stakes of 5% or more, and ETF and mutual fund portfolios. Large results are also staged as DuckDB tables for SQL.",
+        "shortDescription": "Search and read SEC EDGAR filings, compare XBRL financials, break figures down by segment or region, and look up insider trades, 13F holdings, 5% owners, and fund portfolios via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Access to SEC EDGAR with no API key, reading only. Look up a company by ticker, name, or CIK, search filings back to 1993 (full text from 2001), and read a filing by page, section, or phrase. Get XBRL financials for one company, compare several, or rank every reporting company, or one industry, on one line item. Break one filing's figures down by segment, product, or region. Screen 8-K filings by item code. Follow ownership from either side: insider trades on Form 4, 13F holdings by manager or by company held, 13D and 13G stakes of 5% or more, and ETF and mutual fund portfolios. With a local mirror, rank a security's holders by size and screen the market for insider buying. Over stdio with a save folder set, download filing documents. Large results are also staged as DuckDB tables for SQL.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"

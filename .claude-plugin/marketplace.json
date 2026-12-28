@@ -11,7 +11,7 @@
         "source": "github",
         "repo": "cyanheads/art-institute-chicago-mcp-server"
       },
-      "description": "Search the Art Institute of Chicago collection: artworks, artists, exhibitions, and audio guides.",
+      "description": "Search Art Institute of Chicago artworks, artists, exhibitions, audio, catalogues, events and hours.",
       "category": "Research",
       "author": {
         "name": "cyanheads"
@@ -817,7 +817,7 @@
         "source": "github",
         "repo": "cyanheads/fema-mcp-server"
       },
-      "description": "Query FEMA disaster declarations, public assistance grants, housing aid, and NFIP flood insurance claims via MCP. STDIO or Streamable HTTP.",
+      "description": "Query FEMA disaster declarations, recovery centers, public assistance, housing aid, NFIP claims, and mapped flood zones via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -1909,7 +1909,7 @@
         "source": "github",
         "repo": "cyanheads/sanctions-screening-mcp-server"
       },
-      "description": "Screen names and identifiers against OFAC, EU, UK, UN, BIS, and US State Department sanctions and export-control lists, and look up companies and their corporate parents in GLEIF, via MCP. A screening aid, not a compliance determination.",
+      "description": "Screen names and identifiers against OFAC, EU, UK, UN, BIS, State Department, and Canadian sanctions and export-control lists and against forced-labor, military-company, FinCEN, and development-bank lists, and look up companies and their corporate parents in GLEIF, via MCP. A screening aid, not a compliance determination.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -1935,7 +1935,7 @@
         "source": "github",
         "repo": "cyanheads/secedgar-mcp-server"
       },
-      "description": "Search and read SEC EDGAR filings, compare XBRL financials, and look up insider trades, 13F holdings, 5% owners, and fund portfolios via MCP. STDIO or Streamable HTTP.",
+      "description": "Search and read SEC EDGAR filings, compare XBRL financials, break figures down by segment or region, and look up insider trades, 13F holdings, 5% owners, and fund portfolios via MCP. STDIO or Streamable HTTP.",
       "category": "Finance",
       "author": {
         "name": "cyanheads"
