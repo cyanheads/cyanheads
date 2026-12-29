@@ -1507,8 +1507,8 @@
       "name": "gdelt-mcp-server",
       "interface": {
         "displayName": "gdelt-mcp-server",
-        "shortDescription": "Search and analyze global news coverage and US TV transcripts via the GDELT Project APIs.",
-        "longDescription": "Access the GDELT Project's real-time global news and TV transcript APIs. Search the last 3 months of news coverage in 65+ languages, retrieve coverage timelines and tone distributions, analyze geographic/language breakdowns (most of these modes also answer explicit windows older than 3 months), find GKG theme identifiers for theme: queries, read the matching sentences of the last 72 hours of English-language coverage, and search historical TV news transcripts with coverage dates varying by station.",
+        "shortDescription": "Search GDELT news coverage, reported events by location and US TV transcripts.",
+        "longDescription": "Search GDELT event reports by action location, actor and CAMEO category. Compare news coverage in 65+ languages by outlet country or language, find GKG theme identifiers and follow links from coverage timelines. Article search covers three months. Explicit dates reach older windows on all four timeline modes, tone distributions and breakdowns. Sentence search covers the last 72 hours of English news. TV transcript tools depend on GDELT’s TV API and station monitoring dates.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2828,8 +2828,8 @@
       "name": "openstates-mcp-server",
       "interface": {
         "displayName": "openstates-mcp-server",
-        "shortDescription": "Search bills, legislators, committees, and events across all 50 US states, DC, and 5 US territories via MCP.",
-        "longDescription": "Query US state legislative data from Open States v3 across all 50 states, DC, and 5 US territories. Search and fetch bills, legislators, committees, and events; resolve legislators by address; and discover jurisdictions and their legislative sessions. Bill and people searches support full-text queries, jurisdiction and session filters, and an include parameter to pull related data inline. A jurisdiction resource exposes session and coverage metadata; bill-research and legislator-profile prompts scaffold structured analysis. Runs over STDIO or Streamable HTTP and requires a free Open States API key.",
+        "shortDescription": "Search state bills, legislators, committees and hearings, read bill text and query session data.",
+        "longDescription": "Use Open States to research US state legislation. Search by topic or bill number, read bill versions, check votes and sponsors, and query session CSV archives with DuckDB. Find representatives by coordinates, look up committee assignments and search current and removed hearings. Coverage varies by jurisdiction. Self-hosting requires an Open States API key.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"

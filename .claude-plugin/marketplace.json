@@ -895,7 +895,7 @@
         "source": "github",
         "repo": "cyanheads/gdelt-mcp-server"
       },
-      "description": "Search and analyze global news coverage and US TV transcripts via the GDELT Project APIs.",
+      "description": "Search GDELT news coverage, reported events by location and US TV transcripts.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -1675,7 +1675,7 @@
         "source": "github",
         "repo": "cyanheads/openstates-mcp-server"
       },
-      "description": "Search bills, legislators, committees, and events across all 50 US states, DC, and 5 US territories via MCP. STDIO or Streamable HTTP.",
+      "description": "Search US state legislation, read bill text, query session archives with SQL, and find legislators, committees and hearings.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
