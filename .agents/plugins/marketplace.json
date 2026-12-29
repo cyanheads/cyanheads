@@ -186,10 +186,11 @@
       "interface": {
         "displayName": "biorxiv-mcp-server",
         "shortDescription": "Search and retrieve bioRxiv and medRxiv preprints by DOI, date, or keyword.",
-        "longDescription": "Search and retrieve bioRxiv and medRxiv preprints — by DOI, date interval, or keyword — via MCP. Powered by the bioRxiv API and EuropePMC for full-text search.",
+        "longDescription": "Search bioRxiv and medRxiv by keyword, author or date. Read a revision with its figures, look up its journal publication or save its PDF to a configured local folder.",
         "developerName": "cyanheads",
         "capabilities": [
-          "Read"
+          "Read",
+          "Write"
         ],
         "websiteURL": "https://github.com/cyanheads/biorxiv-mcp-server"
       },
@@ -362,7 +363,7 @@
       "interface": {
         "displayName": "canada-parliament-mcp-server",
         "shortDescription": "Track Canadian federal bills, MPs, House votes, and Hansard speeches via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Follow Canadian federal legislation from official LEGISinfo bill searches through stages, earlier versions, recorded House divisions, publications and their text, and enacted statute citations. Search current House MPs by name, riding, or postal code, past Parliaments' official rosters, and OpenParliament's historical name index, inspect dated memberships and bounded member activity, and retrieve indexed House Hansard speeches by speaker, bill, date, or literal English or French text. Responses retain source provenance, unavailable fields, and explicit continuations. Public upstreams require no API key; parliamentary data remains subject to its source reuse terms.",
+        "longDescription": "Find Canadian federal bills by subject or sponsor and follow them through stages, earlier versions, House divisions, published text and statute citations. Find sitting MPs by office, name, riding or postal code. Check House roles, committee appointments, past seats, caucuses and ballots. Search official rosters, OpenParliament’s historical name index and English or French House Hansard. Results include source records, coverage gaps and paging information. Public sources require no API key. Parliamentary data remains subject to its source reuse terms.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1287,7 +1288,7 @@
       "interface": {
         "displayName": "fcc-broadband-mcp-server",
         "shortDescription": "Query FCC broadband availability, coverage analysis, and digital-divide data for US geographies and census blocks via MCP.",
-        "longDescription": "MCP server for FCC broadband data. Geocode coordinates to census blocks, query reported providers and advertised speeds, and compare geography-level coverage populations across December 2016–June 2021 Form 477 filings. Discover newer BDC bulk-file manifests with credentials. Historical population aggregates support gap research but do not establish current address service or funding eligibility. STDIO and Streamable HTTP transports.",
+        "longDescription": "Resolve a street address or coordinates to census blocks. Addresses go to the Census Geocoder. Compare Form 477 block offerings, coverage populations and national provider profiles from December 2016 through June 2021. Provider search covers June 2021. A completed local index enables fixed BDC location counts and provider offerings. FCC credentials enable BDC bulk manifests separately. Neither source confirms service at an address or funding eligibility. STDIO and Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1440,8 +1441,8 @@
       "name": "first-epss-mcp-server",
       "interface": {
         "displayName": "first-epss-mcp-server",
-        "shortDescription": "Look up FIRST EPSS exploitation scores and daily history, find CVEs by score threshold, and prioritize CVEs with caller-supplied CVSS via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Look up current or historical FIRST EPSS scores, inspect daily trajectories, and discover CVEs by probability, percentile, year, or dataset-addition recency. Combine forecasts with caller-supplied CVSS severity for configurable remediation tiers. Missing scores and severity remain unknown, with source dates and model attribution returned alongside results. The keyless integration supports stdio and Streamable HTTP.",
+        "shortDescription": "Look up FIRST EPSS scores and history, compare daily snapshots, rank CVEs by probability, and prioritize fixes with caller-supplied CVSS via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Look up current or historical FIRST EPSS scores, inspect date ranges, compare daily snapshots for the largest score changes, and discover CVEs by probability, percentile, year, or dataset-addition recency. Combine forecasts with caller-supplied CVSS severity for configurable remediation tiers. Missing scores and severity remain unknown, with source dates and model attribution returned alongside results. The keyless integration supports stdio and Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1925,7 +1926,7 @@
       "interface": {
         "displayName": "ioda-outages-mcp-server",
         "shortDescription": "Investigate Internet outages with IODA events, alerts, and connectivity signals via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Resolve countries, regions, and autonomous systems, inspect recent IODA detection evidence, and retrieve outage events, alert transitions, and numeric BGP, active-probing, Merit telescope, and country-level Google Transparency Report traffic observations. Rank the countries, regions, or networks hit hardest in a window with IODA's own outage-summary scores. Source attribution, missing samples, clipped event boundaries, and partial failures remain explicit. Measurement coverage and returned detections support macroscopic Internet investigations; they do not establish an all-clear, a shutdown cause, or one office's connectivity.",
+        "longDescription": "Resolve countries, regions, and autonomous systems, inspect recent IODA detection evidence, and retrieve per-source or cross-source merged outage events, alert transitions, and numeric BGP, active-probing (reachability, packet loss, and round-trip latency), Merit telescope, and country-level Google Transparency Report traffic observations for one entity or up to 50 entities at once. Rank the countries, regions, or networks hit hardest in a window with IODA's own outage-summary scores. Source attribution, missing samples, clipped event boundaries, and partial failures remain explicit. Measurement coverage and returned detections support macroscopic Internet investigations; they do not establish an all-clear, a shutdown cause, or one office's connectivity.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2652,7 +2653,7 @@
       "interface": {
         "displayName": "open-standards-mcp-server",
         "shortDescription": "Search, read, and compare RFCs, W3C, WHATWG, NIST, OASIS, and other open standards by section, and check whether a citation is still current, via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Read the specifications developers cite, one section at a time: IETF RFCs and Internet-Drafts, W3C and WHATWG web specs, NIST FIPS and Special Publications, OASIS standards such as MQTT and SAML, ECMAScript, OpenID Connect, OpenAPI, JSON Schema, GraphQL, the Model Context Protocol, CloudEvents, OCI, and CommonMark. Search the text, check whether a cited document or section is still current, list what a specification requires, look up a definition, and compare two versions. Each answer carries the publisher's own words, a link to the clause, and the document's current status.",
+        "longDescription": "Read the specifications developers cite, one section at a time: IETF RFCs and Internet-Drafts, W3C and WHATWG web specs, NIST FIPS and Special Publications, OASIS standards such as MQTT and SAML, ECMAScript, OpenID Connect, OpenAPI, JSON Schema, GraphQL, the Model Context Protocol, CloudEvents, OCI, CommonMark, and OpenTelemetry (including OTLP). Search the text, check whether a cited document or section is still current, list what a specification requires, look up a definition, and compare two versions. Each answer carries the publisher's own words, a link to the clause, and the document's current status.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2894,7 +2895,7 @@
       "interface": {
         "displayName": "osv-advisory-mcp-server",
         "shortDescription": "Query OSV.dev for package vulnerabilities, batch-audit dependency lists, and fetch full advisory records via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Read-only access to the OSV.dev vulnerability database over MCP. Use osv_query_package with a tuple or PURL to check one version or track advisories across versions. Audit up to 1,000 resolved dependencies per call with osv_query_batch, or check a full Git commit hash with osv_query_commit. Resume incomplete scans with returned cursors. Fetch full advisory records with osv_get_vulnerability and valid ecosystem identifiers with osv_list_ecosystems. CVE aliases link to nist-nvd-mcp-server for CVSS scoring and CISA KEV status. Runs over STDIO or Streamable HTTP.",
+        "longDescription": "Read-only access to the OSV.dev vulnerability database over MCP. Use osv_query_package with a tuple or PURL to check one version or track advisories across versions. Audit up to 1,000 resolved dependencies per call with osv_query_batch, or check a full Git commit hash with osv_query_commit. Clean exact package lookups verify release existence and deprecation via deps.dev, and package and batch findings flag CISA Known Exploited Vulnerabilities inline alongside summary.maliciousRows for MAL- records. Resume incomplete scans with returned cursors. Fetch full advisory records with osv_get_vulnerability and valid ecosystem identifiers with osv_list_ecosystems. CVE aliases link to nist-nvd-mcp-server for CVSS scoring (and for CISA KEV on commit and single-advisory lookups). Runs over STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3446,8 +3447,8 @@
       "name": "toolkit-mcp-server",
       "interface": {
         "displayName": "toolkit-mcp-server",
-        "shortDescription": "Generate and inspect IDs, create QR codes and hashes, encode and decode values, and geolocate IPs. Optional host diagnostics. MCP over stdio or Streamable HTTP.",
-        "longDescription": "Generate UUIDv4, UUIDv7 and ULID identifiers, inspect UUID metadata and read embedded UUIDv7 and ULID timestamps. Create QR codes (SVG, PNG or terminal), geolocate IPs, hash values, compare digests in constant time and convert between base64, base64url, hex, URL and form encodings. Network diagnostics and system information are off by default.",
+        "shortDescription": "Generate and inspect IDs, convert times, hash and encode values, create QR codes and geolocate IPs. Optional host diagnostics. MCP over stdio or Streamable HTTP.",
+        "longDescription": "Generate UUIDv4, UUIDv7 and ULID identifiers, inspect UUID metadata and read embedded UUIDv1, UUIDv6, UUIDv7 and ULID timestamps. Convert epoch and ISO dates between time zones. Create QR codes (SVG, PNG or terminal), geolocate IPs, hash values, compare digests in constant time and convert between base64, base64url, hex, URL and form encodings. Network diagnostics and system information are off by default.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
