@@ -4,7 +4,7 @@
 
 I build MCP servers and developer tools in Seattle.
 
-[Website](https://caseyjhand.com) &nbsp; · &nbsp; [Examples](https://github.com/cyanheads/cyanheads/blob/main/CROSS-DOMAIN.md) &nbsp; · &nbsp; [TypeScript framework](https://github.com/cyanheads/mcp-ts-core) &nbsp; · &nbsp; [Email](mailto:casey@caseyjhand.com)
+[Website](https://caseyjhand.com) &nbsp; · &nbsp; [mcp-ts-core](https://github.com/cyanheads/mcp-ts-core) &nbsp; · &nbsp; [Email](mailto:casey@caseyjhand.com)
 
 </div>
 
