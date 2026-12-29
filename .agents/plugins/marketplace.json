@@ -1837,8 +1837,8 @@
       "name": "imf-mcp-server",
       "interface": {
         "displayName": "imf-mcp-server",
-        "shortDescription": "Query IMF SDMX 3.0 macroeconomic data — 100+ dataflows across 190 countries, WEO projections, BOP, CPI, exchange rates, and national accounts via MCP.",
-        "longDescription": "Query the IMF's SDMX 3.0 macroeconomic database. Supports 100+ dataflows across 190 countries — WEO projections, balance of payments, CPI, exchange rates, and national accounts — with SQL over large result sets. Deployable as stdio or streamable HTTP.",
+        "shortDescription": "Query IMF lending arrangements and 100+ SDMX 3.0 dataflows across 190 countries, including WEO projections, BOP, CPI, exchange rates and national accounts.",
+        "longDescription": "Find IMF indicators and lending arrangements, check coverage for a country or group, and query 100+ SDMX 3.0 dataflows across 190 countries. Compare WEO projections, balance of payments, CPI, exchange rates and national accounts with SQL over staged results. Supports stdio and Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2255,8 +2255,8 @@
       "name": "nhtsa-vehicle-safety-mcp-server",
       "interface": {
         "displayName": "nhtsa-vehicle-safety-mcp-server",
-        "shortDescription": "NHTSA recalls, bulletins, complaints, crash ratings, investigations and VIN decoding.",
-        "longDescription": "Use NHTSA data to decode VINs, find recalls and manufacturer service bulletins, search owner complaints, retrieve NCAP crash test ratings and trace defect investigations.",
+        "shortDescription": "NHTSA recalls, bulletins, complaints, crash reports, ratings, investigations and VIN decoding.",
+        "longDescription": "Decode VINs, find recalls and manufacturer bulletins, search owner complaints and automated-driving or driver-assistance crash reports, check NCAP ratings and trace NHTSA defect investigations.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"

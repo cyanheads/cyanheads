@@ -1090,7 +1090,7 @@
         "source": "github",
         "repo": "cyanheads/imf-mcp-server"
       },
-      "description": "Query IMF SDMX 3.0 macroeconomic data — 100+ dataflows across 190 countries, WEO projections, BOP, CPI, exchange rates, and national accounts via MCP. STDIO or Streamable HTTP.",
+      "description": "Query IMF lending arrangements and 100+ SDMX 3.0 dataflows across 190 countries, including WEO projections, BOP, CPI, exchange rates and national accounts. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -1337,7 +1337,7 @@
         "source": "github",
         "repo": "cyanheads/nhtsa-vehicle-safety-mcp-server"
       },
-      "description": "Decode VINs and search recalls, bulletins, complaints, crash ratings and investigations via MCP. STDIO or Streamable HTTP.",
+      "description": "Decode VINs and search recalls, bulletins, complaints, crash reports, NCAP ratings and investigations via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
