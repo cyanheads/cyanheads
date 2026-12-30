@@ -700,7 +700,7 @@
         "source": "github",
         "repo": "cyanheads/faa-aircraft-registry-mcp-server"
       },
-      "description": "Decode N-numbers to aircraft, engine, status, and owner, search and group US civil aircraft registrations and cancellations, and search aircraft and engine types — offline, keyless.",
+      "description": "Search FAA registrations, cancellations, aircraft and engines offline. Check N-number status, filings and Part 135 listings, with optional live NTSB accident and incident lookup.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
