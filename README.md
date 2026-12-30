@@ -4,7 +4,7 @@
 
 I build MCP servers and developer tools in Seattle.
 
-[Website](https://caseyjhand.com) &nbsp; · &nbsp; [mcp-ts-core](https://github.com/cyanheads/mcp-ts-core) &nbsp; · &nbsp; [Email](mailto:casey@caseyjhand.com)
+[Website](https://caseyjhand.com) &nbsp; · &nbsp; [Email](mailto:casey@caseyjhand.com) &nbsp; · &nbsp; [mcp-ts-core](https://github.com/cyanheads/mcp-ts-core)
 
 </div>
 
