@@ -414,7 +414,7 @@
         "source": "github",
         "repo": "cyanheads/crossref-mcp-server"
       },
-      "description": "Resolve DOIs, search 190M+ scholarly works, fetch references, and look up publishers via the Crossref REST API. STDIO or Streamable HTTP.",
+      "description": "Resolve DOIs, search 190M+ Crossref works, fetch references, format citations, and look up journals, funders, and publishers via MCP. STDIO or Streamable HTTP.",
       "category": "Research",
       "author": {
         "name": "cyanheads"
@@ -1415,7 +1415,7 @@
         "source": "github",
         "repo": "cyanheads/nonprofit-explorer-mcp-server"
       },
-      "description": "Search and explore 1.8M+ US nonprofits, fetch Form 990 financials, and access IRS filing history via MCP. STDIO or Streamable HTTP.",
+      "description": "Search 1.8M+ US nonprofits, fetch Form 990 financials, officer pay, and itemized grants via MCP. STDIO or Streamable HTTP.",
       "category": "Government Data",
       "author": {
         "name": "cyanheads"
@@ -1649,7 +1649,7 @@
         "source": "github",
         "repo": "cyanheads/openfoodfacts-mcp-server"
       },
-      "description": "Look up food products by barcode, search by keyword, tag, allergen, or nutrition filter, compare products side-by-side, and browse the canonical tag vocabulary via MCP. STDIO or Streamable HTTP.",
+      "description": "Look up packaged foods by barcode, search by ingredients or nutrition, compare products, browse food tags, and check reported prices from Open Prices. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -2364,7 +2364,7 @@
         "source": "github",
         "repo": "cyanheads/wikipedia-mcp-server"
       },
-      "description": "Search Wikipedia articles, read summaries, full text, sections, and historical revisions, list cited references and edit history, fetch pageviews, find nearby pages, and list language editions via MCP. STDIO or Streamable HTTP.",
+      "description": "Search Wikipedia articles, read summaries, full text, sections, and historical revisions, list cited references, filter edit history and compare revisions, fetch pageviews and most-viewed rankings, find nearby pages, and list language editions via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"
@@ -2390,7 +2390,7 @@
         "source": "github",
         "repo": "cyanheads/worldbank-mcp-server"
       },
-      "description": "Query 29,500+ World Bank development indicators for 200+ countries across 60+ years via MCP. STDIO or Streamable HTTP.",
+      "description": "Query 29,500+ World Bank indicator records, poverty, lending, procurement, documents and commodity prices via MCP. STDIO or Streamable HTTP.",
       "category": "Data",
       "author": {
         "name": "cyanheads"

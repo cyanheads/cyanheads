@@ -9,7 +9,7 @@
       "interface": {
         "displayName": "art-institute-chicago-mcp-server",
         "shortDescription": "Search Art Institute of Chicago artworks, artists, exhibitions, audio, catalogues, events and hours.",
-        "longDescription": "Search the Art Institute of Chicago collection by artist, credit, vocabulary, date, publishing level, provenance or exhibition history. Get facet counts, full records, image rights and IIIF URLs. Resolve artists and cultures, check exhibitions and find audio-guide transcripts. Search scholarly catalogues and read individual sections by API id while original links may lead to the museum's migration notice. Check upcoming events and current Chicago opening hours. No API key required. Results carry the museum's license terms, including separate attribution and noncommercial use provisions for the relevant content.",
+        "longDescription": "Search the Art Institute of Chicago collection by artist, credit, vocabulary, date, height and width in whole centimetres, publishing level, provenance or exhibition history. Get facet counts, dimensions, full records, image rights and IIIF URLs. Resolve artists and cultures, check exhibitions with linked scanned catalogues, and find audio-guide transcripts. Search scholarly catalogues, digital publications, museum articles and press releases by source and read full records by API id and source while original catalogue links may lead to the museum's migration notice. Filter upcoming events by audience, event type, dates or text and check current Chicago opening hours. No API key required. Results carry the museum's license terms, including separate attribution and noncommercial use provisions for the relevant content.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -692,8 +692,8 @@
       "name": "crossref-mcp-server",
       "interface": {
         "displayName": "crossref-mcp-server",
-        "shortDescription": "Resolve DOIs, search 190M+ scholarly works, fetch references, and look up publishers via the Crossref REST API.",
-        "longDescription": "MCP server wrapping the Crossref REST API. Exposes tools to resolve DOIs to full metadata records, search 190M+ registered works, retrieve outgoing references, search journals by ISSN or title, search funders, resolve a member ID to its publisher record (prefixes, DOI counts, metadata deposit coverage), and resolve a DOI prefix to the publisher that registered it. Supports STDIO and Streamable HTTP transports.",
+        "shortDescription": "Resolve DOIs, search 190M+ Crossref works, fetch references, format citations, and look up journals, funders, and publishers via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Scholarly metadata from the Crossref REST API. Resolve a DOI to its full record, search 190M+ registered works by free text or filters, list the works a paper cites, and see the corrections and retractions recorded against it. Format citations as BibTeX, RIS, or a CSL style, and look up journals, funders, and the publishers behind DOI prefixes and member IDs.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1882,7 +1882,7 @@
       "interface": {
         "displayName": "internet-archive-mcp-server",
         "shortDescription": "Search the Wayback Machine and IA library (125M+ items), fetch archived snapshots, retrieve item metadata and full text via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Seven read-only Internet Archive tools. Find captures with ia_find_snapshots and read them with ia_get_snapshot. Search library metadata with ia_search_items, search inside full text across items with ia_search_full_text, inspect metadata and files with ia_get_item, read document text with ia_get_text or locate scanned pages with ia_search_inside. Item metadata is also available at ia://item/{identifier}. No credentials required. Runs over stdio or Streamable HTTP.",
+        "longDescription": "Eight read-only Internet Archive tools. Find captures with ia_find_snapshots and read them with ia_get_snapshot. Search library metadata with ia_search_items, search inside full text across items with ia_search_full_text, inspect metadata and files with ia_get_item, read document text with ia_get_text or locate scanned pages with ia_search_inside. Search TV captions and radio transcripts with ia_search_broadcasts. Item metadata is also available at ia://item/{identifier}. No credentials required. Runs over stdio or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2387,8 +2387,8 @@
       "name": "nonprofit-explorer-mcp-server",
       "interface": {
         "displayName": "nonprofit-explorer-mcp-server",
-        "shortDescription": "Search and explore 1.8M+ US nonprofits, fetch Form 990 financials, and access IRS filing history via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Search and explore 1.8M+ US nonprofits, fetch Form 990 financials, and access IRS filing history via MCP. STDIO or Streamable HTTP.",
+        "shortDescription": "Search 1.8M+ US nonprofits, fetch Form 990 financials, officer pay, and itemized grants via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search 1.8M+ US nonprofits, fetch Form 990 financials, officer pay, and itemized grants via MCP. STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2784,8 +2784,8 @@
       "name": "openfoodfacts-mcp-server",
       "interface": {
         "displayName": "openfoodfacts-mcp-server",
-        "shortDescription": "Look up food products by barcode, search by keyword, tag, allergen, or nutrition filter, compare products side-by-side, and browse the canonical tag vocabulary via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "MCP access to Open Food Facts, the crowd-sourced global food product database (3M+ products). Four tools: off_get_product fetches a product by barcode (4-40 digits) with ingredients, allergens, additives, nutrition per serving and per 100 g, or per 100 ml for liquids, and the Nutri-Score, NOVA, and Green-Score indicators; off_search_products finds products by text query or canonical tag filters; off_compare_products returns a side-by-side nutrition table for 2-10 barcodes; off_browse_taxonomy resolves human terms to the canonical tag IDs the search filters expect. Missing fields mean a value has not yet been entered by contributors, except that a product read returning only prepared nutrition is followed by a read of the as-sold figures the record stores, reported as stored_as_sold, and computed scores carry regional formula caveats. No API key required; runs over STDIO or Streamable HTTP. Data under ODbL 1.0 - cite Open Food Facts in downstream use.",
+        "shortDescription": "Look up packaged foods by barcode, search by ingredients or nutrition, compare products, browse food tags, and check reported prices from Open Prices. STDIO or Streamable HTTP.",
+        "longDescription": "Use off_search_products to find packaged foods by name, grade, store, packager code or ingredients. Resolve tags with off_browse_taxonomy. Read ingredients, allergens, nutrition, packaging parts, Nutri-Score and Green-Score components and quality warnings with off_get_product. Compare nutrition for up to ten barcodes with off_compare_products. Use off_get_prices for recorded prices by barcode or exact category, optionally by country, currency and start date. Missing data cannot establish that an allergen is absent or a product unavailable. A prepared-only nutrition record prompts a separate read of stored as-sold figures. Scoring methods can vary by region. No API key required. Cite Open Food Facts and Open Prices when using their data.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2895,7 +2895,7 @@
       "interface": {
         "displayName": "osv-advisory-mcp-server",
         "shortDescription": "Query OSV.dev for package vulnerabilities, batch-audit dependency lists, and fetch full advisory records via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Read-only access to the OSV.dev vulnerability database over MCP. Use osv_query_package with a tuple or PURL to check one version or track advisories across versions. Audit up to 1,000 resolved dependencies per call with osv_query_batch, or check a full Git commit hash with osv_query_commit. Clean exact package lookups verify release existence and deprecation via deps.dev, and package and batch findings flag CISA Known Exploited Vulnerabilities inline alongside summary.maliciousRows for MAL- records. Resume incomplete scans with returned cursors. Fetch full advisory records with osv_get_vulnerability and valid ecosystem identifiers with osv_list_ecosystems. CVE aliases link to nist-nvd-mcp-server for CVSS scoring (and for CISA KEV on commit and single-advisory lookups). Runs over STDIO or Streamable HTTP.",
+        "longDescription": "Read-only access to the OSV.dev vulnerability database over MCP. Use osv_query_package with a tuple or PURL to check one version or track advisories across versions. Audit up to 1,000 resolved dependencies per call with osv_query_batch, or check a full Git commit hash with osv_query_commit. Clean exact package lookups verify release existence and deprecation via deps.dev (with RubyGems.org v2 fallback for platform-specific RubyGems), and package and batch findings flag CISA Known Exploited Vulnerabilities inline alongside summary.maliciousRows for MAL- records. Resume incomplete scans with returned cursors. Fetch full advisory records with osv_get_vulnerability and valid ecosystem identifiers with osv_list_ecosystems. CVE aliases link to nist-nvd-mcp-server for CVSS scoring (and for CISA KEV on commit and single-advisory lookups). Runs over STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3094,7 +3094,7 @@
       "interface": {
         "displayName": "pubchem-mcp-server",
         "shortDescription": "Search PubChem compounds, properties, safety data, bioactivity, cross-references, and entity summaries.",
-        "longDescription": "Search the PubChem chemical database by name, SMILES, InChI, InChIKey, formula, or substructure to find compound CIDs, then fetch molecular properties, GHS safety classifications, bioassay activity, external database cross-references, and entity summaries for assays, genes, proteins, and taxonomy. STDIO and Streamable HTTP transports. No API key required.",
+        "longDescription": "Search the PubChem chemical database by name, CAS number, SMILES, InChI, InChIKey, formula, or substructure to find compound CIDs, then fetch molecular properties, GHS safety classifications, bioassay activity, external database cross-references, and entity summaries for assays, genes, proteins, and taxonomy. STDIO and Streamable HTTP transports. No API key required.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3888,7 +3888,7 @@
       "interface": {
         "displayName": "usgs-water-mcp-server",
         "shortDescription": "Query real-time and historical water data from ~8,000 USGS stream gages and groundwater wells via MCP.",
-        "longDescription": "Query real-time and historical water data from roughly 8,000 USGS stream gages and groundwater wells. Supports site discovery, latest readings, historical time series, and current conditions ranked against period-of-record percentiles. Deployable as stdio or streamable HTTP.",
+        "longDescription": "Query real-time and historical water data from roughly 8,000 USGS stream gages and groundwater wells. Find monitoring sites, read time series and lab results, and compare current conditions with historical percentiles, NWS flood thresholds and published flood-frequency estimates. Deployable as stdio or streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3998,8 +3998,8 @@
       "name": "wikipedia-mcp-server",
       "interface": {
         "displayName": "wikipedia-mcp-server",
-        "shortDescription": "Search and read Wikipedia articles, sections, references, edit history, pageviews, and languages.",
-        "longDescription": "MCP server providing encyclopedic context via the MediaWiki REST API, Action API, and Wikimedia Analytics Pageviews API. Supports full-text search, article summaries with Wikidata QIDs, current and historical section-targeted reads, cited references, revision history, pageview counts, geographic proximity search, and language edition discovery across all Wikipedia language editions.",
+        "shortDescription": "Search Wikipedia, read articles and sources, compare revisions, and explore pageviews and languages.",
+        "longDescription": "MCP server providing encyclopedic context via the MediaWiki REST API, Action API, and Wikimedia Analytics Pageviews API. Supports full-text search, article summaries with Wikidata QIDs, current and historical section-targeted reads, cited references, filtered edit history, wikitext comparisons, pageview counts and most-viewed rankings, geographic proximity search, and language edition discovery across all Wikipedia language editions.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -4042,7 +4042,7 @@
       "name": "worldbank-mcp-server",
       "interface": {
         "displayName": "worldbank-mcp-server",
-        "shortDescription": "Query 29,500+ World Bank development indicators for 200+ countries across 60+ years.",
+        "shortDescription": "29,500+ World Bank indicator records, poverty, lending, procurement, documents and commodity prices.",
         "longDescription": "Provides access to World Bank API v2 data: indicators, countries, topics, sources, and time-series data across 60+ years. Supports STDIO and Streamable HTTP transports.",
         "developerName": "cyanheads",
         "capabilities": [
