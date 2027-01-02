@@ -407,7 +407,7 @@
       "interface": {
         "displayName": "census-mcp-server",
         "shortDescription": "Query U.S. Census Bureau data, variables, and geography via MCP.",
-        "longDescription": "Query U.S. Census Bureau data through the Census Data API and public Census files. List available datasets and their vintages or estimate years (census_list_datasets), search variables by human-readable concept like \"median household income\" (census_search_variables), and resolve place names to FIPS codes (census_resolve_geography). Retrieve estimates for one or more geographies across vintages (census_query_data) or rank and compare a measure across many geographies (census_compare_geographies), with geography discovery (census_list_geographies), per-variable metadata (census_get_variable), and filter-dimension value lookup (census_list_predicate_values). Runs over stdio or Streamable HTTP. API-backed data queries and live predicate checks require CENSUS_API_KEY. The pep/subcounty, pep/components and bps files, variable search and geography resolution work without a key.",
+        "longDescription": "Query U.S. Census Bureau data through the Census Data API and public Census files. List available datasets and their vintages or estimate years (census_list_datasets), search variables by human-readable concept like \"median household income\" (census_search_variables), and resolve place names to FIPS codes (census_resolve_geography). Retrieve estimates for one or more geographies across vintages (census_query_data) or rank and compare a measure across many geographies (census_compare_geographies), with geography discovery (census_list_geographies), per-variable metadata (census_get_variable), and filter-dimension value lookup (census_list_predicate_values). Runs over stdio or Streamable HTTP. API-backed data queries and live predicate checks require CENSUS_API_KEY. The pep/subcounty, pep/components, bps and eits/* files, variable search and geography resolution work without a key.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -472,8 +472,8 @@
       "name": "chembl-mcp-server",
       "interface": {
         "displayName": "chembl-mcp-server",
-        "shortDescription": "Link compounds to protein targets, rank bioactivity, and look up drug mechanisms and indications.",
-        "longDescription": "Expose ChEMBL (EBI) over MCP — the curated link between compounds, protein targets, and measured bioactivity (IC50/Ki/EC50), plus drug mechanisms and clinical indications. Find compounds by name or structure, resolve a UniProt accession to a ChEMBL target, pull the most potent leads against it, look up a drug's mechanism and indications, and SQL large bioactivity sets via a DataCanvas spill.",
+        "shortDescription": "Explore ChEMBL bioactivity, drug mechanisms, indications, metabolism and structural alerts.",
+        "longDescription": "Expose ChEMBL (EBI) over MCP — the curated link between compounds, protein targets, and measured bioactivity (IC50/Ki/EC50), plus drug mechanisms and clinical indications. Find compounds by name or structure, resolve a UniProt accession to a ChEMBL target, pull the most potent leads against it, look up a drug's mechanism and indications, trace metabolites by drug or enzyme, check reported structural alerts, and query staged bioactivity sets with SQL.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -670,8 +670,8 @@
       "name": "cpsc-recalls-mcp-server",
       "interface": {
         "displayName": "cpsc-recalls-mcp-server",
-        "shortDescription": "Search and retrieve US consumer product recalls, stop-use safety warnings, enforcement penalties, and SaferProducts.gov incident reports from the CPSC via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Search and retrieve US consumer product recalls, stop-use safety warnings, civil and criminal enforcement penalties, and SaferProducts.gov public incident reports from the CPSC via MCP. Covers toys, electronics, furniture, appliances, children's products, tools, and clothing. STDIO or Streamable HTTP.",
+        "shortDescription": "Search and retrieve US consumer product recalls, stop-use safety warnings, Notices of Violation, enforcement penalties, and SaferProducts.gov incident reports from the CPSC via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Search and retrieve US consumer product recalls, stop-use safety warnings, Notices of Violation, civil and criminal enforcement penalties, and SaferProducts.gov public incident reports from the CPSC via MCP. Covers toys, electronics, furniture, appliances, children's products, tools, and clothing. STDIO or Streamable HTTP.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -1749,8 +1749,8 @@
       "name": "huggingface-hub-mcp-server",
       "interface": {
         "displayName": "huggingface-hub-mcp-server",
-        "shortDescription": "Search Hugging Face models, datasets, and Spaces; check licenses and model lineage; read repository metadata, cards, and files via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Read-only access to public models, datasets, and Spaces on the Hugging Face Hub. An agent can search them, open a repository's record and README, list its files, branches, and tags, and read its text files at a chosen commit. That answers questions such as which speech recognition models are downloaded most and under which declared licenses, what a model was derived from, which files a repository holds and how large they are, or which Spaces use a given dataset. No API key is needed. The server writes nothing, runs no inference, and does not download weights.",
+        "shortDescription": "Search Hugging Face models, datasets, and Spaces; check licenses and model lineage; read repository metadata, cards, files, and dataset rows via MCP. STDIO or Streamable HTTP.",
+        "longDescription": "Read-only access to public models, datasets, and Spaces on the Hugging Face Hub. An agent can search them, open a repository's record and README, list its files, branches, and tags, read text files (including LFS text files up to 16 MiB) at a chosen commit, and browse, search, or filter dataset rows through the Hub's dataset viewer. That answers questions such as which speech recognition models are downloaded most and under which declared licenses, what a model was derived from, which files a repository holds and how large they are, or which Spaces use a given dataset. No API key is needed. The server writes nothing, runs no inference, and does not download weights.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -2653,7 +2653,7 @@
       "interface": {
         "displayName": "open-standards-mcp-server",
         "shortDescription": "Search, read, and compare RFCs, W3C, WHATWG, NIST, OASIS, and other open standards by section, and check whether a citation is still current, via MCP. STDIO or Streamable HTTP.",
-        "longDescription": "Read the specifications developers cite, one section at a time: IETF RFCs and Internet-Drafts, W3C and WHATWG web specs, NIST FIPS and Special Publications, OASIS standards such as MQTT and SAML, ECMAScript, OpenID Connect, OpenAPI, JSON Schema, GraphQL, the Model Context Protocol, CloudEvents, OCI, CommonMark, and OpenTelemetry (including OTLP). Search the text, check whether a cited document or section is still current, list what a specification requires, look up a definition, and compare two versions. Each answer carries the publisher's own words, a link to the clause, and the document's current status.",
+        "longDescription": "Read the specifications developers cite, one section at a time: IETF RFCs and Internet-Drafts, W3C and WHATWG web specs, NIST FIPS and Special Publications, OASIS standards such as MQTT and SAML, ECMAScript, OpenID Connect, OpenAPI, JSON Schema, GraphQL, the Model Context Protocol, CloudEvents, OCI, CommonMark, and OpenTelemetry (including OTLP and Semantic Conventions). Search the text, check whether a cited document or section is still current, list what a specification requires, look up a definition, and compare two versions. Each answer carries the publisher's own words, a link to the clause, and the document's current status.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
@@ -3227,7 +3227,7 @@
       "interface": {
         "displayName": "sanctions-screening-mcp-server",
         "shortDescription": "Screen names and identifiers against OFAC, EU, UK, UN, BIS, State Department, and Canadian sanctions and export-control lists and against forced-labor, military-company, FinCEN, and development-bank lists, and look up companies and their corporate parents in GLEIF, via MCP. A screening aid, not a compliance determination.",
-        "longDescription": "Screen names and identifiers against seventeen lists from a keyless local mirror: OFAC, EU, UK, UN, BIS, State Department, and Canadian sanctions and export controls, EU Regulation 833/2014, UFLPA, Section 1260H, FinCEN special measures, and development-bank debarments. They restrict different things, so a hit names its list. Resolve legal entities through GLEIF and page through their accounting-consolidation parents and subsidiaries with optional screening. Approximate name matches carry raw Jaro-Winkler similarity, never a confidence percentage. Verify candidates against official agency lists and Federal Register publications; an empty result is not a clearance.",
+        "longDescription": "Screen names and identifiers against eighteen lists from a keyless local mirror: OFAC, EU, UK, UN, BIS, State Department, and Canadian sanctions and export controls, the terrorist entities listed under Canada's Criminal Code, EU Regulation 833/2014, UFLPA, Section 1260H, FinCEN special measures, and development-bank debarments. They restrict different things, so a hit names its list. Resolve legal entities through GLEIF and page through their GLEIF parents and children, which are consolidating companies, subsidiaries, funds, fund managers, and head offices, with optional screening. Approximate name matches carry raw Jaro-Winkler similarity, never a confidence percentage. Verify candidates against official agency lists and Federal Register publications; an empty result is not a clearance.",
         "developerName": "cyanheads",
         "capabilities": [
           "Read"
